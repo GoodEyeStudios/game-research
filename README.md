@@ -6,10 +6,10 @@ https://www.youtube.com/@GoodEye-Studios
 
 | Game | Video | What's inside |
 |---|---|---|
-| [NBA Hangtime (Nintendo 64, 1996)](nba-hangtime-n64) | Video coming soon | The best-paying shot in the game, the 10% last shot in a tied game, the rubber band that helps whoever is behind, the octagon again, the tips screen that lies, exactly how fire works, and the players locked in the cartridge |
-| [NBA Live 95 (Sega Genesis, 1994)](nba-live-95) | The Octagon: video coming soon | Every player's ratings next to his real 1993-94 stats, the octagon the game measures distance with, Ewing's 69% three, the shot formula, the 3-point line that isn't where it's painted, the Sega Assistance cheat switch and the fatigue dunk bug |
-| [Tecmo NBA Basketball (NES, 1992)](tecmo-nba-basketball) | Video coming soon | Every player's hidden ratings, the shot formula, why a 97% shooter can't shoot, and a 30-year-old block bug |
-| [Tecmo Super Bowl (NES, 1991)](tecmo-super-bowl) | [Bo Jackson and speed](https://www.youtube.com/watch?v=pY1aZiRFf2g); a second video on passing | Every player's ratings, how speed really works, why every kicker outruns Bo Jackson, how to break away from a defender, the hidden pass formula and the computer's boost |
+| [NBA Hangtime (Nintendo 64, 1996)](nba-hangtime-n64) | [The Best Shot in NBA Hangtime](https://www.youtube.com/watch?v=JPcIt__sg7U) | The best-paying shot in the game, the 10% last shot in a tied game, the rubber band that helps whoever is behind, the octagon again, the tips screen that lies, exactly how fire works, and the players locked in the cartridge |
+| [NBA Live 95 (Sega Genesis, 1994)](nba-live-95) | [Ewing's Secret 69% Three](https://www.youtube.com/watch?v=JDKg83Uzv80) | Every player's ratings next to his real 1993-94 stats, the octagon the game measures distance with, Ewing's 69% three, the shot formula, the 3-point line that isn't where it's painted, the Sega Assistance cheat switch and the fatigue dunk bug |
+| [Tecmo NBA Basketball (NES, 1992)](tecmo-nba-basketball) | [A Typo Made John Starks a Tecmo Legend](https://www.youtube.com/watch?v=w5zx0RtkVPg) | Every player's hidden ratings, the shot formula, why a 97% shooter can't shoot, and a 30-year-old block bug |
+| [Tecmo Super Bowl (NES, 1991)](tecmo-super-bowl) | [Tecmo Bo vs 5 Kickers](https://www.youtube.com/watch?v=pY1aZiRFf2g); [Why Aikman Went 0 for 20](https://www.youtube.com/watch?v=hVFg8swFIEo) | Every player's ratings, how speed really works, why every kicker outruns Bo Jackson, how to break away from a defender, the hidden pass formula and the computer's boost |
 
 More games come with more videos.
 

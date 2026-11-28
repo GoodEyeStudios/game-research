@@ -1,8 +1,8 @@
 # Tecmo Super Bowl (NES, 1991): what's inside the cartridge
 
 Findings from two GoodEye videos:
-- **Episode 7**, Bo Jackson and speed: https://www.youtube.com/watch?v=pY1aZiRFf2g
-- **Episode 8**, passing and the computer's boost: coming November 19 to https://www.youtube.com/@GoodEye-Studios
+- **Tecmo Bo vs 5 Kickers: Who Wins?** (speed): https://www.youtube.com/watch?v=pY1aZiRFf2g
+- **Why Aikman Went 0 for 20 in Tecmo** (passing and the computer's boost): https://www.youtube.com/watch?v=hVFg8swFIEo
 
 Every player in Tecmo Super Bowl has a block of ratings in the ROM. We read the game's code to find out how the speed
 ratings really work, then raced the players in an emulator, frame by frame, to check.
@@ -30,7 +30,7 @@ ratings really work, then raced the players in an emulator, frame by frame, to c
   90 or more. Against Deion Sanders and Lawrence Taylor: running straight, tackled; one 90-degree cut, tackled; a
   45-degree cut, then a second cut when he's right on you: touchdown. *Confirmed.*
 
-## The short version: passing (Episode 8)
+## The short version: passing
 
 - **A covered receiver needs his QB and his hands to beat the defender by 5 steps.** Add the quarterback's pass control
   step and the receiver's receptions step, take away the defender's interceptions step: under 5, he can't catch it
@@ -58,7 +58,7 @@ ratings really work, then raced the players in an emulator, frame by frame, to c
 | [`tests/zigzag_race_40_yards.csv`](tests/zigzag_race_40_yards.csv) | Five runners, 40 yards, everyone cutting 90 degrees every 16 frames |
 | [`tests/chase_bo_vs_deion_*.csv`](tests) | Bo against Deion Sanders, four runs: straight, 90-degree cut, 45-degree cut, two cuts. Every frame: both players' positions and speeds |
 | [`tests/chase_bo_vs_lt_*.csv`](tests) | The same against Lawrence Taylor, three runs: straight, one 45-degree cut, two cuts |
-| [`tests/pass_drills.csv`](tests/pass_drills.csv) | Episode 8's pass drills, every throw and its result: Aikman to Irvin vs Carrier, Montana to Rice vs Carrier, wide open, vs Deion, vs Deion at 16-0 |
+| [`tests/pass_drills.csv`](tests/pass_drills.csv) | The passing video's drills, every throw and its result: Aikman to Irvin vs Carrier, Montana to Rice vs Carrier, wide open, vs Deion, vs Deion at 16-0 |
 | [`tests/pass_rule_checks.csv`](tests/pass_rule_checks.csv) | The in-game checks of the 5-step rule and of the "only 15" cutoff (the game's own roll and result) |
 
 ## The ratings (`player_ratings.csv`)
@@ -140,7 +140,7 @@ by the game's own chasing code. Everyone else is moved out of the way. One real 
 The rule works on defenders too: a defender who has to turn 90 degrees or more drops to his start speed, and for a
 moment he's slower than Bo. See `charts/02_chase_speeds_bo_vs_deion.png` and the `tests/chase_*.csv` files.
 
-## How a pass is decided (Episode 8)
+## How a pass is decided
 
 When the ball gets to the receiver, the game adds two steps: the **quarterback's pass control** and the **receiver's
 receptions**.
@@ -175,7 +175,7 @@ Mayhew, Lemuel Stinson, Joey Browner and Dave Waymer (69); Ronnie Lippett, Erik 
 Everson Walls and Donnell Woolford (63). Condition moves every rating (above): a Deion in EXCELLENT condition plays
 like 69 and can do it, and the computer's boost (below) lets any corner do it.
 
-## The computer's boost (Episode 8)
+## The computer's boost
 
 Only in a season game against the computer (one human team): the computer gets one row of boosts, picked by the
 human team's **wins minus losses** (0 if you have a losing record, and in preseason). Values are steps, capped at
@@ -194,10 +194,10 @@ receivers on their routes and its blockers get none. The Deion drill at 16-0 is 
 
 ## Test changes
 
-- **Episode 7:** the end-zone trucking (Bo running through defenders) is **not** the normal game: it's a copy of the
+- **Bo Jackson video:** the end-zone trucking (Bo running through defenders) is **not** the normal game: it's a copy of the
   game with Bo's hitting power raised from 31 to 100 and the goal line and dives switched off, said on screen in the
   video. Every race and chase is the unmodified game.
-- **Episode 8:** in the pass drills the field is cleared down to the players being tested, and Carrier is moved up the
+- **Passing video:** in the pass drills the field is cleared down to the players being tested, and Carrier is moved up the
   depth chart so he's the one covering (no ratings changed). For the 16-0 drill the boost row and the standings record
   were set directly. For the rule checks (`pass_rule_checks.csv`) Rice's receptions or the defender's interceptions
   were changed in the emulator's memory, and the defender's roll was set to one the game can roll anyway.

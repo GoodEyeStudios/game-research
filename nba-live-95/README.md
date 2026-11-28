@@ -1,7 +1,6 @@
 # NBA Live 95 (Sega Genesis, 1994): what's inside the cartridge
 
-Findings from the GoodEye video:
-- **Episode 11**, NBA Live 95: The Octagon: coming soon to https://www.youtube.com/@GoodEye-Studios
+Findings from the GoodEye video **NBA Live 95: Ewing's Secret 69% Three**: https://www.youtube.com/watch?v=JDKg83Uzv80
 
 Every player in NBA Live 95 has a block of ratings in the cartridge, and next to them, his real stats from the
 1993-94 season. We read the game's code to find out how a shot is really decided, then tested it in the running game,

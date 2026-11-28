@@ -1,6 +1,6 @@
 # Tecmo NBA Basketball (NES, 1992): what's inside the cartridge
 
-Findings from **GoodEye Episode 5**, the Tecmo NBA Basketball deep dive: the video is coming soon to https://www.youtube.com/@GoodEye-Studios
+Findings from the GoodEye video **A Typo Made John Starks a Tecmo Legend**: https://www.youtube.com/watch?v=w5zx0RtkVPg
 
 Every player in Tecmo NBA Basketball has a block of numbers in the ROM. Some are on the team screens (height, weight,
 jersey); the rest are hidden. We read the game's code to find out what each number does, then tested it in an emulator,

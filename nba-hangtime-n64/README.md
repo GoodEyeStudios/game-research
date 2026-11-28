@@ -1,6 +1,6 @@
 # NBA Hangtime (Nintendo 64, 1996): the hidden rules
 
-Findings from the GoodEye video on NBA Hangtime's hidden rules: coming soon to https://www.youtube.com/@GoodEye-Studios
+Findings from the GoodEye video **The Best Shot in NBA Hangtime**: https://www.youtube.com/watch?v=JPcIt__sg7U
 
 NBA Hangtime on the N64 is a port of Midway's 1996 arcade game. We read the N64 game's code to find out how a shot
 is really decided, compared it with the arcade original, then tested it in the running game, shot by shot.
