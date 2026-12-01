@@ -1,0 +1,28 @@
+group,value,shots,went_in,scored_3
+"basket (L = team 2, R = team 1)",L,574,574,574
+"basket (L = team 2, R = team 1)",R,184,184,184
+"shooter slot (1-6 team 1, 7-11 team 2)",2,27,27,27
+"shooter slot (1-6 team 1, 7-11 team 2)",3,32,32,32
+"shooter slot (1-6 team 1, 7-11 team 2)",4,56,56,56
+"shooter slot (1-6 team 1, 7-11 team 2)",5,32,32,32
+"shooter slot (1-6 team 1, 7-11 team 2)",6,37,37,37
+"shooter slot (1-6 team 1, 7-11 team 2)",7,170,170,170
+"shooter slot (1-6 team 1, 7-11 team 2)",8,88,88,88
+"shooter slot (1-6 team 1, 7-11 team 2)",9,58,58,58
+"shooter slot (1-6 team 1, 7-11 team 2)",10,118,118,118
+"shooter slot (1-6 team 1, 7-11 team 2)",11,140,140,140
+team 1 (0-3),0,204,204,204
+team 1 (0-3),1,196,196,196
+team 1 (0-3),2,181,181,181
+team 1 (0-3),3,177,177,177
+team 2 (0-3),0,188,188,188
+team 2 (0-3),1,194,194,194
+team 2 (0-3),2,190,190,190
+team 2 (0-3),3,186,186,186
+difficulty setting (level x 4 + period - 1),0,228,228,228
+difficulty setting (level x 4 + period - 1),1,218,218,218
+difficulty setting (level x 4 + period - 1),2,161,161,161
+difficulty setting (level x 4 + period - 1),8,56,56,56
+difficulty setting (level x 4 + period - 1),9,54,54,54
+difficulty setting (level x 4 + period - 1),10,41,41,41
+all,,758,758,758
