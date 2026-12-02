@@ -1,6 +1,6 @@
 # Double Dribble (NES, 1987): the shot you can't miss
 
-Findings from the GoodEye video **Double Dribble: The Shot You Can't Miss**: VIDEO_LINK_TBD
+Findings from the GoodEye video **Double Dribble: The Shot You Can't Miss**: https://www.youtube.com/watch?v=duMauA2bNos
 
 We read the NES game's code to find out how a jump shot is decided, then tested it in the running game in an
 emulator, frame by frame, and with a shot-by-shot copy of the game's shooting rules that gives the same result as the
