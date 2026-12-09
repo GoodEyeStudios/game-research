@@ -1,0 +1,127 @@
+test,id,pitcher_speed_rating,pitch,held,rating_slot_used,curve_rating,steer_per_frame_subpx,drop,stamina_pool,fatigue,steer_frames,release_x,frames_to_plate_front,frames_to_plate_back,x_at_plate_front,x_at_plate_back,break_front_px,break_back_px,break_back_px_1080p,min_height,mph_on_screen,call,swings,note
+straight reference,straight,15,normal,none,-,,,12,216,0,0,114,26.85,29.83,128.16,129.73,0.0,0.0,0.0,18,86,STRIKE,0,"SANDIE's own ratings, Speed 15"
+"curve sweep, Speed 15 (SANDIE)",cR00,15,normal,R,L CURVE,0,1,12,216,0,28,114,27.07,30.11,129.45,131.37,1.29,1.63,7.4,18,86,STRIKE,0,
+"curve sweep, Speed 15 (SANDIE)",cR01,15,normal,R,L CURVE,1,1,12,216,0,28,114,27.07,30.11,129.45,131.37,1.29,1.63,7.4,18,86,STRIKE,0,
+"curve sweep, Speed 15 (SANDIE)",cR02,15,normal,R,L CURVE,2,2,12,216,0,28,114,27.3,30.4,130.8,133.07,2.64,3.34,15.0,18,86,STRIKE,0,
+"curve sweep, Speed 15 (SANDIE)",cR03,15,normal,R,L CURVE,3,2,12,216,0,28,114,27.3,30.4,130.8,133.07,2.64,3.34,15.0,18,86,STRIKE,0,
+"curve sweep, Speed 15 (SANDIE)",cR04,15,normal,R,L CURVE,4,3,12,216,0,28,114,27.53,30.7,132.19,134.85,4.03,5.12,23.0,18,86,STRIKE,0,
+"curve sweep, Speed 15 (SANDIE)",cR05,15,normal,R,L CURVE,5,4,12,216,0,29,114,27.78,31.02,133.64,136.71,5.48,6.98,31.4,18,86,STRIKE,0,
+"curve sweep, Speed 15 (SANDIE)",cR06,15,normal,R,L CURVE,6,5,12,216,0,29,114,28.04,31.35,135.15,138.66,6.99,8.93,40.2,18,86,STRIKE,0,
+"curve sweep, Speed 15 (SANDIE)",cR07,15,normal,R,L CURVE,7,6,12,216,0,29,114,28.3,31.69,136.73,140.7,8.57,10.97,49.4,18,86,STRIKE,0,
+"curve sweep, Speed 15 (SANDIE)",cR08,15,normal,R,L CURVE,8,7,12,216,0,30,114,28.58,32.06,138.37,142.85,10.22,13.12,59.0,18,86,BALL,0,
+"curve sweep, Speed 15 (SANDIE)",cR09,15,normal,R,L CURVE,9,8,12,216,0,30,114,28.88,32.44,140.09,145.12,11.94,15.39,69.2,18,86,BALL,0,
+"curve sweep, Speed 15 (SANDIE)",cR10,15,normal,R,L CURVE,10,9,12,216,0,30,114,29.18,32.85,141.9,147.51,13.74,17.78,80.0,18,86,BALL,0,
+"curve sweep, Speed 15 (SANDIE)",cR11,15,normal,R,L CURVE,11,10,12,216,0,31,114,29.5,33.28,143.8,150.06,15.64,20.33,91.5,18,86,BALL,0,
+"curve sweep, Speed 15 (SANDIE)",cR12,15,normal,R,L CURVE,12,11,12,216,0,31,114,29.84,33.74,145.8,152.76,17.64,23.03,103.6,18,86,BALL,0,
+"curve sweep, Speed 15 (SANDIE)",cR13,15,normal,R,L CURVE,13,12,12,216,0,32,114,30.2,34.23,147.91,155.65,19.75,25.92,116.6,18,86,BALL,0,
+"curve sweep, Speed 15 (SANDIE)",cR14,15,normal,R,L CURVE,14,13,12,216,0,32,114,30.58,34.76,150.15,158.75,21.99,29.02,130.6,18,86,BALL,0,
+"curve sweep, Speed 15 (SANDIE)",cR15,15,normal,R,L CURVE,15,14,12,216,0,33,114,30.98,35.33,152.52,162.09,24.36,32.36,145.6,18,86,BALL,0,
+"curve sweep, Speed 15 (SANDIE)",cL00,15,normal,L,R CURVE,0,1,12,216,0,28,114,27.07,30.11,127.1,128.39,-1.06,-1.34,-6.0,18,86,STRIKE,0,
+"curve sweep, Speed 15 (SANDIE)",cL01,15,normal,L,R CURVE,1,1,12,216,0,28,114,27.07,30.11,127.1,128.39,-1.06,-1.34,-6.0,18,86,STRIKE,0,
+"curve sweep, Speed 15 (SANDIE)",cL02,15,normal,L,R CURVE,2,2,12,216,0,28,114,27.3,30.4,125.99,126.99,-2.17,-2.74,-12.3,18,86,STRIKE,0,
+"curve sweep, Speed 15 (SANDIE)",cL03,15,normal,L,R CURVE,3,2,12,216,0,28,114,27.3,30.4,125.99,126.99,-2.17,-2.74,-12.3,18,86,STRIKE,0,
+"curve sweep, Speed 15 (SANDIE)",cL04,15,normal,L,R CURVE,4,3,12,216,0,28,114,27.53,30.7,124.85,125.53,-3.31,-4.2,-18.9,18,86,STRIKE,0,
+"curve sweep, Speed 15 (SANDIE)",cL05,15,normal,L,R CURVE,5,4,12,216,0,29,114,27.78,31.02,123.66,124.01,-4.5,-5.73,-25.8,18,86,STRIKE,0,
+"curve sweep, Speed 15 (SANDIE)",cL06,15,normal,L,R CURVE,6,5,12,216,0,29,114,28.04,31.35,122.42,122.4,-5.74,-7.33,-33.0,18,86,STRIKE,0,
+"curve sweep, Speed 15 (SANDIE)",cL07,15,normal,L,R CURVE,7,6,12,216,0,29,114,28.3,31.69,121.12,120.73,-7.04,-9.01,-40.5,18,86,STRIKE,0,
+"curve sweep, Speed 15 (SANDIE)",cL08,15,normal,L,R CURVE,8,7,12,216,0,30,114,28.58,32.06,119.77,118.96,-8.39,-10.77,-48.5,18,86,STRIKE,0,
+"curve sweep, Speed 15 (SANDIE)",cL09,15,normal,L,R CURVE,9,8,12,216,0,30,114,28.88,32.44,118.36,117.1,-9.8,-12.63,-56.8,18,86,STRIKE,0,
+"curve sweep, Speed 15 (SANDIE)",cL10,15,normal,L,R CURVE,10,9,12,216,0,30,114,29.18,32.85,116.88,115.13,-11.28,-14.6,-65.7,18,86,BALL,0,
+"curve sweep, Speed 15 (SANDIE)",cL11,15,normal,L,R CURVE,11,10,12,216,0,31,114,29.5,33.28,115.32,113.04,-12.84,-16.69,-75.1,18,86,BALL,0,
+"curve sweep, Speed 15 (SANDIE)",cL12,15,normal,L,R CURVE,12,11,12,216,0,31,114,29.84,33.74,113.68,110.82,-14.48,-18.91,-85.1,18,86,BALL,0,
+"curve sweep, Speed 15 (SANDIE)",cL13,15,normal,L,R CURVE,13,12,12,216,0,32,114,30.2,34.23,111.94,108.45,-16.22,-21.28,-95.8,18,86,BALL,0,
+"curve sweep, Speed 15 (SANDIE)",cL14,15,normal,L,R CURVE,14,13,12,216,0,32,114,30.58,34.76,110.1,105.91,-18.06,-23.82,-107.2,18,86,BALL,0,
+"curve sweep, Speed 15 (SANDIE)",cL15,15,normal,L,R CURVE,15,14,12,216,0,33,114,30.98,35.33,108.16,103.17,-20.0,-26.57,-119.5,18,86,BALL,0,
+straight reference,sp08_straight,8,normal,none,-,,,12,216,0,0,114,29.87,33.19,128.12,129.69,0.0,0.0,0.0,18,77,STRIKE,0,Speed set to 8
+"curve sweep, Speed 8",v08R00,8,normal,R,L CURVE,0,1,12,216,0,30,114,30.16,33.56,129.64,131.63,1.52,1.94,8.7,18,77,STRIKE,0,
+"curve sweep, Speed 8",v08R01,8,normal,R,L CURVE,1,1,12,216,0,30,114,30.16,33.56,129.64,131.63,1.52,1.94,8.7,18,77,STRIKE,0,
+"curve sweep, Speed 8",v08R02,8,normal,R,L CURVE,2,2,12,216,0,30,114,30.46,33.94,131.24,133.66,3.12,3.97,17.9,18,77,STRIKE,0,
+"curve sweep, Speed 8",v08R03,8,normal,R,L CURVE,3,2,12,216,0,30,114,30.46,33.94,131.24,133.66,3.12,3.97,17.9,18,77,STRIKE,0,
+"curve sweep, Speed 8",v08R04,8,normal,R,L CURVE,4,3,12,216,0,31,114,30.78,34.35,132.91,135.81,4.79,6.12,27.6,18,77,STRIKE,0,
+"curve sweep, Speed 8",v08R05,8,normal,R,L CURVE,5,4,12,216,0,31,114,31.11,34.78,134.66,138.08,6.54,8.39,37.8,18,77,STRIKE,0,
+"curve sweep, Speed 8",v08R06,8,normal,R,L CURVE,6,5,12,216,0,32,114,31.46,35.23,136.5,140.49,8.38,10.8,48.6,18,77,STRIKE,0,
+"curve sweep, Speed 8",v08R07,8,normal,R,L CURVE,7,6,12,216,0,32,114,31.82,35.72,138.44,143.04,10.32,13.35,60.1,18,77,BALL,0,
+"curve sweep, Speed 8",v08R08,8,normal,R,L CURVE,8,7,12,216,0,33,114,32.21,36.23,140.49,145.77,12.37,16.08,72.4,18,77,BALL,0,
+"curve sweep, Speed 8",v08R09,8,normal,R,L CURVE,9,8,12,216,0,33,114,32.62,36.78,142.67,148.69,14.55,19.01,85.5,18,77,BALL,0,
+"curve sweep, Speed 8",v08R10,8,normal,R,L CURVE,10,9,12,216,0,34,114,33.06,37.38,144.98,151.84,16.86,22.15,99.7,18,77,BALL,0,
+"curve sweep, Speed 8",v08R11,8,normal,R,L CURVE,11,10,12,216,0,35,114,33.53,38.02,147.46,155.24,19.34,25.55,115.0,18,77,BALL,0,
+"curve sweep, Speed 8",v08R12,8,normal,R,L CURVE,12,11,12,216,0,35,114,34.03,38.72,150.1,158.95,21.98,29.27,131.7,18,77,BALL,0,
+"curve sweep, Speed 8",v08R13,8,normal,R,L CURVE,13,12,12,216,0,36,114,34.57,39.49,152.96,163.03,24.84,33.34,150.0,18,77,BALL,0,
+"curve sweep, Speed 8",v08R14,8,normal,R,L CURVE,14,13,12,216,0,37,114,35.15,40.34,156.04,167.53,27.92,37.84,170.3,18,77,BALL,0,
+"curve sweep, Speed 8",v08R15,8,normal,R,L CURVE,15,14,12,216,0,38,114,35.79,41.3,159.42,172.58,31.3,42.89,193.0,18,77,BALL,0,
+"curve sweep, Speed 8",v08L00,8,normal,L,R CURVE,0,1,12,216,0,30,114,30.16,33.56,126.87,128.1,-1.25,-1.59,-7.2,18,77,STRIKE,0,
+"curve sweep, Speed 8",v08L01,8,normal,L,R CURVE,1,1,12,216,0,30,114,30.16,33.56,126.87,128.1,-1.25,-1.59,-7.2,18,77,STRIKE,0,
+"curve sweep, Speed 8",v08L02,8,normal,L,R CURVE,2,2,12,216,0,30,114,30.46,33.94,125.56,126.42,-2.56,-3.26,-14.7,18,77,STRIKE,0,
+"curve sweep, Speed 8",v08L03,8,normal,L,R CURVE,3,2,12,216,0,30,114,30.46,33.94,125.56,126.42,-2.56,-3.26,-14.7,18,77,STRIKE,0,
+"curve sweep, Speed 8",v08L04,8,normal,L,R CURVE,4,3,12,216,0,31,114,30.78,34.35,124.19,124.66,-3.93,-5.03,-22.6,18,77,STRIKE,0,
+"curve sweep, Speed 8",v08L05,8,normal,L,R CURVE,5,4,12,216,0,31,114,31.11,34.78,122.75,122.8,-5.37,-6.89,-31.0,18,77,STRIKE,0,
+"curve sweep, Speed 8",v08L06,8,normal,L,R CURVE,6,5,12,216,0,32,114,31.46,35.23,121.24,120.82,-6.88,-8.87,-39.9,18,77,STRIKE,0,
+"curve sweep, Speed 8",v08L07,8,normal,L,R CURVE,7,6,12,216,0,32,114,31.82,35.72,119.64,118.72,-8.48,-10.97,-49.4,18,77,STRIKE,0,
+"curve sweep, Speed 8",v08L08,8,normal,L,R CURVE,8,7,12,216,0,33,114,32.21,36.23,117.96,116.48,-10.16,-13.21,-59.4,18,77,BALL,0,
+"curve sweep, Speed 8",v08L09,8,normal,L,R CURVE,9,8,12,216,0,33,114,32.62,36.78,116.17,114.08,-11.95,-15.61,-70.2,18,77,BALL,0,
+"curve sweep, Speed 8",v08L10,8,normal,L,R CURVE,10,9,12,216,0,34,114,33.06,37.38,114.27,111.49,-13.85,-18.2,-81.9,18,77,BALL,0,
+"curve sweep, Speed 8",v08L11,8,normal,L,R CURVE,11,10,12,216,0,35,114,33.53,38.02,112.24,108.7,-15.88,-20.99,-94.4,18,77,BALL,0,
+"curve sweep, Speed 8",v08L12,8,normal,L,R CURVE,12,11,12,216,0,35,114,34.03,38.72,110.07,105.65,-18.05,-24.04,-108.2,18,77,BALL,0,
+"curve sweep, Speed 8",v08L13,8,normal,L,R CURVE,13,12,12,216,0,36,114,34.57,39.49,107.72,102.31,-20.4,-27.38,-123.2,18,77,BALL,0,
+"curve sweep, Speed 8",v08L14,8,normal,L,R CURVE,14,13,12,216,0,37,114,35.15,40.34,105.18,98.6,-22.94,-31.08,-139.9,18,77,HIT_BATTER,0,
+"curve sweep, Speed 8",v08L15,8,normal,L,R CURVE,15,14,12,216,0,38,114,35.79,41.3,102.41,94.46,-25.71,-35.23,-158.5,18,77,HIT_BATTER,0,
+straight reference,sp00_straight,0,normal,none,-,,,12,216,0,0,114,34.16,37.96,128.15,129.72,0.0,0.0,0.0,18,67,STRIKE,0,Speed set to 0
+"curve sweep, Speed 0",v00R00,0,normal,R,L CURVE,0,1,12,216,0,35,114,34.61,38.53,130.22,132.35,2.08,2.63,11.8,18,67,STRIKE,0,
+"curve sweep, Speed 0",v00R01,0,normal,R,L CURVE,1,1,12,216,0,35,114,34.61,38.53,130.22,132.35,2.08,2.63,11.8,18,67,STRIKE,0,
+"curve sweep, Speed 0",v00R02,0,normal,R,L CURVE,2,2,12,216,0,36,114,35.09,39.14,132.43,135.17,4.28,5.45,24.5,18,67,STRIKE,0,
+"curve sweep, Speed 0",v00R03,0,normal,R,L CURVE,3,2,12,216,0,36,114,35.09,39.14,132.43,135.17,4.28,5.45,24.5,18,67,STRIKE,0,
+"curve sweep, Speed 0",v00R04,0,normal,R,L CURVE,4,3,12,216,0,36,114,35.6,39.79,134.78,138.19,6.63,8.47,38.1,18,67,STRIKE,0,
+"curve sweep, Speed 0",v00R05,0,normal,R,L CURVE,5,4,12,216,0,37,114,36.14,40.5,137.29,141.46,9.14,11.74,52.9,18,67,BALL,0,
+"curve sweep, Speed 0",v00R06,0,normal,R,L CURVE,6,5,12,216,0,38,114,36.72,41.27,139.98,145.01,11.84,15.3,68.8,18,67,BALL,0,
+"curve sweep, Speed 0",v00R07,0,normal,R,L CURVE,7,6,12,216,0,39,114,37.35,42.1,142.89,148.9,14.75,19.18,86.3,18,67,BALL,0,
+"curve sweep, Speed 0",v00R08,0,normal,R,L CURVE,8,7,12,216,0,40,114,38.03,43.03,146.05,153.18,17.9,23.46,105.6,18,67,BALL,0,
+"curve sweep, Speed 0",v00R09,0,normal,R,L CURVE,9,8,12,216,0,41,114,38.78,44.06,149.5,157.94,21.36,28.22,127.0,18,67,BALL,0,
+"curve sweep, Speed 0",v00R10,0,normal,R,L CURVE,10,9,12,216,0,42,114,39.6,45.22,153.3,163.32,25.16,33.6,151.2,18,67,BALL,0,
+"curve sweep, Speed 0",v00R11,0,normal,R,L CURVE,11,10,12,216,0,43,114,40.51,46.55,157.53,169.47,29.39,39.75,178.9,18,67,BALL,0,
+"curve sweep, Speed 0",v00R12,0,normal,R,L CURVE,12,11,12,216,0,44,114,41.54,48.1,162.29,176.64,34.15,46.92,211.1,18,67,BALL,0,
+"curve sweep, Speed 0",v00R13,0,normal,R,L CURVE,13,12,12,216,0,41,114,42.72,49.66,167.73,183.88,39.59,54.17,243.7,18,67,BALL,0,
+"curve sweep, Speed 0",v00R14,0,normal,R,L CURVE,14,13,12,216,0,37,114,43.95,50.8,173.44,189.15,45.29,59.43,267.4,18,67,BALL,0,
+"curve sweep, Speed 0",v00R15,0,normal,R,L CURVE,15,14,12,216,0,35,114,45.12,52.07,178.84,195.03,50.7,65.31,293.9,18,67,BALL,0,
+"curve sweep, Speed 0",v00L00,0,normal,L,R CURVE,0,1,12,216,0,35,114,34.61,38.53,126.44,127.56,-1.7,-2.16,-9.7,18,67,STRIKE,0,
+"curve sweep, Speed 0",v00L01,0,normal,L,R CURVE,1,1,12,216,0,35,114,34.61,38.53,126.44,127.56,-1.7,-2.16,-9.7,18,67,STRIKE,0,
+"curve sweep, Speed 0",v00L02,0,normal,L,R CURVE,2,2,12,216,0,36,114,35.09,39.14,124.63,125.24,-3.51,-4.47,-20.1,18,67,STRIKE,0,
+"curve sweep, Speed 0",v00L03,0,normal,L,R CURVE,3,2,12,216,0,36,114,35.09,39.14,124.63,125.24,-3.51,-4.47,-20.1,18,67,STRIKE,0,
+"curve sweep, Speed 0",v00L04,0,normal,L,R CURVE,4,3,12,216,0,36,114,35.6,39.79,122.7,122.76,-5.44,-6.96,-31.3,18,67,STRIKE,0,
+"curve sweep, Speed 0",v00L05,0,normal,L,R CURVE,5,4,12,216,0,37,114,36.14,40.5,120.64,120.07,-7.5,-9.64,-43.4,18,67,STRIKE,0,
+"curve sweep, Speed 0",v00L06,0,normal,L,R CURVE,6,5,12,216,0,38,114,36.72,41.27,118.43,117.16,-9.72,-12.56,-56.5,18,67,STRIKE,0,
+"curve sweep, Speed 0",v00L07,0,normal,L,R CURVE,7,6,12,216,0,39,114,37.35,42.1,116.04,113.97,-12.11,-15.75,-70.9,18,67,BALL,0,
+"curve sweep, Speed 0",v00L08,0,normal,L,R CURVE,8,7,12,216,0,40,114,38.03,43.03,113.45,110.46,-14.7,-19.26,-86.7,18,67,BALL,0,
+"curve sweep, Speed 0",v00L09,0,normal,L,R CURVE,9,8,12,216,0,41,114,38.78,44.06,110.61,106.54,-17.53,-23.18,-104.3,18,67,BALL,0,
+"curve sweep, Speed 0",v00L10,0,normal,L,R CURVE,10,9,12,216,0,42,114,39.6,45.22,107.49,102.13,-20.66,-27.59,-124.1,18,67,BALL,0,
+"curve sweep, Speed 0",v00L11,0,normal,L,R CURVE,11,10,12,216,0,43,114,40.51,46.55,104.02,97.08,-24.13,-32.64,-146.9,18,67,HIT_BATTER,0,
+"curve sweep, Speed 0",v00L12,0,normal,L,R CURVE,12,11,12,216,0,45,114,41.54,48.1,100.11,91.18,-28.04,-38.53,-173.4,18,67,HIT_BATTER,0,
+"curve sweep, Speed 0",v00L13,0,normal,L,R CURVE,13,12,12,216,0,46,114,42.72,49.97,95.64,84.09,-32.5,-45.63,-205.3,18,67,HIT_BATTER,0,
+"curve sweep, Speed 0",v00L14,0,normal,L,R CURVE,14,13,12,216,0,46,114,44.09,52.21,90.43,75.56,-37.71,-54.16,-243.7,18,67,BALL,0,
+"curve sweep, Speed 0",v00L15,0,normal,L,R CURVE,15,14,12,216,0,42,114,45.74,54.08,84.15,68.45,-43.99,-61.27,-275.7,18,67,BALL,0,
+which rating each direction uses,xR_lc15_rc0,15,normal,R,L CURVE,15,14,12,216,0,33,114,30.98,35.33,152.52,162.09,24.36,32.36,145.6,18,86,BALL,0,"L CURVE 15, R CURVE 0"
+which rating each direction uses,xL_lc15_rc0,15,normal,L,R CURVE,0,1,12,216,0,28,114,27.07,30.11,127.1,128.39,-1.06,-1.34,-6.0,18,86,STRIKE,0,"L CURVE 15, R CURVE 0"
+which rating each direction uses,xR_lc0_rc15,15,normal,R,L CURVE,0,1,12,216,0,28,114,27.07,30.11,129.45,131.37,1.29,1.63,7.4,18,86,STRIKE,0,"L CURVE 0, R CURVE 15"
+which rating each direction uses,xL_lc0_rc15,15,normal,L,R CURVE,15,14,12,216,0,33,114,30.98,35.33,108.16,103.17,-20.0,-26.57,-119.5,18,86,BALL,0,"L CURVE 0, R CURVE 15"
+DROP 0 vs 15,drop0_straight,15,normal,none,-,,,0,216,0,0,114,26.85,29.83,128.16,129.73,0.0,0.0,0.0,18,86,STRIKE,0,
+DROP 0 vs 15,drop15_straight,15,normal,none,-,,,15,216,0,0,114,26.85,29.83,128.16,129.73,0.0,0.0,0.0,18,86,STRIKE,0,
+DROP 0 vs 15,drop0_R8,15,normal,R,L CURVE,8,7,0,216,0,30,114,28.58,32.06,138.37,142.85,10.22,13.12,59.0,18,86,BALL,0,
+DROP 0 vs 15,drop15_R8,15,normal,R,L CURVE,8,7,15,216,0,30,114,28.58,32.06,138.37,142.85,10.22,13.12,59.0,18,86,BALL,0,
+Down held at release,down_straight,15,Down held,none,-,,,12,216,0,0,114,23.75,26.39,128.1,129.67,-0.06,-0.06,-0.3,18,97,STRIKE,0,faster pitch; same height all the way (no dip)
+Down held at release,down_R8,15,Down held,R,L CURVE,8,7,12,216,0,25,114,24.88,27.84,135.62,139.31,7.46,9.57,43.1,18,97,STRIKE,0,faster pitch; same height all the way (no dip)
+Down held at release,down_R15,15,Down held,R,L CURVE,15,14,12,216,0,27,114,26.31,29.74,145.12,151.94,16.96,22.21,99.9,18,97,BALL,0,faster pitch; same height all the way (no dip)
+Up held (change-up),up_rc15,15,Up held (change-up),none,-,,,12,216,0,0,114,36.96,46.18,132.19,136.73,4.03,7.0,31.5,0,80,BALL,0,"R CURVE 15: the change-up roll passed, ball dropped to the ground and slowed"
+Up held (change-up),up_rc0,15,Up held (change-up),none,-,,,12,216,0,0,114,28.94,32.15,128.13,129.7,-0.03,-0.03,-0.2,18,80,STRIKE,0,"R CURVE 0: roll failed, just a slow pitch"
+tired pitcher (stamina pool 0),tired000_straight,15,normal,none,-,,,12,0,0,0,114,26.85,29.83,128.16,129.73,0.0,0.0,0.0,18,86,STRIKE,0,"fatigue 0; 224 is about the most a game reaches, 255 only by editing memory"
+tired pitcher (stamina pool 0),tired000_R15,15,normal,R,L CURVE,15,14,12,0,0,33,114,30.98,35.33,152.52,162.09,24.36,32.36,145.6,18,86,BALL,0,"fatigue 0; 224 is about the most a game reaches, 255 only by editing memory"
+tired pitcher (stamina pool 0),tired064_straight,15,normal,none,-,,,12,0,64,0,114,27.91,31.01,128.06,129.62,-0.1,-0.11,-0.5,18,83,STRIKE,0,"fatigue 64; 224 is about the most a game reaches, 255 only by editing memory"
+tired pitcher (stamina pool 0),tired064_R15,15,normal,R,L CURVE,15,14,12,0,64,33,114,31.86,36.3,150.48,159.61,22.32,29.88,134.4,18,83,BALL,0,"fatigue 64; 224 is about the most a game reaches, 255 only by editing memory"
+tired pitcher (stamina pool 0),tired128_straight,15,normal,none,-,,,12,0,128,0,114,31.62,35.13,128.08,129.64,-0.08,-0.09,-0.4,18,73,STRIKE,0,"fatigue 128; 224 is about the most a game reaches, 255 only by editing memory"
+tired pitcher (stamina pool 0),tired128_R15,15,normal,R,L CURVE,15,14,12,0,128,38,114,36.2,41.23,151.0,160.17,22.85,30.44,137.0,18,73,BALL,0,"fatigue 128; 224 is about the most a game reaches, 255 only by editing memory"
+tired pitcher (stamina pool 0),tired160_straight,15,normal,none,-,,,12,0,160,0,114,34.78,38.64,128.13,129.7,-0.03,-0.03,-0.2,18,66,STRIKE,0,"fatigue 160; 224 is about the most a game reaches, 255 only by editing memory"
+tired pitcher (stamina pool 0),tired160_R15,15,normal,R,L CURVE,15,14,12,0,160,42,114,39.73,45.2,150.65,159.54,22.49,29.81,134.1,18,66,BALL,0,"fatigue 160; 224 is about the most a game reaches, 255 only by editing memory"
+tired pitcher (stamina pool 0),tired192_straight,15,normal,none,-,,,12,0,192,0,114,39.3,43.67,128.12,129.69,-0.04,-0.04,-0.2,18,59,STRIKE,0,"fatigue 192; 224 is about the most a game reaches, 255 only by editing memory"
+tired pitcher (stamina pool 0),tired192_R15,15,normal,R,L CURVE,15,14,12,0,192,44,114,43.32,48.93,144.28,150.86,16.12,21.13,95.1,18,59,BALL,0,"fatigue 192; 224 is about the most a game reaches, 255 only by editing memory"
+tired pitcher (stamina pool 0),tired224_straight,15,normal,none,-,,,12,0,224,0,114,45.68,50.76,128.1,129.66,-0.06,-0.07,-0.3,18,50,STRIKE,0,"fatigue 224; 224 is about the most a game reaches, 255 only by editing memory"
+tired pitcher (stamina pool 0),tired224_R15,15,normal,R,L CURVE,15,14,12,0,224,50,114,49.24,55.38,140.4,145.67,12.24,15.94,71.7,18,50,BALL,0,"fatigue 224; 224 is about the most a game reaches, 255 only by editing memory"
+tired pitcher (stamina pool 0),tired255_straight,15,normal,none,-,,,12,0,255,0,114,53.74,59.71,128.06,129.63,-0.09,-0.11,-0.5,18,43,STRIKE,0,"fatigue 255; 224 is about the most a game reaches, 255 only by editing memory"
+tired pitcher (stamina pool 0),tired255_R15,15,normal,R,L CURVE,15,14,12,0,255,54,114,53.74,59.71,128.06,129.63,-0.09,-0.11,-0.5,18,43,STRIKE,0,"fatigue 255; 224 is about the most a game reaches, 255 only by editing memory"
