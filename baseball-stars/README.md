@@ -1,6 +1,6 @@
 # Baseball Stars (NES, 1989): what's inside the cartridge
 
-Findings from the GoodEye video on Baseball Stars (coming soon).
+Findings from the GoodEye video **Baseball Stars' Luck Has a Bug??**: https://www.youtube.com/watch?v=GWYuaYCwJZ8
 
 We read the NES game's code, then tested what we found in the running game in an emulator, frame by frame, with
 scripted button presses so every test can be repeated exactly.
