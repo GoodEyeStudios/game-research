@@ -1,0 +1,2561 @@
+team,team_type,roster_slot,slot_use,jersey,weight,acceleration,top_speed,reaction,hands,strength
+Atlanta Falcons,current 1993,0,QB1,12,4,4,5,10,11,2
+Atlanta Falcons,current 1993,1,QB2 (second string),3,5,4,5,10,6,3
+Atlanta Falcons,current 1993,2,HB1,28,5,5,6,4,1,5
+Atlanta Falcons,current 1993,3,HB2 (second string),44,4,5,9,2,2,5
+Atlanta Falcons,current 1993,4,FB,38,4,4,5,5,3,5
+Atlanta Falcons,current 1993,5,offensive line,79,9,9,1,15,15,0
+Atlanta Falcons,current 1993,6,offensive line,66,13,7,1,15,15,0
+Atlanta Falcons,current 1993,7,offensive line,64,9,7,1,11,11,0
+Atlanta Falcons,current 1993,8,offensive line,75,10,7,1,13,13,0
+Atlanta Falcons,current 1993,9,offensive line,70,11,7,1,15,15,0
+Atlanta Falcons,current 1993,10,receiver / tight end / extra,81,3,10,14,9,10,3
+Atlanta Falcons,current 1993,11,receiver / tight end / extra,80,3,12,10,13,13,8
+Atlanta Falcons,current 1993,12,receiver / tight end / extra,85,2,5,7,7,9,4
+Atlanta Falcons,current 1993,13,receiver / tight end / extra,35,3,5,7,4,5,3
+Atlanta Falcons,current 1993,14,receiver / tight end / extra,88,7,3,3,4,3,3
+Atlanta Falcons,current 1993,15,receiver / tight end / extra,83,7,4,6,2,5,2
+Atlanta Falcons,current 1993,16,receiver / tight end / extra,21,3,13,15,13,10,3
+Atlanta Falcons,current 1993,17,receiver / tight end / extra,21,3,4,15,2,10,3
+Atlanta Falcons,current 1993,18,kicker,9,4,13,4,0,0,11
+Atlanta Falcons,current 1993,19,defensive line,76,9,9,9,9,9,9
+Atlanta Falcons,current 1993,20,defensive line,97,9,6,5,6,6,7
+Atlanta Falcons,current 1993,21,defensive line,67,7,5,5,6,6,8
+Atlanta Falcons,current 1993,22,defensive line,99,7,6,6,6,6,6
+Atlanta Falcons,current 1993,23,linebacker,52,6,8,9,2,4,8
+Atlanta Falcons,current 1993,24,linebacker,54,6,10,10,2,3,5
+Atlanta Falcons,current 1993,25,linebacker,58,6,6,8,8,4,10
+Atlanta Falcons,current 1993,26,linebacker,56,7,7,7,2,5,5
+Atlanta Falcons,current 1993,27,defensive back,22,2,12,14,10,2,9
+Atlanta Falcons,current 1993,28,defensive back,39,3,8,8,7,4,7
+Atlanta Falcons,current 1993,29,defensive back,21,3,12,14,10,6,9
+Atlanta Falcons,current 1993,30,defensive back,24,2,7,8,8,2,7
+Atlanta Falcons,current 1993,31,defensive back,42,3,8,10,8,1,9
+Buffalo Bills,current 1993,0,QB1,12,5,4,4,12,11,3
+Buffalo Bills,current 1993,1,QB2 (second string),14,4,2,3,8,5,0
+Buffalo Bills,current 1993,2,HB1,34,4,14,13,14,12,12
+Buffalo Bills,current 1993,3,HB2 (second string),23,4,9,8,5,2,6
+Buffalo Bills,current 1993,4,FB,35,6,4,4,3,3,5
+Buffalo Bills,current 1993,5,offensive line,70,9,11,11,13,13,0
+Buffalo Bills,current 1993,6,offensive line,51,8,12,12,12,12,0
+Buffalo Bills,current 1993,7,offensive line,67,9,11,11,11,11,0
+Buffalo Bills,current 1993,8,offensive line,74,10,11,7,9,9,0
+Buffalo Bills,current 1993,9,offensive line,75,12,11,7,9,9,0
+Buffalo Bills,current 1993,10,receiver / tight end / extra,83,3,11,9,9,10,7
+Buffalo Bills,current 1993,11,receiver / tight end / extra,82,3,6,7,5,6,5
+Buffalo Bills,current 1993,12,receiver / tight end / extra,80,3,5,10,2,7,3
+Buffalo Bills,current 1993,13,receiver / tight end / extra,81,2,5,6,4,2,2
+Buffalo Bills,current 1993,14,receiver / tight end / extra,88,7,5,5,3,6,4
+Buffalo Bills,current 1993,15,receiver / tight end / extra,84,7,5,4,2,5,4
+Buffalo Bills,current 1993,16,receiver / tight end / extra,23,4,5,9,6,3,4
+Buffalo Bills,current 1993,17,receiver / tight end / extra,37,3,5,8,5,10,4
+Buffalo Bills,current 1993,18,kicker,2,3,10,4,0,0,10
+Buffalo Bills,current 1993,19,defensive line,90,8,10,10,10,10,10
+Buffalo Bills,current 1993,20,defensive line,73,8,10,10,11,10,11
+Buffalo Bills,current 1993,21,defensive line,91,8,10,11,11,13,13
+Buffalo Bills,current 1993,22,defensive line,78,8,11,11,12,12,14
+Buffalo Bills,current 1993,23,linebacker,53,5,10,9,8,7,9
+Buffalo Bills,current 1993,24,linebacker,55,6,7,6,8,5,10
+Buffalo Bills,current 1993,25,linebacker,97,6,12,9,8,9,13
+Buffalo Bills,current 1993,26,linebacker,56,6,11,11,12,8,14
+Buffalo Bills,current 1993,27,defensive back,29,2,10,12,10,4,8
+Buffalo Bills,current 1993,28,defensive back,47,3,8,8,8,1,8
+Buffalo Bills,current 1993,29,defensive back,37,3,12,15,12,10,11
+Buffalo Bills,current 1993,30,defensive back,28,3,7,9,9,1,7
+Buffalo Bills,current 1993,31,defensive back,20,4,10,12,10,15,8
+Chicago Bears,current 1993,0,QB1,4,5,7,7,10,10,6
+Chicago Bears,current 1993,1,QB2 (second string),10,4,3,3,7,2,0
+Chicago Bears,current 1993,2,HB1,35,5,8,9,5,7,6
+Chicago Bears,current 1993,3,HB2 (second string),33,5,6,7,5,3,4
+Chicago Bears,current 1993,4,FB,45,8,4,9,1,6,9
+Chicago Bears,current 1993,5,offensive line,70,9,10,6,12,12,0
+Chicago Bears,current 1993,6,offensive line,62,9,10,6,12,12,0
+Chicago Bears,current 1993,7,offensive line,58,9,7,7,7,7,0
+Chicago Bears,current 1993,8,offensive line,73,9,7,7,7,7,0
+Chicago Bears,current 1993,9,offensive line,78,9,10,8,2,2,0
+Chicago Bears,current 1993,10,receiver / tight end / extra,87,3,7,6,8,8,5
+Chicago Bears,current 1993,11,receiver / tight end / extra,82,3,9,9,5,9,5
+Chicago Bears,current 1993,12,receiver / tight end / extra,80,3,4,4,2,4,2
+Chicago Bears,current 1993,13,receiver / tight end / extra,81,3,5,7,4,5,3
+Chicago Bears,current 1993,14,receiver / tight end / extra,85,8,4,5,3,5,6
+Chicago Bears,current 1993,15,receiver / tight end / extra,48,7,2,4,2,4,4
+Chicago Bears,current 1993,16,receiver / tight end / extra,80,3,7,10,6,8,2
+Chicago Bears,current 1993,17,receiver / tight end / extra,80,3,7,10,6,8,2
+Chicago Bears,current 1993,18,kicker,6,3,3,4,0,0,6
+Chicago Bears,current 1993,19,defensive line,93,8,4,6,5,5,5
+Chicago Bears,current 1993,20,defensive line,72,11,7,7,7,7,7
+Chicago Bears,current 1993,21,defensive line,76,8,7,8,7,7,8
+Chicago Bears,current 1993,22,defensive line,95,8,8,11,9,6,9
+Chicago Bears,current 1993,23,linebacker,54,6,8,7,4,4,6
+Chicago Bears,current 1993,24,linebacker,51,5,6,6,2,1,6
+Chicago Bears,current 1993,25,linebacker,55,6,10,9,13,12,12
+Chicago Bears,current 1993,26,linebacker,92,6,8,10,10,7,11
+Chicago Bears,current 1993,27,defensive back,37,4,13,12,12,1,13
+Chicago Bears,current 1993,28,defensive back,24,3,10,10,10,1,10
+Chicago Bears,current 1993,29,defensive back,47,3,13,13,12,1,12
+Chicago Bears,current 1993,30,defensive back,32,3,10,10,10,4,10
+Chicago Bears,current 1993,31,defensive back,20,3,11,10,9,1,10
+Cincinnati Bengals,current 1993,0,QB1,15,4,4,4,7,5,2
+Cincinnati Bengals,current 1993,1,QB2 (second string),10,5,4,5,6,9,7
+Cincinnati Bengals,current 1993,2,HB1,28,5,10,12,12,7,10
+Cincinnati Bengals,current 1993,3,HB2 (second string),44,6,9,8,5,6,2
+Cincinnati Bengals,current 1993,4,FB,42,5,3,3,2,1,4
+Cincinnati Bengals,current 1993,5,offensive line,77,9,7,5,9,9,0
+Cincinnati Bengals,current 1993,6,offensive line,64,9,8,4,10,10,0
+Cincinnati Bengals,current 1993,7,offensive line,65,9,7,5,9,9,0
+Cincinnati Bengals,current 1993,8,offensive line,61,10,7,5,9,9,0
+Cincinnati Bengals,current 1993,9,offensive line,63,10,8,6,10,10,0
+Cincinnati Bengals,current 1993,10,receiver / tight end / extra,81,3,7,7,2,4,3
+Cincinnati Bengals,current 1993,11,receiver / tight end / extra,89,2,8,7,2,4,1
+Cincinnati Bengals,current 1993,12,receiver / tight end / extra,88,4,5,6,3,5,2
+Cincinnati Bengals,current 1993,13,receiver / tight end / extra,80,4,5,8,5,5,1
+Cincinnati Bengals,current 1993,14,receiver / tight end / extra,48,7,4,4,4,5,3
+Cincinnati Bengals,current 1993,15,receiver / tight end / extra,82,7,5,6,6,7,2
+Cincinnati Bengals,current 1993,16,receiver / tight end / extra,42,5,7,7,8,11,4
+Cincinnati Bengals,current 1993,17,receiver / tight end / extra,80,4,7,13,6,5,2
+Cincinnati Bengals,current 1993,18,kicker,3,2,5,4,0,0,5
+Cincinnati Bengals,current 1993,19,defensive line,92,9,6,6,5,6,6
+Cincinnati Bengals,current 1993,20,defensive line,97,10,5,5,6,6,7
+Cincinnati Bengals,current 1993,21,defensive line,69,8,7,8,7,7,9
+Cincinnati Bengals,current 1993,22,defensive line,79,10,5,7,6,5,6
+Cincinnati Bengals,current 1993,23,linebacker,50,7,5,8,2,6,6
+Cincinnati Bengals,current 1993,24,linebacker,56,6,6,9,3,2,6
+Cincinnati Bengals,current 1993,25,linebacker,57,6,8,8,10,5,5
+Cincinnati Bengals,current 1993,26,linebacker,94,6,12,10,8,5,6
+Cincinnati Bengals,current 1993,27,defensive back,37,3,9,9,9,2,8
+Cincinnati Bengals,current 1993,28,defensive back,25,3,7,8,7,4,8
+Cincinnati Bengals,current 1993,29,defensive back,39,3,9,9,8,1,9
+Cincinnati Bengals,current 1993,30,defensive back,41,3,8,8,7,1,7
+Cincinnati Bengals,current 1993,31,defensive back,33,6,10,10,10,1,10
+Cleveland Browns,current 1993,0,QB1,19,5,3,3,10,11,1
+Cleveland Browns,current 1993,1,QB2 (second string),12,5,6,7,7,9,5
+Cleveland Browns,current 1993,2,HB1,21,3,6,6,3,8,5
+Cleveland Browns,current 1993,3,HB2 (second string),33,6,5,5,4,5,4
+Cleveland Browns,current 1993,4,FB,34,5,5,10,1,5,10
+Cleveland Browns,current 1993,5,offensive line,66,10,8,4,12,12,0
+Cleveland Browns,current 1993,6,offensive line,72,9,8,4,10,10,0
+Cleveland Browns,current 1993,7,offensive line,63,8,8,4,10,10,0
+Cleveland Browns,current 1993,8,offensive line,68,10,8,4,12,12,0
+Cleveland Browns,current 1993,9,offensive line,69,9,8,4,10,10,0
+Cleveland Browns,current 1993,10,receiver / tight end / extra,83,3,7,8,8,9,3
+Cleveland Browns,current 1993,11,receiver / tight end / extra,1,3,7,9,9,8,5
+Cleveland Browns,current 1993,12,receiver / tight end / extra,85,6,6,7,4,7,4
+Cleveland Browns,current 1993,13,receiver / tight end / extra,84,3,4,6,2,3,2
+Cleveland Browns,current 1993,14,receiver / tight end / extra,81,7,5,5,2,3,2
+Cleveland Browns,current 1993,15,receiver / tight end / extra,89,7,4,4,6,4,2
+Cleveland Browns,current 1993,16,receiver / tight end / extra,23,5,13,10,9,10,5
+Cleveland Browns,current 1993,17,receiver / tight end / extra,21,3,7,9,6,6,2
+Cleveland Browns,current 1993,18,kicker,3,2,5,4,0,0,6
+Cleveland Browns,current 1993,19,defensive line,90,8,9,10,10,10,10
+Cleveland Browns,current 1993,20,defensive line,96,9,9,9,10,11,10
+Cleveland Browns,current 1993,21,defensive line,92,9,11,11,11,11,11
+Cleveland Browns,current 1993,22,defensive line,98,7,10,10,11,11,10
+Cleveland Browns,current 1993,23,linebacker,58,6,7,10,7,7,12
+Cleveland Browns,current 1993,24,linebacker,53,7,9,6,7,7,12
+Cleveland Browns,current 1993,25,linebacker,59,6,10,9,13,11,14
+Cleveland Browns,current 1993,26,linebacker,57,7,8,8,8,7,10
+Cleveland Browns,current 1993,27,defensive back,31,3,11,11,11,4,12
+Cleveland Browns,current 1993,28,defensive back,39,1,8,9,10,1,8
+Cleveland Browns,current 1993,29,defensive back,24,3,10,10,10,2,10
+Cleveland Browns,current 1993,30,defensive back,28,3,10,8,10,6,7
+Cleveland Browns,current 1993,31,defensive back,29,4,9,10,11,2,9
+Dallas Cowboys,current 1993,0,QB1,8,5,5,5,14,13,4
+Dallas Cowboys,current 1993,1,QB2 (second string),7,5,5,5,10,10,4
+Dallas Cowboys,current 1993,2,HB1,22,4,15,15,15,9,15
+Dallas Cowboys,current 1993,3,HB2 (second string),25,3,8,8,8,4,8
+Dallas Cowboys,current 1993,4,FB,48,6,2,7,2,7,4
+Dallas Cowboys,current 1993,5,offensive line,71,10,10,12,14,14,0
+Dallas Cowboys,current 1993,6,offensive line,61,11,10,10,14,14,0
+Dallas Cowboys,current 1993,7,offensive line,53,8,10,10,12,12,0
+Dallas Cowboys,current 1993,8,offensive line,63,9,10,10,12,12,0
+Dallas Cowboys,current 1993,9,offensive line,79,11,10,10,14,14,0
+Dallas Cowboys,current 1993,10,receiver / tight end / extra,88,4,15,13,13,15,15
+Dallas Cowboys,current 1993,11,receiver / tight end / extra,80,4,6,11,2,7,4
+Dallas Cowboys,current 1993,12,receiver / tight end / extra,82,4,6,9,1,4,3
+Dallas Cowboys,current 1993,13,receiver / tight end / extra,85,3,6,8,1,3,2
+Dallas Cowboys,current 1993,14,receiver / tight end / extra,84,6,5,8,5,9,5
+Dallas Cowboys,current 1993,15,receiver / tight end / extra,87,7,5,3,3,3,2
+Dallas Cowboys,current 1993,16,receiver / tight end / extra,29,3,8,10,6,9,3
+Dallas Cowboys,current 1993,17,receiver / tight end / extra,85,3,5,6,3,7,2
+Dallas Cowboys,current 1993,18,kicker,2,3,8,4,0,0,5
+Dallas Cowboys,current 1993,19,defensive line,92,8,11,12,12,14,11
+Dallas Cowboys,current 1993,20,defensive line,75,8,10,11,11,14,14
+Dallas Cowboys,current 1993,21,defensive line,67,8,10,11,11,14,14
+Dallas Cowboys,current 1993,22,defensive line,94,7,12,13,12,12,11
+Dallas Cowboys,current 1993,23,linebacker,57,6,12,9,12,12,14
+Dallas Cowboys,current 1993,24,linebacker,58,5,10,9,10,8,14
+Dallas Cowboys,current 1993,25,linebacker,55,6,14,10,11,13,13
+Dallas Cowboys,current 1993,26,linebacker,51,6,13,9,11,13,15
+Dallas Cowboys,current 1993,27,defensive back,26,2,15,15,15,4,15
+Dallas Cowboys,current 1993,28,defensive back,23,3,10,11,10,1,9
+Dallas Cowboys,current 1993,29,defensive back,24,3,15,15,15,2,15
+Dallas Cowboys,current 1993,30,defensive back,47,3,9,11,10,1,10
+Dallas Cowboys,current 1993,31,defensive back,27,3,14,14,13,4,14
+Denver Broncos,current 1993,0,QB1,7,5,5,5,8,13,3
+Denver Broncos,current 1993,1,QB2 (second string),8,3,4,3,4,1,0
+Denver Broncos,current 1993,2,HB1,33,4,8,7,5,4,5
+Denver Broncos,current 1993,3,HB2 (second string),20,4,5,5,5,2,4
+Denver Broncos,current 1993,4,FB,39,6,2,5,2,3,6
+Denver Broncos,current 1993,5,offensive line,75,10,7,3,9,9,0
+Denver Broncos,current 1993,6,offensive line,78,9,7,1,9,9,0
+Denver Broncos,current 1993,7,offensive line,72,8,7,3,9,9,0
+Denver Broncos,current 1993,8,offensive line,67,9,7,1,9,9,0
+Denver Broncos,current 1993,9,offensive line,76,9,7,3,9,9,0
+Denver Broncos,current 1993,10,receiver / tight end / extra,86,2,5,8,6,6,3
+Denver Broncos,current 1993,11,receiver / tight end / extra,87,4,5,5,3,4,3
+Denver Broncos,current 1993,12,receiver / tight end / extra,82,3,5,4,6,6,2
+Denver Broncos,current 1993,13,receiver / tight end / extra,81,4,4,6,2,3,2
+Denver Broncos,current 1993,14,receiver / tight end / extra,89,7,5,6,4,2,2
+Denver Broncos,current 1993,15,receiver / tight end / extra,84,6,5,7,6,9,5
+Denver Broncos,current 1993,16,receiver / tight end / extra,86,2,7,9,5,9,2
+Denver Broncos,current 1993,17,receiver / tight end / extra,86,2,8,9,10,9,2
+Denver Broncos,current 1993,18,kicker,9,3,4,4,0,0,12
+Denver Broncos,current 1993,19,defensive line,99,8,7,7,6,6,6
+Denver Broncos,current 1993,20,defensive line,92,8,5,5,6,7,7
+Denver Broncos,current 1993,21,defensive line,71,8,6,6,8,7,9
+Denver Broncos,current 1993,22,defensive line,90,9,7,7,5,5,6
+Denver Broncos,current 1993,23,linebacker,51,7,6,8,7,6,4
+Denver Broncos,current 1993,24,linebacker,54,6,7,9,10,7,11
+Denver Broncos,current 1993,25,linebacker,77,6,11,9,12,6,8
+Denver Broncos,current 1993,26,linebacker,73,6,14,10,10,7,10
+Denver Broncos,current 1993,27,defensive back,34,3,11,12,11,4,11
+Denver Broncos,current 1993,28,defensive back,21,3,7,8,7,2,8
+Denver Broncos,current 1993,29,defensive back,29,2,11,12,11,2,11
+Denver Broncos,current 1993,30,defensive back,24,3,7,8,7,2,8
+Denver Broncos,current 1993,31,defensive back,49,4,11,14,11,8,14
+Detroit Lions,current 1993,0,QB1,11,4,6,5,8,8,3
+Detroit Lions,current 1993,1,QB2 (second string),9,3,4,5,10,7,1
+Detroit Lions,current 1993,2,HB1,20,4,15,13,12,6,10
+Detroit Lions,current 1993,3,HB2 (second string),34,5,4,4,2,1,2
+Detroit Lions,current 1993,4,FB,26,5,4,4,2,2,6
+Detroit Lions,current 1993,5,offensive line,75,9,8,8,8,8,0
+Detroit Lions,current 1993,6,offensive line,64,9,6,6,6,6,0
+Detroit Lions,current 1993,7,offensive line,64,9,7,7,7,7,0
+Detroit Lions,current 1993,8,offensive line,72,9,6,6,6,6,0
+Detroit Lions,current 1993,9,offensive line,76,9,8,8,8,8,0
+Detroit Lions,current 1993,10,receiver / tight end / extra,80,3,9,10,9,10,3
+Detroit Lions,current 1993,11,receiver / tight end / extra,86,3,7,8,5,7,3
+Detroit Lions,current 1993,12,receiver / tight end / extra,87,2,6,6,3,3,1
+Detroit Lions,current 1993,13,receiver / tight end / extra,84,4,10,11,11,9,8
+Detroit Lions,current 1993,14,receiver / tight end / extra,89,7,2,3,3,4,4
+Detroit Lions,current 1993,15,receiver / tight end / extra,82,7,2,3,5,3,3
+Detroit Lions,current 1993,16,receiver / tight end / extra,23,2,12,13,15,14,3
+Detroit Lions,current 1993,17,receiver / tight end / extra,23,2,7,13,7,14,3
+Detroit Lions,current 1993,18,kicker,4,3,8,4,0,0,10
+Detroit Lions,current 1993,19,defensive line,93,9,8,9,8,8,7
+Detroit Lions,current 1993,20,defensive line,90,9,7,6,7,7,8
+Detroit Lions,current 1993,21,defensive line,96,10,7,8,8,8,9
+Detroit Lions,current 1993,22,defensive line,94,9,8,9,9,7,7
+Detroit Lions,current 1993,23,linebacker,58,6,4,7,8,6,6
+Detroit Lions,current 1993,24,linebacker,54,7,9,9,13,8,6
+Detroit Lions,current 1993,25,linebacker,56,6,15,11,14,9,15
+Detroit Lions,current 1993,26,linebacker,59,7,6,8,9,3,5
+Detroit Lions,current 1993,27,defensive back,39,3,11,12,11,8,11
+Detroit Lions,current 1993,28,defensive back,38,2,8,9,9,8,9
+Detroit Lions,current 1993,29,defensive back,32,3,10,10,10,1,10
+Detroit Lions,current 1993,30,defensive back,33,3,9,8,9,1,9
+Detroit Lions,current 1993,31,defensive back,35,3,10,10,10,8,10
+Green Bay Packers,current 1993,0,QB1,4,5,6,7,11,9,5
+Green Bay Packers,current 1993,1,QB2 (second string),8,5,3,3,4,5,1
+Green Bay Packers,current 1993,2,HB1,32,5,7,6,2,6,4
+Green Bay Packers,current 1993,3,HB2 (second string),39,5,6,5,2,3,5
+Green Bay Packers,current 1993,4,FB,42,5,2,5,2,3,6
+Green Bay Packers,current 1993,5,offensive line,71,10,8,4,12,12,0
+Green Bay Packers,current 1993,6,offensive line,52,9,7,3,11,11,0
+Green Bay Packers,current 1993,7,offensive line,63,9,7,3,13,13,0
+Green Bay Packers,current 1993,8,offensive line,65,11,7,3,11,11,0
+Green Bay Packers,current 1993,9,offensive line,79,8,7,3,13,13,0
+Green Bay Packers,current 1993,10,receiver / tight end / extra,84,4,15,14,15,15,15
+Green Bay Packers,current 1993,11,receiver / tight end / extra,85,3,6,5,1,4,3
+Green Bay Packers,current 1993,12,receiver / tight end / extra,82,3,5,4,3,5,2
+Green Bay Packers,current 1993,13,receiver / tight end / extra,87,2,4,5,4,4,2
+Green Bay Packers,current 1993,14,receiver / tight end / extra,80,6,5,6,5,8,6
+Green Bay Packers,current 1993,15,receiver / tight end / extra,86,7,4,4,4,3,1
+Green Bay Packers,current 1993,16,receiver / tight end / extra,81,2,8,9,6,6,2
+Green Bay Packers,current 1993,17,receiver / tight end / extra,27,3,9,9,4,4,2
+Green Bay Packers,current 1993,18,kicker,13,4,12,4,0,0,8
+Green Bay Packers,current 1993,19,defensive line,92,9,13,12,13,13,9
+Green Bay Packers,current 1993,20,defensive line,64,10,6,6,7,7,9
+Green Bay Packers,current 1993,21,defensive line,77,8,8,8,10,7,12
+Green Bay Packers,current 1993,22,defensive line,62,9,9,9,8,7,7
+Green Bay Packers,current 1993,23,linebacker,59,6,7,8,4,2,10
+Green Bay Packers,current 1993,24,linebacker,91,7,8,7,7,7,4
+Green Bay Packers,current 1993,25,linebacker,53,6,7,7,8,6,8
+Green Bay Packers,current 1993,26,linebacker,90,6,10,9,11,6,10
+Green Bay Packers,current 1993,27,defensive back,27,2,10,10,10,6,10
+Green Bay Packers,current 1993,28,defensive back,21,3,7,6,8,1,9
+Green Bay Packers,current 1993,29,defensive back,47,4,10,10,10,4,10
+Green Bay Packers,current 1993,30,defensive back,31,3,7,6,7,1,10
+Green Bay Packers,current 1993,31,defensive back,36,4,10,10,10,2,10
+Houston Oilers,current 1993,0,QB1,1,5,5,6,12,15,4
+Houston Oilers,current 1993,1,QB2 (second string),14,4,6,3,11,0,0
+Houston Oilers,current 1993,2,HB1,44,5,11,12,11,12,13
+Houston Oilers,current 1993,3,HB2 (second string),33,6,4,4,2,1,3
+Houston Oilers,current 1993,4,FB,32,4,2,3,2,1,4
+Houston Oilers,current 1993,5,offensive line,77,10,9,3,15,15,0
+Houston Oilers,current 1993,6,offensive line,63,9,9,3,13,13,0
+Houston Oilers,current 1993,7,offensive line,74,9,15,1,15,15,0
+Houston Oilers,current 1993,8,offensive line,66,9,9,3,13,13,0
+Houston Oilers,current 1993,9,offensive line,73,10,9,3,15,15,0
+Houston Oilers,current 1993,10,receiver / tight end / extra,81,2,10,9,5,10,6
+Houston Oilers,current 1993,11,receiver / tight end / extra,84,4,10,9,9,12,5
+Houston Oilers,current 1993,12,receiver / tight end / extra,89,2,7,7,6,7,1
+Houston Oilers,current 1993,13,receiver / tight end / extra,80,3,9,11,9,12,7
+Houston Oilers,current 1993,14,receiver / tight end / extra,87,2,3,5,2,4,2
+Houston Oilers,current 1993,15,receiver / tight end / extra,83,3,4,7,4,7,4
+Houston Oilers,current 1993,16,receiver / tight end / extra,32,4,7,8,6,9,3
+Houston Oilers,current 1993,17,receiver / tight end / extra,89,2,5,10,2,8,2
+Houston Oilers,current 1993,18,kicker,3,4,6,4,0,0,9
+Houston Oilers,current 1993,19,defensive line,95,8,12,12,12,13,11
+Houston Oilers,current 1993,20,defensive line,79,8,8,8,9,8,12
+Houston Oilers,current 1993,21,defensive line,99,12,9,9,8,6,13
+Houston Oilers,current 1993,22,defensive line,96,9,10,10,11,8,11
+Houston Oilers,current 1993,23,linebacker,57,7,15,12,15,14,12
+Houston Oilers,current 1993,24,linebacker,53,7,9,9,13,10,12
+Houston Oilers,current 1993,25,linebacker,54,7,10,9,12,10,15
+Houston Oilers,current 1993,26,linebacker,50,6,10,10,13,10,13
+Houston Oilers,current 1993,27,defensive back,28,3,14,14,13,6,14
+Houston Oilers,current 1993,28,defensive back,24,3,13,12,13,6,12
+Houston Oilers,current 1993,29,defensive back,21,3,14,14,14,12,13
+Houston Oilers,current 1993,30,defensive back,29,3,12,12,13,1,13
+Houston Oilers,current 1993,31,defensive back,25,4,11,12,13,6,14
+Indianapolis Colts,current 1993,0,QB1,11,5,4,3,8,10,2
+Indianapolis Colts,current 1993,1,QB2 (second string),10,4,3,3,5,5,0
+Indianapolis Colts,current 1993,2,HB1,23,4,9,9,5,9,5
+Indianapolis Colts,current 1993,3,HB2 (second string),32,4,4,4,4,4,3
+Indianapolis Colts,current 1993,4,FB,44,6,2,3,2,1,4
+Indianapolis Colts,current 1993,5,offensive line,67,9,7,3,13,13,0
+Indianapolis Colts,current 1993,6,offensive line,69,8,6,2,12,12,0
+Indianapolis Colts,current 1993,7,offensive line,63,9,6,2,12,12,0
+Indianapolis Colts,current 1993,8,offensive line,74,10,6,2,12,12,0
+Indianapolis Colts,current 1993,9,offensive line,71,12,6,2,14,14,0
+Indianapolis Colts,current 1993,10,receiver / tight end / extra,85,3,10,10,8,10,3
+Indianapolis Colts,current 1993,11,receiver / tight end / extra,84,3,9,10,8,9,4
+Indianapolis Colts,current 1993,12,receiver / tight end / extra,83,3,3,3,5,4,1
+Indianapolis Colts,current 1993,13,receiver / tight end / extra,80,2,7,5,3,6,1
+Indianapolis Colts,current 1993,14,receiver / tight end / extra,88,7,5,6,7,7,4
+Indianapolis Colts,current 1993,15,receiver / tight end / extra,81,7,3,4,5,5,2
+Indianapolis Colts,current 1993,16,receiver / tight end / extra,83,4,11,10,11,10,2
+Indianapolis Colts,current 1993,17,receiver / tight end / extra,83,3,11,10,11,10,2
+Indianapolis Colts,current 1993,18,kicker,4,3,8,4,0,0,2
+Indianapolis Colts,current 1993,19,defensive line,90,8,6,7,5,4,8
+Indianapolis Colts,current 1993,20,defensive line,98,8,5,6,5,6,6
+Indianapolis Colts,current 1993,21,defensive line,61,8,5,5,5,6,7
+Indianapolis Colts,current 1993,22,defensive line,95,8,6,6,6,6,5
+Indianapolis Colts,current 1993,23,linebacker,51,5,8,7,8,8,13
+Indianapolis Colts,current 1993,24,linebacker,97,6,6,8,7,7,7
+Indianapolis Colts,current 1993,25,linebacker,55,6,8,7,6,8,7
+Indianapolis Colts,current 1993,26,linebacker,50,6,10,9,5,7,12
+Indianapolis Colts,current 1993,27,defensive back,37,2,11,11,11,4,14
+Indianapolis Colts,current 1993,28,defensive back,33,3,9,10,10,1,13
+Indianapolis Colts,current 1993,29,defensive back,38,3,11,11,11,2,14
+Indianapolis Colts,current 1993,30,defensive back,45,2,10,10,9,4,13
+Indianapolis Colts,current 1993,31,defensive back,36,4,10,11,12,2,14
+Kansas City Chiefs,current 1993,0,QB1,19,3,4,3,14,10,0
+Kansas City Chiefs,current 1993,1,QB2 (second string),17,4,5,4,11,8,2
+Kansas City Chiefs,current 1993,2,HB1,23,7,9,9,3,4,7
+Kansas City Chiefs,current 1993,3,HB2 (second string),32,4,10,9,3,5,8
+Kansas City Chiefs,current 1993,4,FB,35,8,4,9,2,3,9
+Kansas City Chiefs,current 1993,5,offensive line,76,10,10,4,12,12,0
+Kansas City Chiefs,current 1993,6,offensive line,79,9,7,3,9,9,0
+Kansas City Chiefs,current 1993,7,offensive line,61,10,7,3,9,9,0
+Kansas City Chiefs,current 1993,8,offensive line,72,10,7,3,9,9,0
+Kansas City Chiefs,current 1993,9,offensive line,77,10,7,3,9,9,0
+Kansas City Chiefs,current 1993,10,receiver / tight end / extra,84,2,9,10,9,7,3
+Kansas City Chiefs,current 1993,11,receiver / tight end / extra,88,2,8,10,6,6,3
+Kansas City Chiefs,current 1993,12,receiver / tight end / extra,81,3,5,4,6,4,2
+Kansas City Chiefs,current 1993,13,receiver / tight end / extra,82,4,4,7,8,5,3
+Kansas City Chiefs,current 1993,14,receiver / tight end / extra,85,7,4,4,3,3,3
+Kansas City Chiefs,current 1993,15,receiver / tight end / extra,89,7,4,4,3,4,3
+Kansas City Chiefs,current 1993,16,receiver / tight end / extra,44,6,8,8,5,12,2
+Kansas City Chiefs,current 1993,17,receiver / tight end / extra,34,3,9,12,8,2,4
+Kansas City Chiefs,current 1993,18,kicker,8,4,9,4,0,0,15
+Kansas City Chiefs,current 1993,19,defensive line,90,8,8,10,10,10,11
+Kansas City Chiefs,current 1993,20,defensive line,75,10,7,7,9,8,9
+Kansas City Chiefs,current 1993,21,defensive line,97,10,7,6,8,8,11
+Kansas City Chiefs,current 1993,22,defensive line,98,9,7,9,9,7,8
+Kansas City Chiefs,current 1993,23,linebacker,51,6,8,11,11,7,9
+Kansas City Chiefs,current 1993,24,linebacker,91,6,10,8,8,9,12
+Kansas City Chiefs,current 1993,25,linebacker,54,7,6,10,11,14,13
+Kansas City Chiefs,current 1993,26,linebacker,58,6,14,12,13,7,14
+Kansas City Chiefs,current 1993,27,defensive back,29,3,12,13,12,2,13
+Kansas City Chiefs,current 1993,28,defensive back,34,3,14,14,14,14,13
+Kansas City Chiefs,current 1993,29,defensive back,31,3,13,13,12,2,12
+Kansas City Chiefs,current 1993,30,defensive back,21,2,12,12,13,1,13
+Kansas City Chiefs,current 1993,31,defensive back,30,5,11,11,14,2,14
+Los Angeles Raiders,current 1993,0,QB1,15,5,7,6,10,7,5
+Los Angeles Raiders,current 1993,1,QB2 (second string),12,4,3,4,7,3,1
+Los Angeles Raiders,current 1993,2,HB1,38,6,6,6,7,7,4
+Los Angeles Raiders,current 1993,3,HB2 (second string),22,5,9,9,4,2,8
+Los Angeles Raiders,current 1993,4,FB,35,6,6,6,1,7,2
+Los Angeles Raiders,current 1993,5,offensive line,68,10,7,7,7,7,0
+Los Angeles Raiders,current 1993,6,offensive line,76,9,8,8,8,8,0
+Los Angeles Raiders,current 1993,7,offensive line,72,10,8,6,8,8,0
+Los Angeles Raiders,current 1993,8,offensive line,65,10,8,6,8,8,0
+Los Angeles Raiders,current 1993,9,offensive line,77,9,7,7,7,7,0
+Los Angeles Raiders,current 1993,10,receiver / tight end / extra,81,3,8,8,8,9,2
+Los Angeles Raiders,current 1993,11,receiver / tight end / extra,83,2,6,10,4,6,2
+Los Angeles Raiders,current 1993,12,receiver / tight end / extra,89,3,4,12,1,2,1
+Los Angeles Raiders,current 1993,13,receiver / tight end / extra,80,4,4,8,2,2,2
+Los Angeles Raiders,current 1993,14,receiver / tight end / extra,88,6,5,6,6,6,3
+Los Angeles Raiders,current 1993,15,receiver / tight end / extra,87,7,4,4,5,4,3
+Los Angeles Raiders,current 1993,16,receiver / tight end / extra,41,6,9,8,9,12,3
+Los Angeles Raiders,current 1993,17,receiver / tight end / extra,81,3,7,10,10,7,3
+Los Angeles Raiders,current 1993,18,kicker,18,3,15,4,0,0,2
+Los Angeles Raiders,current 1993,19,defensive line,75,8,10,10,11,10,9
+Los Angeles Raiders,current 1993,20,defensive line,97,9,7,6,8,7,12
+Los Angeles Raiders,current 1993,21,defensive line,74,9,7,7,7,6,13
+Los Angeles Raiders,current 1993,22,defensive line,93,8,11,12,10,7,10
+Los Angeles Raiders,current 1993,23,linebacker,51,6,9,10,11,10,11
+Los Angeles Raiders,current 1993,24,linebacker,59,7,12,8,8,4,9
+Los Angeles Raiders,current 1993,25,linebacker,50,5,12,8,6,13,12
+Los Angeles Raiders,current 1993,26,linebacker,99,6,10,8,12,8,9
+Los Angeles Raiders,current 1993,27,defensive back,36,3,14,14,14,8,13
+Los Angeles Raiders,current 1993,28,defensive back,25,3,10,10,10,2,10
+Los Angeles Raiders,current 1993,29,defensive back,48,3,11,11,11,2,12
+Los Angeles Raiders,current 1993,30,defensive back,46,3,12,12,12,6,14
+Los Angeles Raiders,current 1993,31,defensive back,20,4,8,8,9,1,10
+Los Angeles Rams,current 1993,0,QB1,11,5,6,5,10,11,4
+Los Angeles Rams,current 1993,1,QB2 (second string),14,5,3,3,4,1,1
+Los Angeles Rams,current 1993,2,HB1,43,5,10,11,10,6,12
+Los Angeles Rams,current 1993,3,HB2 (second string),24,5,7,8,8,4,9
+Los Angeles Rams,current 1993,4,FB,36,6,4,5,2,2,5
+Los Angeles Rams,current 1993,5,offensive line,77,10,9,5,13,13,0
+Los Angeles Rams,current 1993,6,offensive line,66,9,9,5,13,13,0
+Los Angeles Rams,current 1993,7,offensive line,61,10,9,5,13,13,0
+Los Angeles Rams,current 1993,8,offensive line,69,10,9,5,13,13,0
+Los Angeles Rams,current 1993,9,offensive line,78,9,9,5,13,13,0
+Los Angeles Rams,current 1993,10,receiver / tight end / extra,80,3,8,10,7,9,3
+Los Angeles Rams,current 1993,11,receiver / tight end / extra,83,2,7,11,6,7,2
+Los Angeles Rams,current 1993,12,receiver / tight end / extra,89,3,6,6,6,5,2
+Los Angeles Rams,current 1993,13,receiver / tight end / extra,81,3,8,6,2,3,2
+Los Angeles Rams,current 1993,14,receiver / tight end / extra,88,7,3,4,5,6,3
+Los Angeles Rams,current 1993,15,receiver / tight end / extra,86,7,4,3,4,6,3
+Los Angeles Rams,current 1993,16,receiver / tight end / extra,81,3,7,9,7,11,3
+Los Angeles Rams,current 1993,17,receiver / tight end / extra,81,3,7,9,11,11,3
+Los Angeles Rams,current 1993,18,kicker,10,2,6,4,0,0,7
+Los Angeles Rams,current 1993,19,defensive line,97,8,6,7,6,6,5
+Los Angeles Rams,current 1993,20,defensive line,96,10,4,5,5,5,6
+Los Angeles Rams,current 1993,21,defensive line,90,11,5,5,4,4,7
+Los Angeles Rams,current 1993,22,defensive line,70,8,7,7,6,4,6
+Los Angeles Rams,current 1993,23,linebacker,56,6,9,9,9,6,12
+Los Angeles Rams,current 1993,24,linebacker,53,6,10,10,11,7,5
+Los Angeles Rams,current 1993,25,linebacker,52,6,6,6,3,3,3
+Los Angeles Rams,current 1993,26,linebacker,58,6,6,8,5,7,12
+Los Angeles Rams,current 1993,27,defensive back,41,3,9,10,8,6,8
+Los Angeles Rams,current 1993,28,defensive back,28,2,10,10,8,6,7
+Los Angeles Rams,current 1993,29,defensive back,20,2,10,10,10,8,5
+Los Angeles Rams,current 1993,30,defensive back,31,3,9,10,8,1,8
+Los Angeles Rams,current 1993,31,defensive back,26,4,8,8,8,8,11
+Miami Dolphins,current 1993,0,QB1,13,5,4,4,13,13,3
+Miami Dolphins,current 1993,1,QB2 (second string),19,6,3,3,2,0,2
+Miami Dolphins,current 1993,2,HB1,21,4,10,10,8,5,9
+Miami Dolphins,current 1993,3,HB2 (second string),41,4,6,6,6,4,4
+Miami Dolphins,current 1993,4,FB,44,5,6,8,5,10,5
+Miami Dolphins,current 1993,5,offensive line,78,10,11,1,15,15,0
+Miami Dolphins,current 1993,6,offensive line,69,11,11,1,15,15,0
+Miami Dolphins,current 1993,7,offensive line,65,10,9,1,15,15,0
+Miami Dolphins,current 1993,8,offensive line,61,11,9,1,15,15,0
+Miami Dolphins,current 1993,9,offensive line,74,10,9,1,15,15,0
+Miami Dolphins,current 1993,10,receiver / tight end / extra,1,3,6,7,4,7,2
+Miami Dolphins,current 1993,11,receiver / tight end / extra,80,4,8,9,8,9,6
+Miami Dolphins,current 1993,12,receiver / tight end / extra,85,3,9,10,5,11,4
+Miami Dolphins,current 1993,13,receiver / tight end / extra,83,3,6,9,4,10,2
+Miami Dolphins,current 1993,14,receiver / tight end / extra,88,7,5,7,6,8,4
+Miami Dolphins,current 1993,15,receiver / tight end / extra,84,6,4,3,2,3,4
+Miami Dolphins,current 1993,16,receiver / tight end / extra,81,3,9,9,6,8,2
+Miami Dolphins,current 1993,17,receiver / tight end / extra,82,2,5,8,7,8,3
+Miami Dolphins,current 1993,18,kicker,10,3,11,4,0,0,11
+Miami Dolphins,current 1993,19,defensive line,90,8,10,11,11,11,9
+Miami Dolphins,current 1993,20,defensive line,95,9,9,9,11,12,13
+Miami Dolphins,current 1993,21,defensive line,99,10,9,9,11,12,13
+Miami Dolphins,current 1993,22,defensive line,91,8,10,11,11,12,10
+Miami Dolphins,current 1993,23,linebacker,92,7,9,9,9,7,12
+Miami Dolphins,current 1993,24,linebacker,56,6,7,8,6,6,7
+Miami Dolphins,current 1993,25,linebacker,59,6,8,8,11,10,12
+Miami Dolphins,current 1993,26,linebacker,51,6,14,11,13,9,15
+Miami Dolphins,current 1993,27,defensive back,23,3,11,11,12,4,11
+Miami Dolphins,current 1993,28,defensive back,24,3,10,10,10,6,10
+Miami Dolphins,current 1993,29,defensive back,37,3,13,13,12,8,12
+Miami Dolphins,current 1993,30,defensive back,35,2,10,10,10,1,5
+Miami Dolphins,current 1993,31,defensive back,26,4,9,9,10,4,12
+Minnesota Vikings,current 1993,0,QB1,12,5,3,3,9,6,1
+Minnesota Vikings,current 1993,1,QB2 (second string),9,4,4,3,10,7,1
+Minnesota Vikings,current 1993,2,HB1,21,4,11,12,11,8,11
+Minnesota Vikings,current 1993,3,HB2 (second string),44,3,6,7,6,4,3
+Minnesota Vikings,current 1993,4,FB,87,7,2,3,2,1,5
+Minnesota Vikings,current 1993,5,offensive line,65,10,9,9,9,9,0
+Minnesota Vikings,current 1993,6,offensive line,64,9,9,9,9,9,0
+Minnesota Vikings,current 1993,7,offensive line,60,9,9,9,9,9,0
+Minnesota Vikings,current 1993,8,offensive line,69,10,8,8,8,8,0
+Minnesota Vikings,current 1993,9,offensive line,76,10,8,8,8,8,0
+Minnesota Vikings,current 1993,10,receiver / tight end / extra,82,3,5,7,5,6,2
+Minnesota Vikings,current 1993,11,receiver / tight end / extra,80,4,8,8,7,9,3
+Minnesota Vikings,current 1993,12,receiver / tight end / extra,86,3,4,5,4,4,2
+Minnesota Vikings,current 1993,13,receiver / tight end / extra,84,3,11,12,5,8,3
+Minnesota Vikings,current 1993,14,receiver / tight end / extra,83,6,5,6,4,6,4
+Minnesota Vikings,current 1993,15,receiver / tight end / extra,85,6,4,4,6,4,2
+Minnesota Vikings,current 1993,16,receiver / tight end / extra,84,3,11,12,5,8,3
+Minnesota Vikings,current 1993,17,receiver / tight end / extra,27,2,9,11,7,10,3
+Minnesota Vikings,current 1993,18,kicker,7,5,12,4,0,0,8
+Minnesota Vikings,current 1993,19,defensive line,90,9,8,8,9,6,9
+Minnesota Vikings,current 1993,20,defensive line,97,9,9,10,8,8,10
+Minnesota Vikings,current 1993,21,defensive line,93,8,10,10,9,9,12
+Minnesota Vikings,current 1993,22,defensive line,56,8,8,7,8,7,10
+Minnesota Vikings,current 1993,23,linebacker,51,5,7,7,13,8,15
+Minnesota Vikings,current 1993,24,linebacker,50,6,7,9,12,10,13
+Minnesota Vikings,current 1993,25,linebacker,55,7,9,10,13,10,12
+Minnesota Vikings,current 1993,26,linebacker,91,6,8,9,10,7,5
+Minnesota Vikings,current 1993,27,defensive back,39,3,14,14,14,4,13
+Minnesota Vikings,current 1993,28,defensive back,27,2,10,10,10,6,10
+Minnesota Vikings,current 1993,29,defensive back,26,3,15,15,15,15,15
+Minnesota Vikings,current 1993,30,defensive back,28,3,9,9,8,1,9
+Minnesota Vikings,current 1993,31,defensive back,38,3,12,14,15,10,14
+New England Patriots,current 1993,0,QB1,14,5,3,3,6,6,1
+New England Patriots,current 1993,1,QB2 (second string),16,5,4,4,4,8,2
+New England Patriots,current 1993,2,HB1,43,6,5,6,5,2,6
+New England Patriots,current 1993,3,HB2 (second string),24,4,7,7,5,1,5
+New England Patriots,current 1993,4,FB,36,5,2,3,2,1,5
+New England Patriots,current 1993,5,offensive line,77,9,5,5,5,5,0
+New England Patriots,current 1993,6,offensive line,66,10,5,5,3,3,0
+New England Patriots,current 1993,7,offensive line,61,10,5,5,5,5,0
+New England Patriots,current 1993,8,offensive line,69,9,5,5,3,3,0
+New England Patriots,current 1993,9,offensive line,78,10,5,7,5,5,0
+New England Patriots,current 1993,10,receiver / tight end / extra,80,2,6,7,4,5,1
+New England Patriots,current 1993,11,receiver / tight end / extra,83,4,6,7,4,6,3
+New England Patriots,current 1993,12,receiver / tight end / extra,89,3,5,4,3,5,1
+New England Patriots,current 1993,13,receiver / tight end / extra,81,3,4,6,3,6,2
+New England Patriots,current 1993,14,receiver / tight end / extra,88,6,4,5,6,6,5
+New England Patriots,current 1993,15,receiver / tight end / extra,86,7,4,4,6,4,2
+New England Patriots,current 1993,16,receiver / tight end / extra,81,4,12,8,9,6,5
+New England Patriots,current 1993,17,receiver / tight end / extra,81,4,8,8,7,9,3
+New England Patriots,current 1993,18,kicker,10,4,2,4,0,0,4
+New England Patriots,current 1993,19,defensive line,97,8,7,8,8,7,5
+New England Patriots,current 1993,20,defensive line,96,8,6,6,5,6,7
+New England Patriots,current 1993,21,defensive line,90,9,7,7,6,6,9
+New England Patriots,current 1993,22,defensive line,70,8,7,8,7,7,6
+New England Patriots,current 1993,23,linebacker,56,6,6,9,8,4,10
+New England Patriots,current 1993,24,linebacker,53,6,8,7,10,3,10
+New England Patriots,current 1993,25,linebacker,52,6,8,8,7,12,12
+New England Patriots,current 1993,26,linebacker,58,7,8,8,9,12,5
+New England Patriots,current 1993,27,defensive back,41,3,11,11,12,2,11
+New England Patriots,current 1993,28,defensive back,28,3,9,9,9,4,8
+New England Patriots,current 1993,29,defensive back,20,3,11,12,11,6,11
+New England Patriots,current 1993,30,defensive back,31,3,9,9,8,1,9
+New England Patriots,current 1993,31,defensive back,26,3,11,11,11,6,12
+New Orleans Saints,current 1993,0,QB1,18,4,4,4,10,6,2
+New Orleans Saints,current 1993,1,QB2 (second string),4,4,3,3,8,5,0
+New Orleans Saints,current 1993,2,HB1,21,4,7,8,4,8,5
+New Orleans Saints,current 1993,3,HB2 (second string),32,4,6,8,6,3,7
+New Orleans Saints,current 1993,4,FB,22,6,5,7,4,8,7
+New Orleans Saints,current 1993,5,offensive line,71,9,8,2,14,14,0
+New Orleans Saints,current 1993,6,offensive line,72,10,9,1,15,15,0
+New Orleans Saints,current 1993,7,offensive line,61,7,9,1,15,15,0
+New Orleans Saints,current 1993,8,offensive line,60,10,8,2,14,14,0
+New Orleans Saints,current 1993,9,offensive line,70,9,8,4,14,14,0
+New Orleans Saints,current 1993,10,receiver / tight end / extra,89,3,6,11,4,6,3
+New Orleans Saints,current 1993,11,receiver / tight end / extra,84,4,11,10,12,10,10
+New Orleans Saints,current 1993,12,receiver / tight end / extra,89,3,5,7,3,5,3
+New Orleans Saints,current 1993,13,receiver / tight end / extra,83,4,7,6,2,4,3
+New Orleans Saints,current 1993,14,receiver / tight end / extra,85,7,4,3,6,3,4
+New Orleans Saints,current 1993,15,receiver / tight end / extra,82,7,3,3,4,4,4
+New Orleans Saints,current 1993,16,receiver / tight end / extra,86,3,10,9,8,9,3
+New Orleans Saints,current 1993,17,receiver / tight end / extra,86,3,10,9,3,9,3
+New Orleans Saints,current 1993,18,kicker,7,5,15,4,0,0,13
+New Orleans Saints,current 1993,19,defensive line,93,8,10,11,11,10,8
+New Orleans Saints,current 1993,20,defensive line,69,9,10,9,9,11,11
+New Orleans Saints,current 1993,21,defensive line,94,8,9,9,10,10,12
+New Orleans Saints,current 1993,22,defensive line,73,9,12,11,12,10,10
+New Orleans Saints,current 1993,23,linebacker,57,6,15,12,13,9,15
+New Orleans Saints,current 1993,24,linebacker,51,5,10,11,14,8,15
+New Orleans Saints,current 1993,25,linebacker,53,6,10,11,5,9,5
+New Orleans Saints,current 1993,26,linebacker,99,7,10,11,9,11,5
+New Orleans Saints,current 1993,27,defensive back,41,3,15,15,15,12,15
+New Orleans Saints,current 1993,28,defensive back,26,4,10,10,10,4,10
+New Orleans Saints,current 1993,29,defensive back,27,4,15,15,15,4,15
+New Orleans Saints,current 1993,30,defensive back,37,3,10,10,10,1,10
+New Orleans Saints,current 1993,31,defensive back,29,4,13,13,14,4,15
+New York Giants,current 1993,0,QB1,11,5,3,3,10,4,1
+New York Giants,current 1993,1,QB2 (second string),17,5,2,3,3,0,1
+New York Giants,current 1993,2,HB1,27,5,11,11,11,7,11
+New York Giants,current 1993,3,HB2 (second string),30,3,7,6,1,1,2
+New York Giants,current 1993,4,FB,33,7,6,7,4,2,8
+New York Giants,current 1993,5,offensive line,76,10,8,8,8,8,0
+New York Giants,current 1993,6,offensive line,61,9,7,9,5,5,0
+New York Giants,current 1993,7,offensive line,65,8,8,10,6,6,0
+New York Giants,current 1993,8,offensive line,59,10,8,10,4,4,0
+New York Giants,current 1993,9,offensive line,72,8,8,10,8,8,0
+New York Giants,current 1993,10,receiver / tight end / extra,83,3,7,9,9,8,5
+New York Giants,current 1993,11,receiver / tight end / extra,89,3,6,9,5,9,2
+New York Giants,current 1993,12,receiver / tight end / extra,81,5,4,12,1,2,1
+New York Giants,current 1993,13,receiver / tight end / extra,80,3,4,8,2,2,2
+New York Giants,current 1993,14,receiver / tight end / extra,86,7,3,4,4,3,2
+New York Giants,current 1993,15,receiver / tight end / extra,87,7,3,7,6,5,3
+New York Giants,current 1993,16,receiver / tight end / extra,30,3,14,9,10,9,5
+New York Giants,current 1993,17,receiver / tight end / extra,30,3,10,9,4,9,5
+New York Giants,current 1993,18,kicker,3,3,6,4,0,0,4
+New York Giants,current 1993,19,defensive line,77,9,5,7,7,6,5
+New York Giants,current 1993,20,defensive line,93,8,7,5,6,5,7
+New York Giants,current 1993,21,defensive line,74,8,6,6,5,5,8
+New York Giants,current 1993,22,defensive line,75,9,5,7,7,6,5
+New York Giants,current 1993,23,linebacker,58,6,8,6,8,5,6
+New York Giants,current 1993,24,linebacker,99,7,7,8,7,4,9
+New York Giants,current 1993,25,linebacker,52,7,6,9,7,6,10
+New York Giants,current 1993,26,linebacker,56,6,9,8,5,5,9
+New York Giants,current 1993,27,defensive back,25,3,11,11,12,2,11
+New York Giants,current 1993,28,defensive back,22,3,8,9,9,2,9
+New York Giants,current 1993,29,defensive back,23,4,11,11,12,2,11
+New York Giants,current 1993,30,defensive back,39,3,9,9,8,1,9
+New York Giants,current 1993,31,defensive back,47,4,11,11,11,8,12
+New York Jets,current 1993,0,QB1,7,5,4,4,7,7,3
+New York Jets,current 1993,1,QB2 (second string),8,5,4,4,4,4,3
+New York Jets,current 1993,2,HB1,39,5,9,8,7,5,8
+New York Jets,current 1993,3,HB2 (second string),32,4,7,7,5,1,5
+New York Jets,current 1993,4,FB,30,6,5,7,4,8,7
+New York Jets,current 1993,5,offensive line,69,9,8,6,10,10,0
+New York Jets,current 1993,6,offensive line,62,9,8,6,8,8,0
+New York Jets,current 1993,7,offensive line,53,9,8,6,8,8,0
+New York Jets,current 1993,8,offensive line,67,10,8,6,8,8,0
+New York Jets,current 1993,9,offensive line,66,9,8,8,8,8,0
+New York Jets,current 1993,10,receiver / tight end / extra,85,4,9,9,8,7,4
+New York Jets,current 1993,11,receiver / tight end / extra,87,4,10,8,7,8,3
+New York Jets,current 1993,12,receiver / tight end / extra,81,2,6,7,4,5,1
+New York Jets,current 1993,13,receiver / tight end / extra,82,3,6,5,3,4,2
+New York Jets,current 1993,14,receiver / tight end / extra,83,8,4,6,3,4,4
+New York Jets,current 1993,15,receiver / tight end / extra,80,7,3,3,4,3,3
+New York Jets,current 1993,16,receiver / tight end / extra,81,2,8,8,7,8,2
+New York Jets,current 1993,17,receiver / tight end / extra,82,3,5,9,4,8,3
+New York Jets,current 1993,18,kicker,10,5,7,4,0,0,6
+New York Jets,current 1993,19,defensive line,96,9,7,8,9,6,5
+New York Jets,current 1993,20,defensive line,94,8,8,8,7,4,8
+New York Jets,current 1993,21,defensive line,70,9,7,7,8,8,10
+New York Jets,current 1993,22,defensive line,97,8,7,9,8,9,7
+New York Jets,current 1993,23,linebacker,56,8,5,8,7,9,12
+New York Jets,current 1993,24,linebacker,55,6,6,8,8,5,8
+New York Jets,current 1993,25,linebacker,59,6,9,7,10,9,15
+New York Jets,current 1993,26,linebacker,57,7,5,9,11,7,12
+New York Jets,current 1993,27,defensive back,22,3,11,11,11,1,12
+New York Jets,current 1993,28,defensive back,23,3,10,10,10,4,10
+New York Jets,current 1993,29,defensive back,40,4,11,11,12,4,12
+New York Jets,current 1993,30,defensive back,20,3,10,10,10,2,10
+New York Jets,current 1993,31,defensive back,48,5,10,10,14,12,11
+Philadelphia Eagles,current 1993,0,QB1,12,4,8,9,12,14,6
+Philadelphia Eagles,current 1993,1,QB2 (second string),11,4,3,3,3,0,0
+Philadelphia Eagles,current 1993,2,HB1,34,5,9,12,9,7,11
+Philadelphia Eagles,current 1993,3,HB2 (second string),32,5,6,6,6,4,4
+Philadelphia Eagles,current 1993,4,FB,23,5,6,8,6,5,8
+Philadelphia Eagles,current 1993,5,offensive line,71,10,7,9,5,5,0
+Philadelphia Eagles,current 1993,6,offensive line,62,9,7,9,5,5,0
+Philadelphia Eagles,current 1993,7,offensive line,72,8,7,9,5,5,0
+Philadelphia Eagles,current 1993,8,offensive line,61,11,8,10,4,4,0
+Philadelphia Eagles,current 1993,9,offensive line,78,12,9,11,5,5,0
+Philadelphia Eagles,current 1993,10,receiver / tight end / extra,89,3,6,7,8,7,2
+Philadelphia Eagles,current 1993,11,receiver / tight end / extra,86,4,10,11,12,11,11
+Philadelphia Eagles,current 1993,12,receiver / tight end / extra,81,3,4,5,5,3,1
+Philadelphia Eagles,current 1993,13,receiver / tight end / extra,85,2,6,7,4,2,1
+Philadelphia Eagles,current 1993,14,receiver / tight end / extra,84,7,4,6,5,4,4
+Philadelphia Eagles,current 1993,15,receiver / tight end / extra,87,7,4,5,4,4,4
+Philadelphia Eagles,current 1993,16,receiver / tight end / extra,22,4,7,8,7,13,3
+Philadelphia Eagles,current 1993,17,receiver / tight end / extra,22,4,9,8,12,13,3
+Philadelphia Eagles,current 1993,18,kicker,7,4,9,4,0,0,3
+Philadelphia Eagles,current 1993,19,defensive line,97,7,12,12,12,12,12
+Philadelphia Eagles,current 1993,20,defensive line,77,8,10,10,10,9,11
+Philadelphia Eagles,current 1993,21,defensive line,90,8,10,9,11,9,11
+Philadelphia Eagles,current 1993,22,defensive line,96,9,12,11,12,13,12
+Philadelphia Eagles,current 1993,23,linebacker,59,6,10,11,13,9,13
+Philadelphia Eagles,current 1993,24,linebacker,57,6,9,7,7,6,10
+Philadelphia Eagles,current 1993,25,linebacker,56,6,9,9,11,8,15
+Philadelphia Eagles,current 1993,26,linebacker,51,5,8,9,10,12,15
+Philadelphia Eagles,current 1993,27,defensive back,29,1,14,14,14,2,13
+Philadelphia Eagles,current 1993,28,defensive back,24,3,9,8,9,1,9
+Philadelphia Eagles,current 1993,29,defensive back,21,3,14,14,15,8,12
+Philadelphia Eagles,current 1993,30,defensive back,30,3,9,9,10,2,7
+Philadelphia Eagles,current 1993,31,defensive back,38,4,11,10,11,2,13
+Phoenix Cardinals,current 1993,0,QB1,3,5,5,6,5,9,1
+Phoenix Cardinals,current 1993,1,QB2 (second string),7,4,2,3,5,5,0
+Phoenix Cardinals,current 1993,2,HB1,23,4,8,10,6,6,8
+Phoenix Cardinals,current 1993,3,HB2 (second string),20,3,6,6,3,7,3
+Phoenix Cardinals,current 1993,4,FB,37,5,3,6,1,9,5
+Phoenix Cardinals,current 1993,5,offensive line,67,9,7,1,13,13,0
+Phoenix Cardinals,current 1993,6,offensive line,73,10,7,1,13,13,0
+Phoenix Cardinals,current 1993,7,offensive line,59,9,7,1,11,11,0
+Phoenix Cardinals,current 1993,8,offensive line,61,9,7,3,13,13,0
+Phoenix Cardinals,current 1993,9,offensive line,65,11,7,3,13,13,0
+Phoenix Cardinals,current 1993,10,receiver / tight end / extra,84,2,10,12,9,12,3
+Phoenix Cardinals,current 1993,11,receiver / tight end / extra,87,3,7,9,8,11,3
+Phoenix Cardinals,current 1993,12,receiver / tight end / extra,81,3,9,10,11,11,3
+Phoenix Cardinals,current 1993,13,receiver / tight end / extra,86,4,7,8,5,6,3
+Phoenix Cardinals,current 1993,14,receiver / tight end / extra,82,7,4,4,2,4,2
+Phoenix Cardinals,current 1993,15,receiver / tight end / extra,85,7,3,3,5,3,2
+Phoenix Cardinals,current 1993,16,receiver / tight end / extra,20,3,12,9,12,12,4
+Phoenix Cardinals,current 1993,17,receiver / tight end / extra,20,3,12,9,12,12,4
+Phoenix Cardinals,current 1993,18,kicker,1,3,5,4,0,0,4
+Phoenix Cardinals,current 1993,19,defensive line,98,10,9,10,11,11,9
+Phoenix Cardinals,current 1993,20,defensive line,63,9,7,8,9,12,9
+Phoenix Cardinals,current 1993,21,defensive line,79,12,8,8,10,12,12
+Phoenix Cardinals,current 1993,22,defensive line,75,9,10,11,10,10,9
+Phoenix Cardinals,current 1993,23,linebacker,56,6,6,8,8,5,7
+Phoenix Cardinals,current 1993,24,linebacker,58,8,7,7,10,3,8
+Phoenix Cardinals,current 1993,25,linebacker,90,7,8,7,9,6,12
+Phoenix Cardinals,current 1993,26,linebacker,50,7,5,8,7,8,12
+Phoenix Cardinals,current 1993,27,defensive back,35,3,11,11,11,6,7
+Phoenix Cardinals,current 1993,28,defensive back,40,3,8,8,7,10,7
+Phoenix Cardinals,current 1993,29,defensive back,29,4,9,9,9,1,8
+Phoenix Cardinals,current 1993,30,defensive back,21,3,7,8,8,4,7
+Phoenix Cardinals,current 1993,31,defensive back,38,4,9,9,9,6,13
+Pittsburgh Steelers,current 1993,0,QB1,14,4,3,3,10,6,0
+Pittsburgh Steelers,current 1993,1,QB2 (second string),18,4,3,4,6,4,1
+Pittsburgh Steelers,current 1993,2,HB1,29,4,15,14,15,7,15
+Pittsburgh Steelers,current 1993,3,HB2 (second string),34,4,4,5,2,5,4
+Pittsburgh Steelers,current 1993,4,FB,33,6,2,5,2,3,6
+Pittsburgh Steelers,current 1993,5,offensive line,65,9,9,11,7,7,0
+Pittsburgh Steelers,current 1993,6,offensive line,67,8,9,11,7,7,0
+Pittsburgh Steelers,current 1993,7,offensive line,63,9,11,13,11,11,0
+Pittsburgh Steelers,current 1993,8,offensive line,77,10,9,11,7,7,0
+Pittsburgh Steelers,current 1993,9,offensive line,72,12,9,11,7,7,0
+Pittsburgh Steelers,current 1993,10,receiver / tight end / extra,20,3,5,13,2,6,2
+Pittsburgh Steelers,current 1993,11,receiver / tight end / extra,81,3,7,9,8,8,4
+Pittsburgh Steelers,current 1993,12,receiver / tight end / extra,89,3,9,10,11,11,3
+Pittsburgh Steelers,current 1993,13,receiver / tight end / extra,80,2,7,8,5,6,3
+Pittsburgh Steelers,current 1993,14,receiver / tight end / extra,86,7,5,5,2,4,3
+Pittsburgh Steelers,current 1993,15,receiver / tight end / extra,87,7,4,5,3,4,4
+Pittsburgh Steelers,current 1993,16,receiver / tight end / extra,26,3,7,13,3,12,2
+Pittsburgh Steelers,current 1993,17,receiver / tight end / extra,26,3,8,13,9,12,2
+Pittsburgh Steelers,current 1993,18,kicker,1,3,8,4,0,0,9
+Pittsburgh Steelers,current 1993,19,defensive line,64,8,8,8,9,9,6
+Pittsburgh Steelers,current 1993,20,defensive line,78,8,6,7,8,10,9
+Pittsburgh Steelers,current 1993,21,defensive line,98,8,7,7,9,7,10
+Pittsburgh Steelers,current 1993,22,defensive line,66,8,7,9,9,6,7
+Pittsburgh Steelers,current 1993,23,linebacker,57,6,9,7,5,9,6
+Pittsburgh Steelers,current 1993,24,linebacker,99,6,6,6,6,8,9
+Pittsburgh Steelers,current 1993,25,linebacker,50,6,10,8,10,8,8
+Pittsburgh Steelers,current 1993,26,linebacker,91,6,10,8,12,6,6
+Pittsburgh Steelers,current 1993,27,defensive back,26,2,14,14,15,8,12
+Pittsburgh Steelers,current 1993,28,defensive back,23,3,12,12,13,1,13
+Pittsburgh Steelers,current 1993,29,defensive back,44,3,13,14,15,1,10
+Pittsburgh Steelers,current 1993,30,defensive back,24,2,9,9,10,2,7
+Pittsburgh Steelers,current 1993,31,defensive back,37,4,10,10,10,1,10
+San Diego Chargers,current 1993,0,QB1,12,5,5,4,8,10,3
+San Diego Chargers,current 1993,1,QB2 (second string),17,5,3,3,3,0,1
+San Diego Chargers,current 1993,2,HB1,35,7,7,10,6,4,11
+San Diego Chargers,current 1993,3,HB2 (second string),20,7,4,6,4,4,8
+San Diego Chargers,current 1993,4,FB,33,4,7,10,2,11,5
+San Diego Chargers,current 1993,5,offensive line,72,10,9,5,11,11,0
+San Diego Chargers,current 1993,6,offensive line,77,10,9,5,11,11,0
+San Diego Chargers,current 1993,7,offensive line,53,10,10,8,14,14,0
+San Diego Chargers,current 1993,8,offensive line,71,9,9,7,11,11,0
+San Diego Chargers,current 1993,9,offensive line,73,11,9,7,11,11,0
+San Diego Chargers,current 1993,10,receiver / tight end / extra,81,4,7,8,5,6,4
+San Diego Chargers,current 1993,11,receiver / tight end / extra,83,3,10,10,12,11,10
+San Diego Chargers,current 1993,12,receiver / tight end / extra,80,3,6,7,5,5,2
+San Diego Chargers,current 1993,13,receiver / tight end / extra,13,3,6,6,2,4,2
+San Diego Chargers,current 1993,14,receiver / tight end / extra,87,8,3,3,3,4,4
+San Diego Chargers,current 1993,15,receiver / tight end / extra,89,7,5,5,6,6,3
+San Diego Chargers,current 1993,16,receiver / tight end / extra,81,4,5,10,7,12,3
+San Diego Chargers,current 1993,17,receiver / tight end / extra,81,4,5,10,5,12,3
+San Diego Chargers,current 1993,18,kicker,3,2,10,4,0,0,11
+San Diego Chargers,current 1993,19,defensive line,92,8,12,11,13,13,11
+San Diego Chargers,current 1993,20,defensive line,98,10,10,9,12,11,13
+San Diego Chargers,current 1993,21,defensive line,96,9,11,11,12,12,14
+San Diego Chargers,current 1993,22,defensive line,91,7,12,11,13,12,12
+San Diego Chargers,current 1993,23,linebacker,57,6,11,10,13,10,13
+San Diego Chargers,current 1993,24,linebacker,52,6,11,8,13,9,13
+San Diego Chargers,current 1993,25,linebacker,50,7,9,9,14,10,14
+San Diego Chargers,current 1993,26,linebacker,55,7,8,7,14,11,15
+San Diego Chargers,current 1993,27,defensive back,22,4,14,14,15,8,12
+San Diego Chargers,current 1993,28,defensive back,27,3,9,9,9,8,8
+San Diego Chargers,current 1993,29,defensive back,31,3,14,14,14,4,13
+San Diego Chargers,current 1993,30,defensive back,25,3,9,9,9,2,8
+San Diego Chargers,current 1993,31,defensive back,26,4,13,12,12,2,13
+San Francisco 49ers,current 1993,0,QB1,8,4,9,8,13,9,6
+San Francisco 49ers,current 1993,1,QB2 (second string),13,4,4,3,10,11,1
+San Francisco 49ers,current 1993,2,HB1,32,5,10,11,9,10,10
+San Francisco 49ers,current 1993,3,HB2 (second string),22,4,8,7,3,5,3
+San Francisco 49ers,current 1993,4,FB,44,6,2,6,2,7,5
+San Francisco 49ers,current 1993,5,offensive line,74,9,10,6,12,12,0
+San Francisco 49ers,current 1993,6,offensive line,62,9,10,10,12,12,0
+San Francisco 49ers,current 1993,7,offensive line,61,9,11,5,15,15,0
+San Francisco 49ers,current 1993,8,offensive line,67,9,10,6,14,14,0
+San Francisco 49ers,current 1993,9,offensive line,79,9,11,5,15,15,0
+San Francisco 49ers,current 1993,10,receiver / tight end / extra,80,3,12,12,11,15,11
+San Francisco 49ers,current 1993,11,receiver / tight end / extra,82,4,6,10,3,7,4
+San Francisco 49ers,current 1993,12,receiver / tight end / extra,83,2,5,6,4,4,1
+San Francisco 49ers,current 1993,13,receiver / tight end / extra,86,5,4,5,2,5,4
+San Francisco 49ers,current 1993,14,receiver / tight end / extra,84,6,5,8,5,8,6
+San Francisco 49ers,current 1993,15,receiver / tight end / extra,81,7,4,4,2,4,3
+San Francisco 49ers,current 1993,16,receiver / tight end / extra,43,5,7,10,6,9,3
+San Francisco 49ers,current 1993,17,receiver / tight end / extra,24,3,8,9,5,10,3
+San Francisco 49ers,current 1993,18,kicker,6,3,7,4,0,0,5
+San Francisco 49ers,current 1993,19,defensive line,96,9,9,9,9,9,9
+San Francisco 49ers,current 1993,20,defensive line,97,10,7,7,8,8,10
+San Francisco 49ers,current 1993,21,defensive line,95,9,8,8,11,11,12
+San Francisco 49ers,current 1993,22,defensive line,75,8,10,11,10,10,9
+San Francisco 49ers,current 1993,23,linebacker,58,7,8,6,6,7,7
+San Francisco 49ers,current 1993,24,linebacker,59,7,9,8,8,6,10
+San Francisco 49ers,current 1993,25,linebacker,99,7,7,6,8,7,13
+San Francisco 49ers,current 1993,26,linebacker,53,6,8,7,10,5,6
+San Francisco 49ers,current 1993,27,defensive back,25,2,11,11,12,6,6
+San Francisco 49ers,current 1993,28,defensive back,36,3,8,8,7,4,7
+San Francisco 49ers,current 1993,29,defensive back,29,3,10,12,12,10,6
+San Francisco 49ers,current 1993,30,defensive back,26,3,7,8,8,1,7
+San Francisco 49ers,current 1993,31,defensive back,46,5,10,10,9,1,11
+Seattle Seahawks,current 1993,0,QB1,18,4,5,4,5,4,2
+Seattle Seahawks,current 1993,1,QB2 (second string),3,4,4,4,4,3,0
+Seattle Seahawks,current 1993,2,HB1,42,5,10,10,10,6,10
+Seattle Seahawks,current 1993,3,HB2 (second string),36,4,4,5,1,1,3
+Seattle Seahawks,current 1993,4,FB,32,6,4,10,1,10,9
+Seattle Seahawks,current 1993,5,offensive line,73,10,5,7,3,3,0
+Seattle Seahawks,current 1993,6,offensive line,51,9,5,7,3,3,0
+Seattle Seahawks,current 1993,7,offensive line,65,10,5,5,3,3,0
+Seattle Seahawks,current 1993,8,offensive line,76,9,5,7,3,3,0
+Seattle Seahawks,current 1993,9,offensive line,66,10,5,7,3,3,0
+Seattle Seahawks,current 1993,10,receiver / tight end / extra,81,3,7,8,3,5,2
+Seattle Seahawks,current 1993,11,receiver / tight end / extra,89,3,7,8,4,4,2
+Seattle Seahawks,current 1993,12,receiver / tight end / extra,84,3,5,12,2,6,1
+Seattle Seahawks,current 1993,13,receiver / tight end / extra,2,3,4,5,2,3,2
+Seattle Seahawks,current 1993,14,receiver / tight end / extra,82,7,4,4,3,4,3
+Seattle Seahawks,current 1993,15,receiver / tight end / extra,83,6,4,4,4,2,2
+Seattle Seahawks,current 1993,16,receiver / tight end / extra,42,5,8,10,5,10,2
+Seattle Seahawks,current 1993,17,receiver / tight end / extra,42,5,3,11,6,11,2
+Seattle Seahawks,current 1993,18,kicker,4,3,3,4,0,0,3
+Seattle Seahawks,current 1993,19,defensive line,77,9,6,6,7,7,4
+Seattle Seahawks,current 1993,20,defensive line,72,9,5,5,6,6,8
+Seattle Seahawks,current 1993,21,defensive line,99,10,11,10,11,10,13
+Seattle Seahawks,current 1993,22,defensive line,57,9,6,7,7,5,5
+Seattle Seahawks,current 1993,23,linebacker,59,6,7,9,10,9,11
+Seattle Seahawks,current 1993,24,linebacker,53,6,8,7,6,9,8
+Seattle Seahawks,current 1993,25,linebacker,94,7,7,7,13,9,10
+Seattle Seahawks,current 1993,26,linebacker,97,6,8,8,9,9,12
+Seattle Seahawks,current 1993,27,defensive back,29,2,13,12,13,6,12
+Seattle Seahawks,current 1993,28,defensive back,31,3,8,8,7,1,7
+Seattle Seahawks,current 1993,29,defensive back,27,3,12,12,12,4,9
+Seattle Seahawks,current 1993,30,defensive back,26,3,7,7,8,1,8
+Seattle Seahawks,current 1993,31,defensive back,25,4,11,11,11,2,12
+Tampa Bay Buccaneers,current 1993,0,QB1,17,5,3,3,9,9,1
+Tampa Bay Buccaneers,current 1993,1,QB2 (second string),7,4,2,3,3,3,0
+Tampa Bay Buccaneers,current 1993,2,HB1,34,5,10,12,11,6,11
+Tampa Bay Buccaneers,current 1993,3,HB2 (second string),46,4,8,7,3,5,3
+Tampa Bay Buccaneers,current 1993,4,FB,37,6,3,7,1,5,4
+Tampa Bay Buccaneers,current 1993,5,offensive line,74,9,8,6,10,10,0
+Tampa Bay Buccaneers,current 1993,6,offensive line,66,10,8,6,10,10,0
+Tampa Bay Buccaneers,current 1993,7,offensive line,61,9,8,6,10,10,0
+Tampa Bay Buccaneers,current 1993,8,offensive line,62,10,8,6,10,10,0
+Tampa Bay Buccaneers,current 1993,9,offensive line,70,10,8,6,10,10,0
+Tampa Bay Buccaneers,current 1993,10,receiver / tight end / extra,80,3,9,9,6,9,6
+Tampa Bay Buccaneers,current 1993,11,receiver / tight end / extra,85,3,6,7,3,5,3
+Tampa Bay Buccaneers,current 1993,12,receiver / tight end / extra,87,3,4,6,3,4,3
+Tampa Bay Buccaneers,current 1993,13,receiver / tight end / extra,84,3,5,5,3,4,3
+Tampa Bay Buccaneers,current 1993,14,receiver / tight end / extra,82,7,4,5,5,6,4
+Tampa Bay Buccaneers,current 1993,15,receiver / tight end / extra,86,7,5,6,4,2,3
+Tampa Bay Buccaneers,current 1993,16,receiver / tight end / extra,40,3,8,9,3,9,4
+Tampa Bay Buccaneers,current 1993,17,receiver / tight end / extra,40,3,8,9,2,9,4
+Tampa Bay Buccaneers,current 1993,18,kicker,3,3,8,4,0,0,3
+Tampa Bay Buccaneers,current 1993,19,defensive line,98,8,9,9,10,13,9
+Tampa Bay Buccaneers,current 1993,20,defensive line,77,9,7,7,11,10,10
+Tampa Bay Buccaneers,current 1993,21,defensive line,71,8,8,8,10,8,11
+Tampa Bay Buccaneers,current 1993,22,defensive line,75,8,11,10,11,10,8
+Tampa Bay Buccaneers,current 1993,23,linebacker,52,8,9,8,5,5,4
+Tampa Bay Buccaneers,current 1993,24,linebacker,55,6,10,9,6,5,6
+Tampa Bay Buccaneers,current 1993,25,linebacker,56,5,5,8,4,9,15
+Tampa Bay Buccaneers,current 1993,26,linebacker,51,7,7,9,8,6,13
+Tampa Bay Buccaneers,current 1993,27,defensive back,29,3,10,10,8,2,7
+Tampa Bay Buccaneers,current 1993,28,defensive back,22,3,8,8,7,2,7
+Tampa Bay Buccaneers,current 1993,29,defensive back,35,2,10,10,9,6,6
+Tampa Bay Buccaneers,current 1993,30,defensive back,21,3,7,8,8,6,7
+Tampa Bay Buccaneers,current 1993,31,defensive back,23,4,7,9,9,6,5
+Washington Redskins,current 1993,0,QB1,11,6,4,4,4,11,4
+Washington Redskins,current 1993,1,QB2 (second string),12,5,3,3,3,0,1
+Washington Redskins,current 1993,2,HB1,21,5,11,10,8,9,10
+Washington Redskins,current 1993,3,HB2 (second string),30,4,3,4,3,1,3
+Washington Redskins,current 1993,4,FB,89,6,3,6,1,5,5
+Washington Redskins,current 1993,5,offensive line,79,10,10,8,14,14,0
+Washington Redskins,current 1993,6,offensive line,67,9,8,4,12,12,0
+Washington Redskins,current 1993,7,offensive line,63,9,8,4,12,12,0
+Washington Redskins,current 1993,8,offensive line,69,9,10,6,12,12,0
+Washington Redskins,current 1993,9,offensive line,76,10,9,5,13,13,0
+Washington Redskins,current 1993,10,receiver / tight end / extra,80,3,4,10,2,3,1
+Washington Redskins,current 1993,11,receiver / tight end / extra,83,3,8,9,8,8,3
+Washington Redskins,current 1993,12,receiver / tight end / extra,85,3,4,5,2,4,2
+Washington Redskins,current 1993,13,receiver / tight end / extra,81,4,8,9,4,8,4
+Washington Redskins,current 1993,14,receiver / tight end / extra,87,8,4,4,2,3,4
+Washington Redskins,current 1993,15,receiver / tight end / extra,88,6,5,5,1,3,3
+Washington Redskins,current 1993,16,receiver / tight end / extra,30,4,8,10,13,7,4
+Washington Redskins,current 1993,17,receiver / tight end / extra,30,4,8,10,9,7,4
+Washington Redskins,current 1993,18,kicker,8,4,9,4,0,0,7
+Washington Redskins,current 1993,19,defensive line,71,8,11,10,12,12,10
+Washington Redskins,current 1993,20,defensive line,75,9,6,6,8,10,10
+Washington Redskins,current 1993,21,defensive line,78,9,7,6,9,7,11
+Washington Redskins,current 1993,22,defensive line,91,8,10,9,10,9,7
+Washington Redskins,current 1993,23,linebacker,58,6,9,10,8,7,9
+Washington Redskins,current 1993,24,linebacker,59,6,5,8,10,8,10
+Washington Redskins,current 1993,25,linebacker,54,6,10,8,12,7,9
+Washington Redskins,current 1993,26,linebacker,55,6,6,10,10,7,10
+Washington Redskins,current 1993,27,defensive back,20,3,14,14,14,4,13
+Washington Redskins,current 1993,28,defensive back,41,3,10,10,10,6,10
+Washington Redskins,current 1993,29,defensive back,28,2,15,15,15,2,15
+Washington Redskins,current 1993,30,defensive back,47,2,10,10,10,6,10
+Washington Redskins,current 1993,31,defensive back,26,5,13,12,12,1,13
+All Madden '93,All Madden,0,QB1,8,4,9,8,13,9,6
+All Madden '93,All Madden,1,QB2 (second string),8,5,5,5,14,13,4
+All Madden '93,All Madden,2,HB1,22,4,15,15,15,9,15
+All Madden '93,All Madden,3,HB2 (second string),20,4,15,13,12,6,10
+All Madden '93,All Madden,4,FB,44,6,2,6,2,7,5
+All Madden '93,All Madden,5,offensive line,76,10,8,8,8,8,0
+All Madden '93,All Madden,6,offensive line,61,11,10,10,14,14,0
+All Madden '93,All Madden,7,offensive line,76,9,15,1,15,15,0
+All Madden '93,All Madden,8,offensive line,69,9,10,6,12,12,0
+All Madden '93,All Madden,9,offensive line,79,11,10,10,14,14,0
+All Madden '93,All Madden,10,receiver / tight end / extra,80,3,12,12,11,15,11
+All Madden '93,All Madden,11,receiver / tight end / extra,88,4,15,13,13,15,15
+All Madden '93,All Madden,12,receiver / tight end / extra,81,3,12,10,13,13,8
+All Madden '93,All Madden,13,receiver / tight end / extra,86,4,10,11,12,11,11
+All Madden '93,All Madden,14,receiver / tight end / extra,84,6,8,5,6,5,6
+All Madden '93,All Madden,15,receiver / tight end / extra,41,6,6,7,4,6,5
+All Madden '93,All Madden,16,receiver / tight end / extra,21,1,13,15,13,10,3
+All Madden '93,All Madden,17,receiver / tight end / extra,23,3,7,13,7,14,3
+All Madden '93,All Madden,18,kicker,7,5,15,4,0,0,11
+All Madden '93,All Madden,19,defensive line,92,9,13,12,13,13,9
+All Madden '93,All Madden,20,defensive line,97,10,9,10,8,8,10
+All Madden '93,All Madden,21,defensive line,94,8,12,13,12,12,11
+All Madden '93,All Madden,22,defensive line,59,6,10,11,13,9,13
+All Madden '93,All Madden,23,linebacker,56,6,15,11,14,9,15
+All Madden '93,All Madden,24,linebacker,90,7,5,5,4,4,7
+All Madden '93,All Madden,25,linebacker,58,6,14,12,13,7,14
+All Madden '93,All Madden,26,linebacker,57,6,15,12,15,14,12
+All Madden '93,All Madden,27,defensive back,21,3,12,14,10,6,9
+All Madden '93,All Madden,28,defensive back,26,2,15,15,15,15,15
+All Madden '93,All Madden,29,defensive back,22,2,14,14,15,8,12
+All Madden '93,All Madden,30,defensive back,31,4,13,13,12,2,12
+All Madden '93,All Madden,31,defensive back,25,4,11,12,13,6,14
+All-Time Bears,all-time,0,QB1,11,3,4,3,11,6,2
+All-Time Bears,all-time,1,QB2 (second string),9,3,9,5,9,7,3
+All-Time Bears,all-time,2,HB1,34,4,15,15,15,12,15
+All-Time Bears,all-time,3,HB2 (second string),40,3,15,15,14,13,12
+All-Time Bears,all-time,4,FB,3,6,13,10,15,7,10
+All-Time Bears,all-time,5,offensive line,78,9,9,4,7,7,0
+All-Time Bears,all-time,6,offensive line,68,8,7,3,7,7,0
+All-Time Bears,all-time,7,offensive line,63,7,13,8,11,11,0
+All-Time Bears,all-time,8,offensive line,82,7,8,6,9,9,0
+All-Time Bears,all-time,9,offensive line,71,7,8,6,9,9,0
+All-Time Bears,all-time,10,receiver / tight end / extra,29,3,8,8,10,7,2
+All-Time Bears,all-time,11,receiver / tight end / extra,28,3,6,9,9,8,2
+All-Time Bears,all-time,12,receiver / tight end / extra,83,3,8,8,6,5,2
+All-Time Bears,all-time,13,receiver / tight end / extra,84,4,7,6,10,7,1
+All-Time Bears,all-time,14,receiver / tight end / extra,87,5,6,7,6,7,3
+All-Time Bears,all-time,15,receiver / tight end / extra,85,8,5,4,4,4,3
+All-Time Bears,all-time,16,receiver / tight end / extra,40,3,15,15,14,13,12
+All-Time Bears,all-time,17,receiver / tight end / extra,40,3,15,15,14,13,12
+All-Time Bears,all-time,18,kicker,6,3,9,4,0,0,13
+All-Time Bears,all-time,19,defensive line,95,8,14,14,13,14,14
+All-Time Bears,all-time,20,defensive line,76,8,6,6,5,6,11
+All-Time Bears,all-time,21,defensive line,99,8,8,6,10,9,12
+All-Time Bears,all-time,22,defensive line,81,8,10,7,8,8,13
+All-Time Bears,all-time,23,linebacker,33,5,12,6,10,8,11
+All-Time Bears,all-time,24,linebacker,50,6,13,8,13,5,11
+All-Time Bears,all-time,25,linebacker,51,7,15,7,15,6,15
+All-Time Bears,all-time,26,linebacker,58,6,14,10,13,7,9
+All-Time Bears,all-time,27,defensive back,24,3,7,11,7,10,6
+All-Time Bears,all-time,28,defensive back,21,3,8,7,8,7,5
+All-Time Bears,all-time,29,defensive back,22,4,15,14,14,10,10
+All-Time Bears,all-time,30,defensive back,25,4,8,9,6,10,8
+All-Time Bears,all-time,31,defensive back,45,3,15,14,14,9,9
+All-Time Browns,all-time,0,QB1,14,3,5,3,9,9,2
+All-Time Browns,all-time,1,QB2 (second string),17,4,4,2,7,10,2
+All-Time Browns,all-time,2,HB1,32,6,15,11,15,12,15
+All-Time Browns,all-time,3,HB2 (second string),44,4,12,9,8,8,10
+All-Time Browns,all-time,4,FB,77,6,14,8,15,14,15
+All-Time Browns,all-time,5,offensive line,73,7,8,5,8,8,0
+All-Time Browns,all-time,6,offensive line,74,7,10,6,9,9,0
+All-Time Browns,all-time,7,offensive line,54,7,10,5,8,8,0
+All-Time Browns,all-time,8,offensive line,66,8,12,5,13,13,0
+All-Time Browns,all-time,9,offensive line,76,7,11,4,15,15,0
+All-Time Browns,all-time,10,receiver / tight end / extra,42,3,10,13,12,10,7
+All-Time Browns,all-time,11,receiver / tight end / extra,87,5,12,7,5,12,1
+All-Time Browns,all-time,12,receiver / tight end / extra,33,3,7,7,8,8,2
+All-Time Browns,all-time,13,receiver / tight end / extra,86,3,7,10,6,7,4
+All-Time Browns,all-time,14,receiver / tight end / extra,82,6,10,8,12,15,3
+All-Time Browns,all-time,15,receiver / tight end / extra,80,5,5,6,5,6,4
+All-Time Browns,all-time,16,receiver / tight end / extra,21,3,3,11,3,4,1
+All-Time Browns,all-time,17,receiver / tight end / extra,34,4,12,9,8,8,2
+All-Time Browns,all-time,18,kicker,76,7,5,4,0,0,6
+All-Time Browns,all-time,19,defensive line,50,7,6,7,10,5,8
+All-Time Browns,all-time,20,defensive line,69,8,10,7,6,7,7
+All-Time Browns,all-time,21,defensive line,92,9,6,6,5,7,4
+All-Time Browns,all-time,22,defensive line,78,8,5,6,6,7,8
+All-Time Browns,all-time,23,linebacker,60,5,5,7,4,7,4
+All-Time Browns,all-time,24,linebacker,57,7,4,7,3,5,10
+All-Time Browns,all-time,25,linebacker,83,7,7,5,8,8,9
+All-Time Browns,all-time,26,linebacker,58,5,5,8,4,8,6
+All-Time Browns,all-time,27,defensive back,29,3,10,9,7,9,9
+All-Time Browns,all-time,28,defensive back,22,3,5,8,6,8,11
+All-Time Browns,all-time,29,defensive back,31,3,5,10,5,7,8
+All-Time Browns,all-time,30,defensive back,28,3,9,7,7,8,6
+All-Time Browns,all-time,31,defensive back,23,3,14,9,6,5,8
+All-Time Cowboys,all-time,0,QB1,12,4,11,7,14,10,4
+All-Time Cowboys,all-time,1,QB2 (second string),8,5,6,3,12,11,2
+All-Time Cowboys,all-time,2,HB1,22,4,15,15,12,11,5
+All-Time Cowboys,all-time,3,HB2 (second string),33,3,15,12,13,7,6
+All-Time Cowboys,all-time,4,FB,44,4,11,7,12,10,6
+All-Time Cowboys,all-time,5,offensive line,73,8,13,7,11,11,0
+All-Time Cowboys,all-time,6,offensive line,64,7,9,7,9,9,0
+All-Time Cowboys,all-time,7,offensive line,62,8,14,6,12,12,0
+All-Time Cowboys,all-time,8,offensive line,61,10,12,5,10,10,0
+All-Time Cowboys,all-time,9,offensive line,70,8,9,6,7,7,0
+All-Time Cowboys,all-time,10,receiver / tight end / extra,90,4,10,12,8,12,2
+All-Time Cowboys,all-time,11,receiver / tight end / extra,88,3,7,11,11,9,3
+All-Time Cowboys,all-time,12,receiver / tight end / extra,22,3,8,15,10,8,3
+All-Time Cowboys,all-time,13,receiver / tight end / extra,80,4,7,8,7,8,1
+All-Time Cowboys,all-time,14,receiver / tight end / extra,84,6,7,6,9,10,5
+All-Time Cowboys,all-time,15,receiver / tight end / extra,89,6,5,4,5,5,4
+All-Time Cowboys,all-time,16,receiver / tight end / extra,20,3,11,9,6,8,1
+All-Time Cowboys,all-time,17,receiver / tight end / extra,22,3,8,15,12,8,2
+All-Time Cowboys,all-time,18,kicker,1,2,6,4,0,0,10
+All-Time Cowboys,all-time,19,defensive line,72,7,11,7,10,14,14
+All-Time Cowboys,all-time,20,defensive line,74,8,8,9,11,7,15
+All-Time Cowboys,all-time,21,defensive line,54,7,10,7,12,8,12
+All-Time Cowboys,all-time,22,defensive line,79,7,10,8,15,9,15
+All-Time Cowboys,all-time,23,linebacker,50,5,14,7,13,8,6
+All-Time Cowboys,all-time,24,linebacker,53,5,10,6,9,8,6
+All-Time Cowboys,all-time,25,linebacker,55,5,14,8,13,7,11
+All-Time Cowboys,all-time,26,linebacker,58,5,12,7,10,8,10
+All-Time Cowboys,all-time,27,defensive back,31,3,7,7,7,1,13
+All-Time Cowboys,all-time,28,defensive back,24,3,10,14,15,15,8
+All-Time Cowboys,all-time,29,defensive back,26,4,11,13,14,15,6
+All-Time Cowboys,all-time,30,defensive back,20,3,15,15,15,10,13
+All-Time Cowboys,all-time,31,defensive back,41,4,12,13,14,7,12
+All-Time Packers,all-time,0,QB1,15,3,7,4,12,11,1
+All-Time Packers,all-time,1,QB2 (second string),4,5,5,3,7,10,2
+All-Time Packers,all-time,2,HB1,5,5,8,7,8,10,4
+All-Time Packers,all-time,3,HB2 (second string),3,3,5,9,12,8,5
+All-Time Packers,all-time,4,FB,31,5,11,8,10,12,9
+All-Time Packers,all-time,5,offensive line,75,7,11,6,11,11,0
+All-Time Packers,all-time,6,offensive line,65,11,9,4,9,9,0
+All-Time Packers,all-time,7,offensive line,51,6,12,5,14,14,0
+All-Time Packers,all-time,8,offensive line,64,7,9,4,9,9,0
+All-Time Packers,all-time,9,offensive line,40,7,6,8,13,7,6
+All-Time Packers,all-time,10,receiver / tight end / extra,86,5,7,7,10,7,5
+All-Time Packers,all-time,11,receiver / tight end / extra,14,3,10,8,7,10,2
+All-Time Packers,all-time,12,receiver / tight end / extra,84,4,11,11,3,8,4
+All-Time Packers,all-time,13,receiver / tight end / extra,85,4,14,6,7,8,4
+All-Time Packers,all-time,14,receiver / tight end / extra,83,5,4,5,4,3,4
+All-Time Packers,all-time,15,receiver / tight end / extra,80,6,4,4,5,5,3
+All-Time Packers,all-time,16,receiver / tight end / extra,27,2,8,13,4,5,3
+All-Time Packers,all-time,17,receiver / tight end / extra,27,2,8,13,4,5,3
+All-Time Packers,all-time,18,kicker,5,5,5,4,0,0,6
+All-Time Packers,all-time,19,defensive line,87,7,10,12,12,12,10
+All-Time Packers,all-time,20,defensive line,74,7,6,6,7,7,8
+All-Time Packers,all-time,21,defensive line,77,8,7,6,7,7,8
+All-Time Packers,all-time,22,defensive line,82,7,8,7,8,8,6
+All-Time Packers,all-time,23,linebacker,60,7,10,6,14,4,5
+All-Time Packers,all-time,24,linebacker,89,6,10,8,13,4,4
+All-Time Packers,all-time,25,linebacker,66,6,13,8,13,5,11
+All-Time Packers,all-time,26,linebacker,54,6,6,5,6,7,4
+All-Time Packers,all-time,27,defensive back,26,4,14,14,14,9,13
+All-Time Packers,all-time,28,defensive back,27,2,8,13,4,5,6
+All-Time Packers,all-time,29,defensive back,22,3,7,10,7,7,8
+All-Time Packers,all-time,30,defensive back,28,3,10,8,8,10,9
+All-Time Packers,all-time,31,defensive back,24,3,13,12,12,7,13
+All-Time Colts,all-time,0,QB1,19,4,6,3,11,10,1
+All-Time Colts,all-time,1,QB2 (second string),7,4,6,2,9,7,2
+All-Time Colts,all-time,2,HB1,24,3,13,13,10,6,5
+All-Time Colts,all-time,3,HB2 (second string),26,4,7,9,6,6,3
+All-Time Colts,all-time,4,FB,35,4,5,6,6,8,5
+All-Time Colts,all-time,5,offensive line,73,6,13,6,10,10,0
+All-Time Colts,all-time,6,offensive line,68,7,13,6,8,8,0
+All-Time Colts,all-time,7,offensive line,50,6,11,6,12,12,0
+All-Time Colts,all-time,8,offensive line,71,7,9,4,9,9,0
+All-Time Colts,all-time,9,offensive line,77,7,8,5,9,9,0
+All-Time Colts,all-time,10,receiver / tight end / extra,80,4,5,9,10,8,2
+All-Time Colts,all-time,11,receiver / tight end / extra,82,4,6,8,7,13,3
+All-Time Colts,all-time,12,receiver / tight end / extra,81,3,8,7,6,8,2
+All-Time Colts,all-time,13,receiver / tight end / extra,33,4,7,9,7,9,5
+All-Time Colts,all-time,14,receiver / tight end / extra,88,5,6,9,4,7,3
+All-Time Colts,all-time,15,receiver / tight end / extra,84,5,4,5,5,5,2
+All-Time Colts,all-time,16,receiver / tight end / extra,83,3,10,13,6,8,2
+All-Time Colts,all-time,17,receiver / tight end / extra,83,3,10,13,6,8,2
+All-Time Colts,all-time,18,kicker,80,3,5,4,0,0,4
+All-Time Colts,all-time,19,defensive line,78,10,9,8,13,10,10
+All-Time Colts,all-time,20,defensive line,76,8,12,7,6,10,10
+All-Time Colts,all-time,21,defensive line,70,9,11,7,7,11,13
+All-Time Colts,all-time,22,defensive line,89,9,5,8,5,10,15
+All-Time Colts,all-time,23,linebacker,50,6,7,8,7,6,6
+All-Time Colts,all-time,24,linebacker,36,5,8,4,8,5,8
+All-Time Colts,all-time,25,linebacker,32,4,6,6,5,2,11
+All-Time Colts,all-time,26,linebacker,66,6,14,13,15,5,7
+All-Time Colts,all-time,27,defensive back,41,3,14,14,15,10,14
+All-Time Colts,all-time,28,defensive back,25,3,10,10,5,5,7
+All-Time Colts,all-time,29,defensive back,43,4,8,14,15,10,14
+All-Time Colts,all-time,30,defensive back,20,3,13,13,14,10,12
+All-Time Colts,all-time,31,defensive back,40,4,10,9,14,8,10
+All-Time Chiefs,all-time,0,QB1,16,3,8,5,9,13,2
+All-Time Chiefs,all-time,1,QB2 (second string),10,4,7,4,8,4,1
+All-Time Chiefs,all-time,2,HB1,21,3,11,12,11,6,10
+All-Time Chiefs,all-time,3,HB2 (second string),28,3,8,10,7,8,6
+All-Time Chiefs,all-time,4,FB,35,8,9,7,10,8,7
+All-Time Chiefs,all-time,5,offensive line,77,10,15,6,13,13,0
+All-Time Chiefs,all-time,6,offensive line,71,8,15,7,13,13,0
+All-Time Chiefs,all-time,7,offensive line,58,7,6,7,9,8,0
+All-Time Chiefs,all-time,8,offensive line,79,9,10,5,12,12,0
+All-Time Chiefs,all-time,9,offensive line,75,10,6,3,10,11,0
+All-Time Chiefs,all-time,10,receiver / tight end / extra,89,4,13,13,13,10,8
+All-Time Chiefs,all-time,11,receiver / tight end / extra,88,4,7,7,9,10,5
+All-Time Chiefs,all-time,12,receiver / tight end / extra,85,3,7,9,8,9,2
+All-Time Chiefs,all-time,13,receiver / tight end / extra,25,4,3,8,5,6,2
+All-Time Chiefs,all-time,14,receiver / tight end / extra,84,6,3,3,3,4,1
+All-Time Chiefs,all-time,15,receiver / tight end / extra,85,7,4,2,3,3,2
+All-Time Chiefs,all-time,16,receiver / tight end / extra,21,3,9,7,8,5,4
+All-Time Chiefs,all-time,17,receiver / tight end / extra,34,3,6,8,8,5,1
+All-Time Chiefs,all-time,18,kicker,8,4,5,4,0,0,13
+All-Time Chiefs,all-time,19,defensive line,67,7,7,7,8,5,9
+All-Time Chiefs,all-time,20,defensive line,63,8,10,4,6,6,8
+All-Time Chiefs,all-time,21,defensive line,86,9,8,7,7,6,15
+All-Time Chiefs,all-time,22,defensive line,90,8,8,6,9,9,11
+All-Time Chiefs,all-time,23,linebacker,78,6,12,9,13,8,10
+All-Time Chiefs,all-time,24,linebacker,51,5,10,8,9,5,12
+All-Time Chiefs,all-time,25,linebacker,63,7,13,8,14,6,12
+All-Time Chiefs,all-time,26,linebacker,58,7,12,11,12,12,4
+All-Time Chiefs,all-time,27,defensive back,24,4,15,15,14,10,9
+All-Time Chiefs,all-time,28,defensive back,29,3,10,11,10,7,9
+All-Time Chiefs,all-time,29,defensive back,18,3,7,8,7,1,11
+All-Time Chiefs,all-time,30,defensive back,31,3,8,8,8,3,11
+All-Time Chiefs,all-time,31,defensive back,20,4,12,10,14,12,7
+All-Time Raiders,all-time,0,QB1,12,5,6,3,12,12,0
+All-Time Raiders,all-time,1,QB2 (second string),3,5,7,4,9,15,1
+All-Time Raiders,all-time,2,HB1,32,4,14,13,14,12,10
+All-Time Raiders,all-time,3,HB2 (second string),28,5,10,9,7,5,12
+All-Time Raiders,all-time,4,FB,40,4,9,9,10,6,8
+All-Time Raiders,all-time,5,offensive line,78,9,15,5,15,15,0
+All-Time Raiders,all-time,6,offensive line,63,7,15,6,15,15,0
+All-Time Raiders,all-time,7,offensive line,0,6,14,4,11,11,0
+All-Time Raiders,all-time,8,offensive line,65,8,8,3,6,6,0
+All-Time Raiders,all-time,9,offensive line,70,8,8,3,6,6,0
+All-Time Raiders,all-time,10,receiver / tight end / extra,21,2,11,14,10,10,7
+All-Time Raiders,all-time,11,receiver / tight end / extra,25,3,7,9,10,15,4
+All-Time Raiders,all-time,12,receiver / tight end / extra,81,3,8,10,7,7,2
+All-Time Raiders,all-time,13,receiver / tight end / extra,84,4,7,8,11,9,3
+All-Time Raiders,all-time,14,receiver / tight end / extra,87,6,7,8,7,10,4
+All-Time Raiders,all-time,15,receiver / tight end / extra,46,6,4,7,4,9,3
+All-Time Raiders,all-time,16,receiver / tight end / extra,81,3,6,13,5,7,2
+All-Time Raiders,all-time,17,receiver / tight end / extra,81,3,6,13,5,7,2
+All-Time Raiders,all-time,18,kicker,16,5,11,4,0,0,6
+All-Time Raiders,all-time,19,defensive line,30,8,9,8,11,8,10
+All-Time Raiders,all-time,20,defensive line,72,9,10,7,11,10,10
+All-Time Raiders,all-time,21,defensive line,75,8,11,6,9,10,14
+All-Time Raiders,all-time,22,defensive line,83,8,12,7,12,12,14
+All-Time Raiders,all-time,23,linebacker,82,5,11,7,12,4,11
+All-Time Raiders,all-time,24,linebacker,55,8,11,7,9,4,9
+All-Time Raiders,all-time,25,linebacker,53,4,10,8,12,5,10
+All-Time Raiders,all-time,26,linebacker,41,5,10,7,11,5,5
+All-Time Raiders,all-time,27,defensive back,24,3,15,15,15,15,11
+All-Time Raiders,all-time,28,defensive back,42,3,11,8,10,4,9
+All-Time Raiders,all-time,29,defensive back,37,4,14,13,14,15,9
+All-Time Raiders,all-time,30,defensive back,43,3,10,8,8,6,11
+All-Time Raiders,all-time,31,defensive back,33,4,12,10,11,5,12
+All-Time Dolphins,all-time,0,QB1,13,5,6,4,14,15,0
+All-Time Dolphins,all-time,1,QB2 (second string),12,3,6,3,10,2,0
+All-Time Dolphins,all-time,2,HB1,22,3,15,12,12,6,5
+All-Time Dolphins,all-time,3,HB2 (second string),21,5,9,10,9,9,7
+All-Time Dolphins,all-time,4,FB,39,6,13,8,12,8,8
+All-Time Dolphins,all-time,5,offensive line,78,10,11,5,9,12,0
+All-Time Dolphins,all-time,6,offensive line,66,8,15,6,14,14,0
+All-Time Dolphins,all-time,7,offensive line,62,7,11,6,11,11,0
+All-Time Dolphins,all-time,8,offensive line,67,7,15,5,14,14,0
+All-Time Dolphins,all-time,9,offensive line,73,7,15,5,14,14,0
+All-Time Dolphins,all-time,10,receiver / tight end / extra,87,3,12,12,12,11,8
+All-Time Dolphins,all-time,11,receiver / tight end / extra,83,2,12,10,13,11,8
+All-Time Dolphins,all-time,12,receiver / tight end / extra,89,3,5,8,5,9,4
+All-Time Dolphins,all-time,13,receiver / tight end / extra,81,3,2,10,3,5,2
+All-Time Dolphins,all-time,14,receiver / tight end / extra,88,7,4,8,8,10,6
+All-Time Dolphins,all-time,15,receiver / tight end / extra,84,6,5,4,5,7,3
+All-Time Dolphins,all-time,16,receiver / tight end / extra,86,2,8,9,4,7,3
+All-Time Dolphins,all-time,17,receiver / tight end / extra,86,2,8,9,4,7,3
+All-Time Dolphins,all-time,18,kicker,1,2,11,4,0,0,5
+All-Time Dolphins,all-time,19,defensive line,82,7,6,7,8,7,8
+All-Time Dolphins,all-time,20,defensive line,75,7,5,6,6,6,9
+All-Time Dolphins,all-time,21,defensive line,74,8,7,7,7,8,7
+All-Time Dolphins,all-time,22,defensive line,77,6,5,7,7,10,4
+All-Time Dolphins,all-time,23,linebacker,56,6,5,6,9,6,8
+All-Time Dolphins,all-time,24,linebacker,53,6,6,7,7,9,4
+All-Time Dolphins,all-time,25,linebacker,85,5,14,8,13,5,7
+All-Time Dolphins,all-time,26,linebacker,57,5,13,7,13,5,7
+All-Time Dolphins,all-time,27,defensive back,26,4,8,10,10,7,8
+All-Time Dolphins,all-time,28,defensive back,26,2,14,8,8,7,4
+All-Time Dolphins,all-time,29,defensive back,45,4,11,12,13,7,14
+All-Time Dolphins,all-time,30,defensive back,25,3,10,9,8,7,15
+All-Time Dolphins,all-time,31,defensive back,13,3,13,14,14,11,14
+All-Time Giants,all-time,0,QB1,14,3,4,5,10,8,2
+All-Time Giants,all-time,1,QB2 (second string),11,5,7,4,8,11,1
+All-Time Giants,all-time,2,HB1,16,4,10,8,12,11,5
+All-Time Giants,all-time,3,HB2 (second string),20,3,13,10,12,7,11
+All-Time Giants,all-time,4,FB,29,5,5,6,11,12,9
+All-Time Giants,all-time,5,offensive line,76,10,5,4,5,8,0
+All-Time Giants,all-time,6,offensive line,60,5,7,6,9,10,0
+All-Time Giants,all-time,7,offensive line,65,8,12,7,10,10,0
+All-Time Giants,all-time,8,offensive line,62,7,8,5,10,7,0
+All-Time Giants,all-time,9,offensive line,66,9,6,4,8,7,0
+All-Time Giants,all-time,10,receiver / tight end / extra,83,3,8,9,8,9,2
+All-Time Giants,all-time,11,receiver / tight end / extra,85,3,11,10,12,11,3
+All-Time Giants,all-time,12,receiver / tight end / extra,82,3,6,10,7,7,2
+All-Time Giants,all-time,13,receiver / tight end / extra,44,4,5,7,10,8,1
+All-Time Giants,all-time,14,receiver / tight end / extra,89,7,9,9,11,11,6
+All-Time Giants,all-time,15,receiver / tight end / extra,86,7,5,7,3,5,5
+All-Time Giants,all-time,16,receiver / tight end / extra,30,3,10,9,4,10,3
+All-Time Giants,all-time,17,receiver / tight end / extra,30,3,10,9,4,10,3
+All-Time Giants,all-time,18,kicker,3,3,7,4,0,0,11
+All-Time Giants,all-time,19,defensive line,77,7,4,6,8,6,9
+All-Time Giants,all-time,20,defensive line,74,8,4,6,5,5,7
+All-Time Giants,all-time,21,defensive line,65,7,5,5,6,7,6
+All-Time Giants,all-time,22,defensive line,70,9,9,9,9,9,12
+All-Time Giants,all-time,23,linebacker,10,6,8,6,10,7,8
+All-Time Giants,all-time,24,linebacker,53,6,11,8,12,4,8
+All-Time Giants,all-time,25,linebacker,71,6,13,10,15,7,14
+All-Time Giants,all-time,26,linebacker,56,6,11,11,14,3,12
+All-Time Giants,all-time,27,defensive back,36,4,11,8,7,9,9
+All-Time Giants,all-time,28,defensive back,25,3,9,8,9,2,9
+All-Time Giants,all-time,29,defensive back,43,4,8,8,10,7,8
+All-Time Giants,all-time,30,defensive back,23,4,7,7,8,6,11
+All-Time Giants,all-time,31,defensive back,45,4,13,15,15,15,15
+All-Time Steelers,all-time,0,QB1,12,5,7,4,10,11,1
+All-Time Steelers,all-time,1,QB2 (second string),16,3,6,4,8,9,2
+All-Time Steelers,all-time,2,HB1,29,5,13,9,11,8,8
+All-Time Steelers,all-time,3,HB2 (second string),20,4,9,10,10,6,7
+All-Time Steelers,all-time,4,FB,32,6,14,10,14,7,9
+All-Time Steelers,all-time,5,offensive line,55,8,14,6,12,12,0
+All-Time Steelers,all-time,6,offensive line,62,8,10,7,9,9,0
+All-Time Steelers,all-time,7,offensive line,52,7,14,7,15,15,0
+All-Time Steelers,all-time,8,offensive line,72,7,9,5,11,11,0
+All-Time Steelers,all-time,9,offensive line,79,7,8,6,7,7,0
+All-Time Steelers,all-time,10,receiver / tight end / extra,88,3,8,11,9,9,4
+All-Time Steelers,all-time,11,receiver / tight end / extra,82,3,7,12,5,7,3
+All-Time Steelers,all-time,12,receiver / tight end / extra,48,3,14,11,9,4,9
+All-Time Steelers,all-time,13,receiver / tight end / extra,85,3,12,13,14,6,10
+All-Time Steelers,all-time,14,receiver / tight end / extra,89,7,4,4,3,4,1
+All-Time Steelers,all-time,15,receiver / tight end / extra,86,9,4,5,2,5,1
+All-Time Steelers,all-time,16,receiver / tight end / extra,48,3,14,11,15,7,9
+All-Time Steelers,all-time,17,receiver / tight end / extra,26,3,5,15,3,8,2
+All-Time Steelers,all-time,18,kicker,10,3,5,4,0,0,8
+All-Time Steelers,all-time,19,defensive line,68,7,9,8,9,8,10
+All-Time Steelers,all-time,20,defensive line,70,6,8,7,10,6,9
+All-Time Steelers,all-time,21,defensive line,75,8,7,7,11,7,12
+All-Time Steelers,all-time,22,defensive line,78,7,6,6,6,6,7
+All-Time Steelers,all-time,23,linebacker,59,5,14,8,13,8,8
+All-Time Steelers,all-time,24,linebacker,58,5,13,8,15,6,7
+All-Time Steelers,all-time,25,linebacker,51,5,12,7,11,7,3
+All-Time Steelers,all-time,26,linebacker,50,5,6,7,9,8,4
+All-Time Steelers,all-time,27,defensive back,31,3,6,12,12,12,13
+All-Time Steelers,all-time,28,defensive back,24,4,7,14,14,13,13
+All-Time Steelers,all-time,29,defensive back,26,4,5,15,8,7,12
+All-Time Steelers,all-time,30,defensive back,28,4,14,13,14,8,12
+All-Time Steelers,all-time,31,defensive back,23,4,12,11,12,4,13
+All-Time 49ers,all-time,0,QB1,16,3,7,4,15,14,7
+All-Time 49ers,all-time,1,QB2 (second string),12,4,5,3,11,12,3
+All-Time 49ers,all-time,2,HB1,33,5,11,12,12,12,9
+All-Time 49ers,all-time,3,HB2 (second string),39,4,14,10,13,12,12
+All-Time 49ers,all-time,4,FB,34,4,15,12,14,11,15
+All-Time 49ers,all-time,5,offensive line,79,9,8,4,6,6,0
+All-Time 49ers,all-time,6,offensive line,62,7,7,5,9,9,0
+All-Time 49ers,all-time,7,offensive line,51,7,14,7,15,15,0
+All-Time 49ers,all-time,8,offensive line,67,6,9,8,12,12,0
+All-Time 49ers,all-time,9,offensive line,77,10,14,7,14,14,0
+All-Time 49ers,all-time,10,receiver / tight end / extra,80,4,15,11,15,15,5
+All-Time 49ers,all-time,11,receiver / tight end / extra,27,4,9,9,12,11,3
+All-Time 49ers,all-time,12,receiver / tight end / extra,87,3,9,10,9,7,4
+All-Time 49ers,all-time,13,receiver / tight end / extra,88,3,7,8,8,9,5
+All-Time 49ers,all-time,14,receiver / tight end / extra,84,6,4,7,10,13,4
+All-Time 49ers,all-time,15,receiver / tight end / extra,86,6,4,5,5,8,4
+All-Time 49ers,all-time,16,receiver / tight end / extra,82,3,7,9,7,6,5
+All-Time 49ers,all-time,17,receiver / tight end / extra,82,3,7,9,7,6,5
+All-Time 49ers,all-time,18,kicker,6,4,4,5,0,0,6
+All-Time 49ers,all-time,19,defensive line,74,6,6,9,9,8,8
+All-Time 49ers,all-time,20,defensive line,71,6,6,7,7,5,7
+All-Time 49ers,all-time,21,defensive line,73,8,14,8,15,15,15
+All-Time 49ers,all-time,22,defensive line,68,8,12,7,11,6,12
+All-Time 49ers,all-time,23,linebacker,58,5,11,9,13,5,7
+All-Time 49ers,all-time,24,linebacker,92,6,12,7,11,8,9
+All-Time 49ers,all-time,25,linebacker,55,5,8,6,11,6,6
+All-Time 49ers,all-time,26,linebacker,53,6,3,7,8,7,9
+All-Time 49ers,all-time,27,defensive back,31,3,12,10,11,13,10
+All-Time 49ers,all-time,28,defensive back,34,3,9,7,6,8,10
+All-Time 49ers,all-time,29,defensive back,25,3,12,11,13,12,11
+All-Time 49ers,all-time,30,defensive back,21,3,11,10,11,6,11
+All-Time 49ers,all-time,31,defensive back,22,3,12,13,13,15,12
+All-Time Redskins,all-time,0,QB1,33,3,6,3,13,9,1
+All-Time Redskins,all-time,1,QB2 (second string),9,4,7,4,12,14,2
+All-Time Redskins,all-time,2,HB1,43,3,10,12,9,10,9
+All-Time Redskins,all-time,3,HB2 (second string),21,5,8,8,12,9,11
+All-Time Redskins,all-time,4,FB,44,6,6,9,14,6,13
+All-Time Redskins,all-time,5,offensive line,79,9,14,7,15,15,0
+All-Time Redskins,all-time,6,offensive line,68,8,10,5,9,9,0
+All-Time Redskins,all-time,7,offensive line,56,6,14,6,15,15,0
+All-Time Redskins,all-time,8,offensive line,69,11,14,6,15,15,0
+All-Time Redskins,all-time,9,offensive line,72,8,10,5,9,9,0
+All-Time Redskins,all-time,10,receiver / tight end / extra,81,4,9,9,9,12,2
+All-Time Redskins,all-time,11,receiver / tight end / extra,42,4,10,8,15,14,2
+All-Time Redskins,all-time,12,receiver / tight end / extra,49,4,12,11,7,5,3
+All-Time Redskins,all-time,13,receiver / tight end / extra,80,3,5,10,8,7,3
+All-Time Redskins,all-time,14,receiver / tight end / extra,87,4,2,9,3,5,2
+All-Time Redskins,all-time,15,receiver / tight end / extra,85,6,6,3,4,5,2
+All-Time Redskins,all-time,16,receiver / tight end / extra,49,4,12,11,3,5,3
+All-Time Redskins,all-time,17,receiver / tight end / extra,30,4,7,7,9,9,2
+All-Time Redskins,all-time,18,kicker,8,4,13,4,0,0,9
+All-Time Redskins,all-time,19,defensive line,71,8,9,9,10,8,10
+All-Time Redskins,all-time,20,defensive line,72,7,5,7,7,6,10
+All-Time Redskins,all-time,21,defensive line,65,10,6,6,5,5,14
+All-Time Redskins,all-time,22,defensive line,79,8,6,5,6,7,10
+All-Time Redskins,all-time,23,linebacker,55,5,14,7,13,6,6
+All-Time Redskins,all-time,24,linebacker,53,6,7,7,7,5,4
+All-Time Redskins,all-time,25,linebacker,51,6,8,8,7,4,4
+All-Time Redskins,all-time,26,linebacker,58,6,13,13,12,4,10
+All-Time Redskins,all-time,27,defensive back,28,2,13,15,13,11,11
+All-Time Redskins,all-time,28,defensive back,20,3,10,9,10,9,7
+All-Time Redskins,all-time,29,defensive back,41,3,13,12,12,6,14
+All-Time Redskins,all-time,30,defensive back,37,2,14,14,15,9,14
+All-Time Redskins,all-time,31,defensive back,27,4,12,11,15,15,9
+All Madden All-Time,all-time,0,QB1,16,3,7,4,15,12,1
+All Madden All-Time,all-time,1,QB2 (second string),12,3,9,4,12,12,3
+All Madden All-Time,all-time,2,HB1,34,4,15,15,15,7,15
+All Madden All-Time,all-time,3,HB2 (second string),20,3,15,15,15,3,12
+All Madden All-Time,all-time,4,FB,44,6,15,15,15,6,12
+All Madden All-Time,all-time,5,offensive line,78,8,15,10,13,13,0
+All Madden All-Time,all-time,6,offensive line,63,7,15,10,13,13,0
+All Madden All-Time,all-time,7,offensive line,52,7,15,10,15,15,0
+All Madden All-Time,all-time,8,offensive line,73,7,14,9,11,11,0
+All Madden All-Time,all-time,9,offensive line,66,7,12,7,11,11,0
+All Madden All-Time,all-time,10,receiver / tight end / extra,80,3,14,14,12,12,6
+All Madden All-Time,all-time,11,receiver / tight end / extra,21,2,12,15,12,10,8
+All Madden All-Time,all-time,12,receiver / tight end / extra,84,3,7,7,8,15,4
+All Madden All-Time,all-time,13,receiver / tight end / extra,25,3,7,7,8,15,5
+All Madden All-Time,all-time,14,receiver / tight end / extra,87,6,9,8,8,11,5
+All Madden All-Time,all-time,15,receiver / tight end / extra,89,7,9,9,9,10,6
+All Madden All-Time,all-time,16,receiver / tight end / extra,30,3,15,15,15,5,11
+All Madden All-Time,all-time,17,receiver / tight end / extra,81,4,10,11,10,5,5
+All Madden All-Time,all-time,18,kicker,7,4,11,4,0,0,15
+All Madden All-Time,all-time,19,defensive line,92,8,13,13,12,11,12
+All Madden All-Time,all-time,20,defensive line,75,8,12,11,12,10,9
+All Madden All-Time,all-time,21,defensive line,95,8,13,12,14,12,11
+All Madden All-Time,all-time,22,defensive line,59,5,14,15,15,8,12
+All Madden All-Time,all-time,23,linebacker,58,5,15,15,15,6,12
+All Madden All-Time,all-time,24,linebacker,54,7,9,8,9,10,13
+All Madden All-Time,all-time,25,linebacker,56,6,12,13,14,4,12
+All Madden All-Time,all-time,26,linebacker,83,5,12,12,14,7,12
+All Madden All-Time,all-time,27,defensive back,28,4,12,13,14,8,7
+All Madden All-Time,all-time,28,defensive back,22,3,10,11,10,0,15
+All Madden All-Time,all-time,29,defensive back,47,4,14,13,15,9,15
+All Madden All-Time,all-time,30,defensive back,24,2,15,15,15,10,12
+All Madden All-Time,all-time,31,defensive back,42,3,15,15,15,14,15
+1968 Baltimore Colts,classic,0,QB1,15,4,6,3,9,11,0
+1968 Baltimore Colts,classic,1,QB2 (second string),19,4,6,3,8,6,0
+1968 Baltimore Colts,classic,2,HB1,41,5,10,10,12,8,9
+1968 Baltimore Colts,classic,3,HB2 (second string),45,5,7,8,7,7,7
+1968 Baltimore Colts,classic,4,FB,34,5,7,8,8,5,8
+1968 Baltimore Colts,classic,5,offensive line,72,7,13,8,13,13,0
+1968 Baltimore Colts,classic,6,offensive line,62,7,9,4,9,9,0
+1968 Baltimore Colts,classic,7,offensive line,60,6,13,8,13,13,0
+1968 Baltimore Colts,classic,8,offensive line,71,7,9,4,9,9,0
+1968 Baltimore Colts,classic,9,offensive line,73,6,9,4,9,9,0
+1968 Baltimore Colts,classic,10,receiver / tight end / extra,87,4,6,12,6,8,4
+1968 Baltimore Colts,classic,11,receiver / tight end / extra,28,3,8,14,10,7,5
+1968 Baltimore Colts,classic,12,receiver / tight end / extra,27,3,4,5,4,5,2
+1968 Baltimore Colts,classic,13,receiver / tight end / extra,25,3,5,5,5,4,1
+1968 Baltimore Colts,classic,14,receiver / tight end / extra,88,5,6,8,7,9,4
+1968 Baltimore Colts,classic,15,receiver / tight end / extra,84,5,4,4,4,4,1
+1968 Baltimore Colts,classic,16,receiver / tight end / extra,26,3,15,15,15,5,15
+1968 Baltimore Colts,classic,17,receiver / tight end / extra,21,3,9,8,7,5,4
+1968 Baltimore Colts,classic,18,kicker,79,7,2,4,0,0,5
+1968 Baltimore Colts,classic,19,defensive line,78,10,11,12,13,11,12
+1968 Baltimore Colts,classic,20,defensive line,74,7,7,9,8,9,11
+1968 Baltimore Colts,classic,21,defensive line,76,7,5,6,5,7,9
+1968 Baltimore Colts,classic,22,defensive line,81,7,8,8,8,7,6
+1968 Baltimore Colts,classic,23,linebacker,32,6,14,14,14,5,7
+1968 Baltimore Colts,classic,24,linebacker,53,6,11,11,11,5,7
+1968 Baltimore Colts,classic,25,linebacker,64,6,11,12,10,11,5
+1968 Baltimore Colts,classic,26,linebacker,66,6,14,13,15,5,7
+1968 Baltimore Colts,classic,27,defensive back,40,3,14,14,14,15,13
+1968 Baltimore Colts,classic,28,defensive back,42,5,7,6,5,0,13
+1968 Baltimore Colts,classic,29,defensive back,43,4,14,14,15,10,14
+1968 Baltimore Colts,classic,30,defensive back,37,4,6,5,7,1,12
+1968 Baltimore Colts,classic,31,defensive back,20,3,12,12,11,7,13
+1970 Baltimore Colts,classic,0,QB1,19,4,6,3,11,10,0
+1970 Baltimore Colts,classic,1,QB2 (second string),15,4,6,3,8,3,0
+1970 Baltimore Colts,classic,2,HB1,36,5,8,7,8,5,5
+1970 Baltimore Colts,classic,3,HB2 (second string),40,4,4,4,6,4,5
+1970 Baltimore Colts,classic,4,FB,45,5,5,6,4,3,2
+1970 Baltimore Colts,classic,5,offensive line,72,7,10,5,11,11,0
+1970 Baltimore Colts,classic,6,offensive line,62,7,7,2,8,8,0
+1970 Baltimore Colts,classic,7,offensive line,50,6,11,6,12,12,0
+1970 Baltimore Colts,classic,8,offensive line,75,7,7,2,8,8,0
+1970 Baltimore Colts,classic,9,offensive line,71,7,7,2,8,8,0
+1970 Baltimore Colts,classic,10,receiver / tight end / extra,33,4,7,9,7,9,5
+1970 Baltimore Colts,classic,11,receiver / tight end / extra,87,3,8,11,9,9,5
+1970 Baltimore Colts,classic,12,receiver / tight end / extra,28,3,4,5,4,5,2
+1970 Baltimore Colts,classic,13,receiver / tight end / extra,27,3,4,6,4,5,2
+1970 Baltimore Colts,classic,14,receiver / tight end / extra,88,5,6,9,4,7,3
+1970 Baltimore Colts,classic,15,receiver / tight end / extra,84,5,5,7,4,6,2
+1970 Baltimore Colts,classic,16,receiver / tight end / extra,35,5,15,15,15,5,15
+1970 Baltimore Colts,classic,17,receiver / tight end / extra,30,3,12,13,12,5,6
+1970 Baltimore Colts,classic,18,kicker,80,3,5,4,0,0,4
+1970 Baltimore Colts,classic,19,defensive line,78,10,9,10,13,10,10
+1970 Baltimore Colts,classic,20,defensive line,74,7,6,5,6,7,6
+1970 Baltimore Colts,classic,21,defensive line,76,7,6,7,5,6,4
+1970 Baltimore Colts,classic,22,defensive line,85,6,7,8,7,8,4
+1970 Baltimore Colts,classic,23,linebacker,56,6,13,11,12,6,4
+1970 Baltimore Colts,classic,24,linebacker,32,6,13,13,12,5,9
+1970 Baltimore Colts,classic,25,linebacker,51,5,7,8,8,9,4
+1970 Baltimore Colts,classic,26,linebacker,83,5,12,12,12,4,9
+1970 Baltimore Colts,classic,27,defensive back,47,5,11,11,12,6,12
+1970 Baltimore Colts,classic,28,defensive back,34,4,6,6,5,2,11
+1970 Baltimore Colts,classic,29,defensive back,35,5,9,10,11,5,11
+1970 Baltimore Colts,classic,30,defensive back,30,3,5,5,5,0,11
+1970 Baltimore Colts,classic,31,defensive back,20,3,13,13,14,14,12
+1990 Buffalo Bills,classic,0,QB1,12,5,7,4,14,10,1
+1990 Buffalo Bills,classic,1,QB2 (second string),14,4,6,3,11,1,0
+1990 Buffalo Bills,classic,2,HB1,34,4,15,14,15,12,13
+1990 Buffalo Bills,classic,3,HB2 (second string),23,4,6,7,6,4,6
+1990 Buffalo Bills,classic,4,FB,41,5,6,6,5,5,5
+1990 Buffalo Bills,classic,5,offensive line,69,10,11,6,11,11,0
+1990 Buffalo Bills,classic,6,offensive line,51,8,14,9,14,14,0
+1990 Buffalo Bills,classic,7,offensive line,67,8,14,9,14,14,0
+1990 Buffalo Bills,classic,8,offensive line,65,11,11,6,11,11,0
+1990 Buffalo Bills,classic,9,offensive line,75,12,11,6,11,11,0
+1990 Buffalo Bills,classic,10,receiver / tight end / extra,80,3,9,14,9,7,4
+1990 Buffalo Bills,classic,11,receiver / tight end / extra,83,3,9,7,8,11,5
+1990 Buffalo Bills,classic,12,receiver / tight end / extra,82,2,4,5,4,5,2
+1990 Buffalo Bills,classic,13,receiver / tight end / extra,85,2,3,3,4,4,1
+1990 Buffalo Bills,classic,14,receiver / tight end / extra,84,7,5,7,4,7,3
+1990 Buffalo Bills,classic,15,receiver / tight end / extra,88,7,4,3,4,5,1
+1990 Buffalo Bills,classic,16,receiver / tight end / extra,30,4,8,9,9,5,6
+1990 Buffalo Bills,classic,17,receiver / tight end / extra,85,2,7,8,6,5,2
+1990 Buffalo Bills,classic,18,kicker,11,4,6,4,0,0,7
+1990 Buffalo Bills,classic,19,defensive line,96,8,8,8,8,9,12
+1990 Buffalo Bills,classic,20,defensive line,91,8,4,5,4,6,10
+1990 Buffalo Bills,classic,21,defensive line,50,6,11,11,12,3,5
+1990 Buffalo Bills,classic,22,defensive line,78,8,12,13,14,11,15
+1990 Buffalo Bills,classic,23,linebacker,97,6,12,13,13,3,10
+1990 Buffalo Bills,classic,24,linebacker,58,6,7,8,8,4,7
+1990 Buffalo Bills,classic,25,linebacker,53,5,8,9,8,9,3
+1990 Buffalo Bills,classic,26,linebacker,56,6,12,11,11,4,5
+1990 Buffalo Bills,classic,27,defensive back,47,3,12,11,11,6,11
+1990 Buffalo Bills,classic,28,defensive back,31,2,7,8,7,3,12
+1990 Buffalo Bills,classic,29,defensive back,37,3,10,10,10,2,12
+1990 Buffalo Bills,classic,30,defensive back,29,3,7,5,6,3,12
+1990 Buffalo Bills,classic,31,defensive back,46,4,10,11,10,4,12
+1985 Chicago Bears,classic,0,QB1,9,3,9,6,9,7,3
+1985 Chicago Bears,classic,1,QB2 (second string),4,3,7,4,7,2,1
+1985 Chicago Bears,classic,2,HB1,34,4,15,15,15,7,15
+1985 Chicago Bears,classic,3,HB2 (second string),29,3,6,6,7,6,6
+1985 Chicago Bears,classic,4,FB,26,5,8,9,8,7,8
+1985 Chicago Bears,classic,5,offensive line,74,8,15,10,11,11,0
+1985 Chicago Bears,classic,6,offensive line,62,8,11,6,7,7,0
+1985 Chicago Bears,classic,7,offensive line,63,7,14,9,10,10,0
+1985 Chicago Bears,classic,8,offensive line,57,8,11,6,7,7,0
+1985 Chicago Bears,classic,9,offensive line,78,9,11,6,7,7,0
+1985 Chicago Bears,classic,10,receiver / tight end / extra,83,3,7,15,5,7,4
+1985 Chicago Bears,classic,11,receiver / tight end / extra,85,3,4,11,5,7,3
+1985 Chicago Bears,classic,12,receiver / tight end / extra,82,3,4,5,3,5,1
+1985 Chicago Bears,classic,13,receiver / tight end / extra,86,4,5,3,5,4,1
+1985 Chicago Bears,classic,14,receiver / tight end / extra,87,5,5,7,5,7,3
+1985 Chicago Bears,classic,15,receiver / tight end / extra,80,6,3,10,4,6,3
+1985 Chicago Bears,classic,16,receiver / tight end / extra,83,3,15,15,15,5,11
+1985 Chicago Bears,classic,17,receiver / tight end / extra,31,3,7,8,8,5,3
+1985 Chicago Bears,classic,18,kicker,6,4,7,4,0,0,13
+1985 Chicago Bears,classic,19,defensive line,99,8,12,10,12,11,9
+1985 Chicago Bears,classic,20,defensive line,76,8,8,9,9,10,12
+1985 Chicago Bears,classic,21,defensive line,72,11,6,7,7,7,10
+1985 Chicago Bears,classic,22,defensive line,95,8,13,12,14,12,11
+1985 Chicago Bears,classic,23,linebacker,55,6,13,13,13,8,4
+1985 Chicago Bears,classic,24,linebacker,50,6,15,15,15,6,11
+1985 Chicago Bears,classic,25,linebacker,59,6,10,10,11,13,5
+1985 Chicago Bears,classic,26,linebacker,58,5,14,15,14,8,7
+1985 Chicago Bears,classic,27,defensive back,27,3,14,15,14,7,13
+1985 Chicago Bears,classic,28,defensive back,31,3,11,9,10,6,12
+1985 Chicago Bears,classic,29,defensive back,21,3,15,15,15,11,13
+1985 Chicago Bears,classic,30,defensive back,23,3,6,7,8,0,13
+1985 Chicago Bears,classic,31,defensive back,22,4,15,15,15,9,12
+1981 Cincinnati Bengals,classic,0,QB1,14,5,10,6,12,12,3
+1981 Cincinnati Bengals,classic,1,QB2 (second string),12,5,6,3,4,0,0
+1981 Cincinnati Bengals,classic,2,HB1,40,5,8,6,6,7,6
+1981 Cincinnati Bengals,classic,3,HB2 (second string),45,3,6,7,6,5,5
+1981 Cincinnati Bengals,classic,4,FB,46,7,11,10,12,12,9
+1981 Cincinnati Bengals,classic,5,offensive line,78,9,15,10,14,14,0
+1981 Cincinnati Bengals,classic,6,offensive line,62,8,9,4,8,8,0
+1981 Cincinnati Bengals,classic,7,offensive line,58,7,9,4,8,8,0
+1981 Cincinnati Bengals,classic,8,offensive line,65,8,13,8,12,12,0
+1981 Cincinnati Bengals,classic,9,offensive line,77,8,9,4,8,8,0
+1981 Cincinnati Bengals,classic,10,receiver / tight end / extra,80,3,10,10,10,11,7
+1981 Cincinnati Bengals,classic,11,receiver / tight end / extra,85,3,7,11,8,8,5
+1981 Cincinnati Bengals,classic,12,receiver / tight end / extra,86,3,6,9,7,8,4
+1981 Cincinnati Bengals,classic,13,receiver / tight end / extra,81,4,5,9,5,5,2
+1981 Cincinnati Bengals,classic,14,receiver / tight end / extra,89,6,9,7,9,12,6
+1981 Cincinnati Bengals,classic,15,receiver / tight end / extra,83,6,5,3,5,6,2
+1981 Cincinnati Bengals,classic,16,receiver / tight end / extra,81,4,13,13,13,5,9
+1981 Cincinnati Bengals,classic,17,receiver / tight end / extra,42,3,8,8,7,5,2
+1981 Cincinnati Bengals,classic,18,kicker,10,1,2,4,0,0,7
+1981 Cincinnati Bengals,classic,19,defensive line,72,7,10,10,9,8,6
+1981 Cincinnati Bengals,classic,20,defensive line,75,8,7,5,5,6,8
+1981 Cincinnati Bengals,classic,21,defensive line,50,6,10,8,9,4,7
+1981 Cincinnati Bengals,classic,22,defensive line,79,8,7,9,9,8,8
+1981 Cincinnati Bengals,classic,23,linebacker,53,5,10,11,11,3,4
+1981 Cincinnati Bengals,classic,24,linebacker,55,6,8,8,8,3,8
+1981 Cincinnati Bengals,classic,25,linebacker,51,5,4,5,5,9,3
+1981 Cincinnati Bengals,classic,26,linebacker,57,6,11,10,10,2,6
+1981 Cincinnati Bengals,classic,27,defensive back,34,3,11,11,11,9,9
+1981 Cincinnati Bengals,classic,28,defensive back,25,3,5,4,4,0,9
+1981 Cincinnati Bengals,classic,29,defensive back,13,3,11,11,12,9,9
+1981 Cincinnati Bengals,classic,30,defensive back,44,3,3,5,4,1,10
+1981 Cincinnati Bengals,classic,31,defensive back,26,3,7,8,7,0,9
+1988 Cincinnati Bengals,classic,0,QB1,7,5,9,5,10,11,2
+1988 Cincinnati Bengals,classic,1,QB2 (second string),15,4,6,3,8,0,0
+1988 Cincinnati Bengals,classic,2,HB1,21,3,13,12,14,8,11
+1988 Cincinnati Bengals,classic,3,HB2 (second string),32,5,8,9,9,4,6
+1988 Cincinnati Bengals,classic,4,FB,30,6,14,11,12,7,11
+1988 Cincinnati Bengals,classic,5,offensive line,78,9,15,11,15,15,0
+1988 Cincinnati Bengals,classic,6,offensive line,75,9,11,6,10,10,0
+1988 Cincinnati Bengals,classic,7,offensive line,64,8,11,6,10,10,0
+1988 Cincinnati Bengals,classic,8,offensive line,65,8,14,9,13,13,0
+1988 Cincinnati Bengals,classic,9,offensive line,74,10,11,6,10,10,0
+1988 Cincinnati Bengals,classic,10,receiver / tight end / extra,85,2,7,13,7,7,4
+1988 Cincinnati Bengals,classic,11,receiver / tight end / extra,81,3,12,15,12,9,7
+1988 Cincinnati Bengals,classic,12,receiver / tight end / extra,80,3,3,7,3,5,2
+1988 Cincinnati Bengals,classic,13,receiver / tight end / extra,89,3,4,5,4,4,1
+1988 Cincinnati Bengals,classic,14,receiver / tight end / extra,82,6,5,7,6,7,3
+1988 Cincinnati Bengals,classic,15,receiver / tight end / extra,87,7,4,3,3,4,1
+1988 Cincinnati Bengals,classic,16,receiver / tight end / extra,36,4,10,10,10,5,6
+1988 Cincinnati Bengals,classic,17,receiver / tight end / extra,89,3,10,11,9,5,5
+1988 Cincinnati Bengals,classic,18,kicker,3,1,1,4,0,0,6
+1988 Cincinnati Bengals,classic,19,defensive line,70,7,8,8,9,9,8
+1988 Cincinnati Bengals,classic,20,defensive line,69,8,8,7,7,7,14
+1988 Cincinnati Bengals,classic,21,defensive line,58,6,8,7,8,6,5
+1988 Cincinnati Bengals,classic,22,defensive line,99,8,8,7,9,8,9
+1988 Cincinnati Bengals,classic,23,linebacker,51,7,10,10,11,5,5
+1988 Cincinnati Bengals,classic,24,linebacker,91,6,8,9,9,5,7
+1988 Cincinnati Bengals,classic,25,linebacker,53,5,6,5,5,10,4
+1988 Cincinnati Bengals,classic,26,linebacker,57,6,10,10,10,5,4
+1988 Cincinnati Bengals,classic,27,defensive back,24,3,13,11,11,8,9
+1988 Cincinnati Bengals,classic,28,defensive back,20,3,8,8,8,5,10
+1988 Cincinnati Bengals,classic,29,defensive back,22,3,13,14,14,15,9
+1988 Cincinnati Bengals,classic,30,defensive back,25,3,5,5,5,0,9
+1988 Cincinnati Bengals,classic,31,defensive back,33,6,12,13,14,10,9
+1971 Dallas Cowboys,classic,0,QB1,12,4,11,7,14,10,4
+1971 Dallas Cowboys,classic,1,QB2 (second string),14,5,6,3,8,4,0
+1971 Dallas Cowboys,classic,2,HB1,33,4,13,12,12,5,11
+1971 Dallas Cowboys,classic,3,HB2 (second string),35,6,10,10,11,7,8
+1971 Dallas Cowboys,classic,4,FB,32,4,9,8,11,12,8
+1971 Dallas Cowboys,classic,5,offensive line,64,7,10,5,8,8,0
+1971 Dallas Cowboys,classic,6,offensive line,76,7,14,9,12,12,0
+1971 Dallas Cowboys,classic,7,offensive line,51,7,13,8,11,11,0
+1971 Dallas Cowboys,classic,8,offensive line,61,7,14,9,12,12,0
+1971 Dallas Cowboys,classic,9,offensive line,70,7,14,9,12,12,0
+1971 Dallas Cowboys,classic,10,receiver / tight end / extra,22,3,8,15,10,8,5
+1971 Dallas Cowboys,classic,11,receiver / tight end / extra,19,3,5,10,8,7,3
+1971 Dallas Cowboys,classic,12,receiver / tight end / extra,31,4,4,5,4,4,1
+1971 Dallas Cowboys,classic,13,receiver / tight end / extra,86,3,3,3,4,4,1
+1971 Dallas Cowboys,classic,14,receiver / tight end / extra,89,5,5,6,4,7,3
+1971 Dallas Cowboys,classic,15,receiver / tight end / extra,87,6,3,3,3,5,2
+1971 Dallas Cowboys,classic,16,receiver / tight end / extra,43,3,15,15,15,5,12
+1971 Dallas Cowboys,classic,17,receiver / tight end / extra,43,3,7,8,7,5,4
+1971 Dallas Cowboys,classic,18,kicker,83,4,4,4,0,0,4
+1971 Dallas Cowboys,classic,19,defensive line,63,7,7,6,7,7,10
+1971 Dallas Cowboys,classic,20,defensive line,75,8,9,8,8,8,15
+1971 Dallas Cowboys,classic,21,defensive line,74,8,8,9,11,7,15
+1971 Dallas Cowboys,classic,22,defensive line,66,7,10,9,9,8,13
+1971 Dallas Cowboys,classic,23,linebacker,52,5,12,13,14,6,8
+1971 Dallas Cowboys,classic,24,linebacker,55,5,13,12,15,5,13
+1971 Dallas Cowboys,classic,25,linebacker,50,5,9,8,10,10,4
+1971 Dallas Cowboys,classic,26,linebacker,54,5,13,12,13,7,5
+1971 Dallas Cowboys,classic,27,defensive back,26,4,13,15,14,14,11
+1971 Dallas Cowboys,classic,28,defensive back,37,3,6,6,6,0,12
+1971 Dallas Cowboys,classic,29,defensive back,20,3,15,14,13,8,12
+1971 Dallas Cowboys,classic,30,defensive back,46,3,5,6,6,0,10
+1971 Dallas Cowboys,classic,31,defensive back,34,4,11,11,11,5,12
+1975 Dallas Cowboys,classic,0,QB1,12,4,10,7,11,10,4
+1975 Dallas Cowboys,classic,1,QB2 (second string),19,3,6,3,0,0,0
+1975 Dallas Cowboys,classic,2,HB1,26,4,9,9,10,9,9
+1975 Dallas Cowboys,classic,3,HB2 (second string),21,3,8,9,9,3,9
+1975 Dallas Cowboys,classic,4,FB,44,4,11,11,12,10,9
+1975 Dallas Cowboys,classic,5,offensive line,73,8,13,8,11,11,0
+1975 Dallas Cowboys,classic,6,offensive line,54,7,9,4,7,7,0
+1975 Dallas Cowboys,classic,7,offensive line,62,7,14,9,12,12,0
+1975 Dallas Cowboys,classic,8,offensive line,61,7,12,7,10,10,0
+1975 Dallas Cowboys,classic,9,offensive line,70,8,9,4,7,7,0
+1975 Dallas Cowboys,classic,10,receiver / tight end / extra,83,3,5,13,8,6,3
+1975 Dallas Cowboys,classic,11,receiver / tight end / extra,88,3,7,11,8,9,5
+1975 Dallas Cowboys,classic,12,receiver / tight end / extra,81,4,5,5,4,4,1
+1975 Dallas Cowboys,classic,13,receiver / tight end / extra,87,5,3,3,3,4,1
+1975 Dallas Cowboys,classic,14,receiver / tight end / extra,84,5,5,6,5,8,3
+1975 Dallas Cowboys,classic,15,receiver / tight end / extra,89,6,4,3,3,5,1
+1975 Dallas Cowboys,classic,16,receiver / tight end / extra,26,4,12,13,12,5,9
+1975 Dallas Cowboys,classic,17,receiver / tight end / extra,83,3,11,10,10,5,4
+1975 Dallas Cowboys,classic,18,kicker,15,3,9,4,0,0,5
+1975 Dallas Cowboys,classic,19,defensive line,72,8,11,11,10,10,14
+1975 Dallas Cowboys,classic,20,defensive line,75,7,7,7,6,7,12
+1975 Dallas Cowboys,classic,21,defensive line,63,7,6,6,5,6,9
+1975 Dallas Cowboys,classic,22,defensive line,79,7,10,10,10,9,15
+1975 Dallas Cowboys,classic,23,linebacker,52,5,12,12,12,7,4
+1975 Dallas Cowboys,classic,24,linebacker,55,5,14,12,13,7,11
+1975 Dallas Cowboys,classic,25,linebacker,58,5,8,9,9,12,5
+1975 Dallas Cowboys,classic,26,linebacker,50,5,14,13,13,8,6
+1975 Dallas Cowboys,classic,27,defensive back,46,3,15,14,14,10,13
+1975 Dallas Cowboys,classic,28,defensive back,42,4,9,8,10,5,14
+1975 Dallas Cowboys,classic,29,defensive back,20,3,15,15,15,10,13
+1975 Dallas Cowboys,classic,30,defensive back,31,3,7,7,7,1,13
+1975 Dallas Cowboys,classic,31,defensive back,41,3,12,13,14,7,12
+1977 Dallas Cowboys,classic,0,QB1,12,4,8,5,10,9,2
+1977 Dallas Cowboys,classic,1,QB2 (second string),11,3,6,3,2,0,0
+1977 Dallas Cowboys,classic,2,HB1,33,3,15,15,15,3,12
+1977 Dallas Cowboys,classic,3,HB2 (second string),26,4,9,9,9,9,7
+1977 Dallas Cowboys,classic,4,FB,44,4,11,13,13,6,11
+1977 Dallas Cowboys,classic,5,offensive line,73,7,15,10,12,12,0
+1977 Dallas Cowboys,classic,6,offensive line,63,7,11,6,8,8,0
+1977 Dallas Cowboys,classic,7,offensive line,62,8,13,8,10,10,0
+1977 Dallas Cowboys,classic,8,offensive line,64,7,14,9,11,11,0
+1977 Dallas Cowboys,classic,9,offensive line,67,7,11,6,8,8,0
+1977 Dallas Cowboys,classic,10,receiver / tight end / extra,83,3,2,6,3,4,1
+1977 Dallas Cowboys,classic,11,receiver / tight end / extra,88,4,7,11,7,8,4
+1977 Dallas Cowboys,classic,12,receiver / tight end / extra,86,3,3,4,3,4,0
+1977 Dallas Cowboys,classic,13,receiver / tight end / extra,80,4,3,3,3,3,0
+1977 Dallas Cowboys,classic,14,receiver / tight end / extra,89,5,3,5,3,6,1
+1977 Dallas Cowboys,classic,15,receiver / tight end / extra,87,5,3,3,2,4,0
+1977 Dallas Cowboys,classic,16,receiver / tight end / extra,86,3,13,13,13,5,8
+1977 Dallas Cowboys,classic,17,receiver / tight end / extra,86,3,7,8,7,5,4
+1977 Dallas Cowboys,classic,18,kicker,1,3,9,4,0,0,2
+1977 Dallas Cowboys,classic,19,defensive line,72,8,10,11,11,11,10
+1977 Dallas Cowboys,classic,20,defensive line,75,7,7,7,6,8,13
+1977 Dallas Cowboys,classic,21,defensive line,54,7,9,8,9,10,13
+1977 Dallas Cowboys,classic,22,defensive line,79,7,11,11,12,12,12
+1977 Dallas Cowboys,classic,23,linebacker,56,5,15,14,15,6,5
+1977 Dallas Cowboys,classic,24,linebacker,53,5,11,10,11,7,5
+1977 Dallas Cowboys,classic,25,linebacker,58,5,10,10,10,13,4
+1977 Dallas Cowboys,classic,26,linebacker,50,5,14,15,15,6,4
+1977 Dallas Cowboys,classic,27,defensive back,31,3,10,11,10,0,15
+1977 Dallas Cowboys,classic,28,defensive back,20,3,9,10,8,4,15
+1977 Dallas Cowboys,classic,29,defensive back,25,3,11,11,10,3,15
+1977 Dallas Cowboys,classic,30,defensive back,42,4,10,8,9,4,15
+1977 Dallas Cowboys,classic,31,defensive back,41,4,14,14,13,5,14
+1977 Denver Broncos,classic,0,QB1,7,5,8,4,4,9,1
+1977 Denver Broncos,classic,1,QB2 (second string),12,4,6,3,6,0,0
+1977 Denver Broncos,classic,2,HB1,24,4,9,9,9,7,7
+1977 Denver Broncos,classic,3,HB2 (second string),41,4,8,9,9,6,7
+1977 Denver Broncos,classic,4,FB,35,5,10,9,9,4,8
+1977 Denver Broncos,classic,5,offensive line,74,8,7,2,6,6,0
+1977 Denver Broncos,classic,6,offensive line,62,7,7,2,6,6,0
+1977 Denver Broncos,classic,7,offensive line,52,7,7,2,6,6,0
+1977 Denver Broncos,classic,8,offensive line,60,8,7,2,6,6,0
+1977 Denver Broncos,classic,9,offensive line,71,9,7,2,6,6,0
+1977 Denver Broncos,classic,10,receiver / tight end / extra,25,4,7,13,6,6,3
+1977 Denver Broncos,classic,11,receiver / tight end / extra,82,3,4,10,3,5,2
+1977 Denver Broncos,classic,12,receiver / tight end / extra,80,3,2,7,3,4,1
+1977 Denver Broncos,classic,13,receiver / tight end / extra,86,3,2,3,4,3,0
+1977 Denver Broncos,classic,14,receiver / tight end / extra,88,6,4,4,4,7,2
+1977 Denver Broncos,classic,15,receiver / tight end / extra,30,6,4,3,3,3,0
+1977 Denver Broncos,classic,16,receiver / tight end / extra,80,3,11,12,13,5,8
+1977 Denver Broncos,classic,17,receiver / tight end / extra,80,3,12,13,12,5,8
+1977 Denver Broncos,classic,18,kicker,15,5,6,4,0,0,7
+1977 Denver Broncos,classic,19,defensive line,79,7,8,8,8,9,9
+1977 Denver Broncos,classic,20,defensive line,68,7,9,7,7,9,12
+1977 Denver Broncos,classic,21,defensive line,53,6,12,13,13,4,11
+1977 Denver Broncos,classic,22,defensive line,77,7,10,10,9,8,11
+1977 Denver Broncos,classic,23,linebacker,51,5,12,12,12,4,6
+1977 Denver Broncos,classic,24,linebacker,59,5,10,10,10,4,7
+1977 Denver Broncos,classic,25,linebacker,56,5,10,10,11,8,4
+1977 Denver Broncos,classic,26,linebacker,57,5,13,14,13,5,10
+1977 Denver Broncos,classic,27,defensive back,20,3,11,11,10,7,12
+1977 Denver Broncos,classic,28,defensive back,40,3,5,6,5,0,12
+1977 Denver Broncos,classic,29,defensive back,43,3,12,11,11,8,12
+1977 Denver Broncos,classic,30,defensive back,26,3,5,5,5,1,13
+1977 Denver Broncos,classic,31,defensive back,36,4,13,12,13,10,12
+1987 Denver Broncos,classic,0,QB1,7,4,10,6,10,15,3
+1987 Denver Broncos,classic,1,QB2 (second string),12,4,6,3,9,2,0
+1987 Denver Broncos,classic,2,HB1,23,4,11,10,11,5,8
+1987 Denver Broncos,classic,3,HB2 (second string),33,4,7,7,7,6,5
+1987 Denver Broncos,classic,4,FB,30,4,4,4,5,3,5
+1987 Denver Broncos,classic,5,offensive line,70,8,9,4,10,10,0
+1987 Denver Broncos,classic,6,offensive line,54,8,9,4,10,10,0
+1987 Denver Broncos,classic,7,offensive line,62,7,9,4,10,10,0
+1987 Denver Broncos,classic,8,offensive line,79,8,9,4,10,10,0
+1987 Denver Broncos,classic,9,offensive line,76,8,9,4,10,10,0
+1987 Denver Broncos,classic,10,receiver / tight end / extra,82,2,8,11,9,9,5
+1987 Denver Broncos,classic,11,receiver / tight end / extra,84,3,6,13,9,8,5
+1987 Denver Broncos,classic,12,receiver / tight end / extra,80,2,5,11,4,7,4
+1987 Denver Broncos,classic,13,receiver / tight end / extra,81,3,4,5,4,6,2
+1987 Denver Broncos,classic,14,receiver / tight end / extra,88,6,5,9,6,8,4
+1987 Denver Broncos,classic,15,receiver / tight end / extra,89,7,5,3,6,6,3
+1987 Denver Broncos,classic,16,receiver / tight end / extra,35,3,11,11,12,5,7
+1987 Denver Broncos,classic,17,receiver / tight end / extra,27,3,14,13,13,5,9
+1987 Denver Broncos,classic,18,kicker,3,3,5,4,0,0,9
+1987 Denver Broncos,classic,19,defensive line,61,8,7,6,8,7,6
+1987 Denver Broncos,classic,20,defensive line,71,7,7,5,5,6,8
+1987 Denver Broncos,classic,21,defensive line,98,6,7,6,6,3,4
+1987 Denver Broncos,classic,22,defensive line,75,8,8,10,10,8,7
+1987 Denver Broncos,classic,23,linebacker,73,6,10,11,11,4,3
+1987 Denver Broncos,classic,24,linebacker,77,6,11,11,11,5,7
+1987 Denver Broncos,classic,25,linebacker,59,6,7,8,7,9,3
+1987 Denver Broncos,classic,26,linebacker,50,5,9,9,8,4,4
+1987 Denver Broncos,classic,27,defensive back,36,3,12,11,10,6,11
+1987 Denver Broncos,classic,28,defensive back,28,2,6,4,5,0,11
+1987 Denver Broncos,classic,29,defensive back,45,3,8,7,9,0,11
+1987 Denver Broncos,classic,30,defensive back,27,3,8,8,9,6,11
+1987 Denver Broncos,classic,31,defensive back,49,4,10,10,10,4,11
+1979 Los Angeles Rams,classic,0,QB1,15,4,6,3,4,2,0
+1979 Los Angeles Rams,classic,1,QB2 (second string),12,3,7,4,9,6,1
+1979 Los Angeles Rams,classic,2,HB1,26,3,12,12,12,9,10
+1979 Los Angeles Rams,classic,3,HB2 (second string),30,4,8,8,7,5,6
+1979 Los Angeles Rams,classic,4,FB,32,6,9,10,10,9,8
+1979 Los Angeles Rams,classic,5,offensive line,77,8,9,4,8,8,0
+1979 Los Angeles Rams,classic,6,offensive line,72,8,9,4,8,8,0
+1979 Los Angeles Rams,classic,7,offensive line,61,6,13,8,12,12,0
+1979 Los Angeles Rams,classic,8,offensive line,60,7,13,8,12,12,0
+1979 Los Angeles Rams,classic,9,offensive line,78,8,12,7,11,11,0
+1979 Los Angeles Rams,classic,10,receiver / tight end / extra,88,3,7,11,8,8,4
+1979 Los Angeles Rams,classic,11,receiver / tight end / extra,80,3,3,3,5,5,2
+1979 Los Angeles Rams,classic,12,receiver / tight end / extra,84,3,4,5,5,5,2
+1979 Los Angeles Rams,classic,13,receiver / tight end / extra,87,2,5,6,3,4,1
+1979 Los Angeles Rams,classic,14,receiver / tight end / extra,83,6,3,5,5,6,2
+1979 Los Angeles Rams,classic,15,receiver / tight end / extra,86,6,5,3,4,5,1
+1979 Los Angeles Rams,classic,16,receiver / tight end / extra,87,2,8,8,8,5,5
+1979 Los Angeles Rams,classic,17,receiver / tight end / extra,25,3,7,5,6,5,1
+1979 Los Angeles Rams,classic,18,kicker,3,5,8,4,0,0,3
+1979 Los Angeles Rams,classic,19,defensive line,85,6,10,10,10,10,13
+1979 Los Angeles Rams,classic,20,defensive line,79,7,4,4,5,6,9
+1979 Los Angeles Rams,classic,21,defensive line,90,7,8,8,7,9,13
+1979 Los Angeles Rams,classic,22,defensive line,89,6,8,9,9,8,14
+1979 Los Angeles Rams,classic,23,linebacker,53,6,12,12,13,6,5
+1979 Los Angeles Rams,classic,24,linebacker,64,6,11,12,13,6,10
+1979 Los Angeles Rams,classic,25,linebacker,51,5,8,8,8,10,5
+1979 Los Angeles Rams,classic,26,linebacker,59,6,11,12,12,7,4
+1979 Los Angeles Rams,classic,27,defensive back,27,3,13,11,12,5,12
+1979 Los Angeles Rams,classic,28,defensive back,33,3,10,10,9,9,12
+1979 Los Angeles Rams,classic,29,defensive back,49,2,14,13,14,15,12
+1979 Los Angeles Rams,classic,30,defensive back,37,3,5,6,6,0,13
+1979 Los Angeles Rams,classic,31,defensive back,42,4,12,11,13,7,12
+1983 Los Angeles Raiders,classic,0,QB1,16,5,7,4,10,11,1
+1983 Los Angeles Raiders,classic,1,QB2 (second string),6,5,7,4,9,2,1
+1983 Los Angeles Raiders,classic,2,HB1,32,4,14,13,14,12,10
+1983 Los Angeles Raiders,classic,3,HB2 (second string),33,4,8,8,8,4,6
+1983 Los Angeles Raiders,classic,4,FB,27,4,9,9,9,7,8
+1983 Los Angeles Raiders,classic,5,offensive line,79,9,8,3,6,6,0
+1983 Los Angeles Raiders,classic,6,offensive line,73,8,8,3,6,6,0
+1983 Los Angeles Raiders,classic,7,offensive line,50,7,8,3,6,6,0
+1983 Los Angeles Raiders,classic,8,offensive line,65,8,8,3,6,6,0
+1983 Los Angeles Raiders,classic,9,offensive line,70,8,8,3,6,6,0
+1983 Los Angeles Raiders,classic,10,receiver / tight end / extra,21,2,6,12,7,8,5
+1983 Los Angeles Raiders,classic,11,receiver / tight end / extra,80,3,6,9,7,8,4
+1983 Los Angeles Raiders,classic,12,receiver / tight end / extra,85,3,5,5,5,6,3
+1983 Los Angeles Raiders,classic,13,receiver / tight end / extra,82,3,4,5,5,6,3
+1983 Los Angeles Raiders,classic,14,receiver / tight end / extra,46,6,13,8,13,14,8
+1983 Los Angeles Raiders,classic,15,receiver / tight end / extra,31,5,6,3,5,5,2
+1983 Los Angeles Raiders,classic,16,receiver / tight end / extra,28,3,10,10,11,5,8
+1983 Los Angeles Raiders,classic,17,receiver / tight end / extra,34,3,12,12,12,5,6
+1983 Los Angeles Raiders,classic,18,kicker,10,2,11,4,0,0,12
+1983 Los Angeles Raiders,classic,19,defensive line,75,8,11,10,9,10,14
+1983 Los Angeles Raiders,classic,20,defensive line,62,7,7,6,7,7,10
+1983 Los Angeles Raiders,classic,21,defensive line,51,6,8,9,8,4,5
+1983 Los Angeles Raiders,classic,22,defensive line,77,8,8,9,9,8,12
+1983 Los Angeles Raiders,classic,23,linebacker,83,6,11,12,10,5,10
+1983 Los Angeles Raiders,classic,24,linebacker,55,7,7,7,8,5,5
+1983 Los Angeles Raiders,classic,25,linebacker,56,5,5,6,6,9,5
+1983 Los Angeles Raiders,classic,26,linebacker,53,5,10,11,12,5,10
+1983 Los Angeles Raiders,classic,27,defensive back,37,4,9,10,10,3,9
+1983 Los Angeles Raiders,classic,28,defensive back,45,3,7,7,7,3,9
+1983 Los Angeles Raiders,classic,29,defensive back,42,3,9,8,10,1,9
+1983 Los Angeles Raiders,classic,30,defensive back,20,3,6,7,7,3,10
+1983 Los Angeles Raiders,classic,31,defensive back,36,4,9,9,10,2,10
+1966 Green Bay Packers,classic,0,QB1,15,4,7,4,12,11,1
+1966 Green Bay Packers,classic,1,QB2 (second string),12,4,6,3,9,2,0
+1966 Green Bay Packers,classic,2,HB1,22,4,9,9,8,8,8
+1966 Green Bay Packers,classic,3,HB2 (second string),5,5,5,5,6,5,4
+1966 Green Bay Packers,classic,4,FB,31,5,11,10,10,12,9
+1966 Green Bay Packers,classic,5,offensive line,76,7,11,6,11,11,0
+1966 Green Bay Packers,classic,6,offensive line,63,7,8,3,8,8,0
+1966 Green Bay Packers,classic,7,offensive line,50,6,13,8,13,13,0
+1966 Green Bay Packers,classic,8,offensive line,64,7,9,4,9,9,0
+1966 Green Bay Packers,classic,9,offensive line,75,7,11,6,11,11,0
+1966 Green Bay Packers,classic,10,receiver / tight end / extra,84,4,9,13,10,8,6
+1966 Green Bay Packers,classic,11,receiver / tight end / extra,86,5,4,7,4,7,3
+1966 Green Bay Packers,classic,12,receiver / tight end / extra,85,4,4,5,4,4,1
+1966 Green Bay Packers,classic,13,receiver / tight end / extra,80,3,4,5,4,4,1
+1966 Green Bay Packers,classic,14,receiver / tight end / extra,81,6,4,5,5,7,3
+1966 Green Bay Packers,classic,15,receiver / tight end / extra,88,5,4,3,5,4,1
+1966 Green Bay Packers,classic,16,receiver / tight end / extra,44,5,12,12,12,5,9
+1966 Green Bay Packers,classic,17,receiver / tight end / extra,44,5,15,15,15,5,15
+1966 Green Bay Packers,classic,18,kicker,34,4,1,4,0,0,2
+1966 Green Bay Packers,classic,19,defensive line,87,7,10,12,12,12,10
+1966 Green Bay Packers,classic,20,defensive line,77,8,7,6,7,7,8
+1966 Green Bay Packers,classic,21,defensive line,74,7,6,6,7,7,8
+1966 Green Bay Packers,classic,22,defensive line,82,7,8,7,8,8,6
+1966 Green Bay Packers,classic,23,linebacker,89,7,13,13,13,4,4
+1966 Green Bay Packers,classic,24,linebacker,66,6,13,13,13,5,11
+1966 Green Bay Packers,classic,25,linebacker,56,6,9,8,8,10,4
+1966 Green Bay Packers,classic,26,linebacker,60,7,13,13,14,4,5
+1966 Green Bay Packers,classic,27,defensive back,26,4,14,14,14,9,13
+1966 Green Bay Packers,classic,28,defensive back,45,3,7,5,6,0,13
+1966 Green Bay Packers,classic,29,defensive back,21,4,13,14,14,11,13
+1966 Green Bay Packers,classic,30,defensive back,37,5,6,7,6,0,14
+1966 Green Bay Packers,classic,31,defensive back,40,3,14,14,14,8,13
+1966 Kansas City Chiefs,classic,0,QB1,16,3,8,5,9,9,2
+1966 Kansas City Chiefs,classic,1,QB2 (second string),10,4,8,5,4,2,2
+1966 Kansas City Chiefs,classic,2,HB1,21,3,11,12,11,6,10
+1966 Kansas City Chiefs,classic,3,HB2 (second string),23,5,10,9,9,7,10
+1966 Kansas City Chiefs,classic,4,FB,32,5,10,9,12,7,10
+1966 Kansas City Chiefs,classic,5,offensive line,77,10,15,10,13,13,0
+1966 Kansas City Chiefs,classic,6,offensive line,71,8,15,10,13,13,0
+1966 Kansas City Chiefs,classic,7,offensive line,66,7,11,6,9,9,0
+1966 Kansas City Chiefs,classic,8,offensive line,64,8,11,6,9,9,0
+1966 Kansas City Chiefs,classic,9,offensive line,73,7,11,6,9,9,0
+1966 Kansas City Chiefs,classic,10,receiver / tight end / extra,88,4,7,7,9,10,5
+1966 Kansas City Chiefs,classic,11,receiver / tight end / extra,89,4,13,13,13,10,8
+1966 Kansas City Chiefs,classic,12,receiver / tight end / extra,80,6,4,5,4,4,1
+1966 Kansas City Chiefs,classic,13,receiver / tight end / extra,25,3,4,5,3,4,1
+1966 Kansas City Chiefs,classic,14,receiver / tight end / extra,84,6,4,7,4,6,2
+1966 Kansas City Chiefs,classic,15,receiver / tight end / extra,44,5,4,3,4,4,1
+1966 Kansas City Chiefs,classic,16,receiver / tight end / extra,18,3,11,12,12,5,8
+1966 Kansas City Chiefs,classic,17,receiver / tight end / extra,21,3,9,7,8,5,4
+1966 Kansas City Chiefs,classic,18,kicker,15,4,2,4,0,0,12
+1966 Kansas City Chiefs,classic,19,defensive line,75,7,8,7,6,6,9
+1966 Kansas City Chiefs,classic,20,defensive line,58,8,7,7,6,5,11
+1966 Kansas City Chiefs,classic,21,defensive line,86,9,8,7,7,6,15
+1966 Kansas City Chiefs,classic,22,defensive line,85,6,8,7,8,7,9
+1966 Kansas City Chiefs,classic,23,linebacker,78,6,12,13,13,8,10
+1966 Kansas City Chiefs,classic,24,linebacker,69,6,8,7,8,8,8
+1966 Kansas City Chiefs,classic,25,linebacker,35,5,6,7,6,12,3
+1966 Kansas City Chiefs,classic,26,linebacker,55,6,7,9,8,7,4
+1966 Kansas City Chiefs,classic,27,defensive back,24,4,15,15,14,10,9
+1966 Kansas City Chiefs,classic,28,defensive back,14,3,7,7,7,3,9
+1966 Kansas City Chiefs,classic,29,defensive back,22,3,13,13,13,7,10
+1966 Kansas City Chiefs,classic,30,defensive back,18,3,7,8,7,0,11
+1966 Kansas City Chiefs,classic,31,defensive back,20,3,15,15,15,15,11
+1969 Kansas City Chiefs,classic,0,QB1,16,3,6,3,9,5,0
+1969 Kansas City Chiefs,classic,1,QB2 (second string),10,4,7,4,8,4,1
+1969 Kansas City Chiefs,classic,2,HB1,21,4,11,10,12,12,10
+1969 Kansas City Chiefs,classic,3,HB2 (second string),6,3,9,8,9,4,9
+1969 Kansas City Chiefs,classic,4,FB,45,5,11,9,9,8,9
+1969 Kansas City Chiefs,classic,5,offensive line,77,8,14,9,13,13,0
+1969 Kansas City Chiefs,classic,6,offensive line,71,8,15,11,15,15,0
+1969 Kansas City Chiefs,classic,7,offensive line,55,6,11,6,10,10,0
+1969 Kansas City Chiefs,classic,8,offensive line,76,7,14,9,13,13,0
+1969 Kansas City Chiefs,classic,9,offensive line,73,8,11,6,10,10,0
+1969 Kansas City Chiefs,classic,10,receiver / tight end / extra,25,4,3,8,5,6,2
+1969 Kansas City Chiefs,classic,11,receiver / tight end / extra,89,5,6,10,6,7,3
+1969 Kansas City Chiefs,classic,12,receiver / tight end / extra,30,4,4,9,3,5,2
+1969 Kansas City Chiefs,classic,13,receiver / tight end / extra,32,5,2,3,3,3,0
+1969 Kansas City Chiefs,classic,14,receiver / tight end / extra,84,6,3,3,3,4,1
+1969 Kansas City Chiefs,classic,15,receiver / tight end / extra,88,6,4,3,4,3,0
+1969 Kansas City Chiefs,classic,16,receiver / tight end / extra,6,3,13,13,14,5,9
+1969 Kansas City Chiefs,classic,17,receiver / tight end / extra,22,3,13,13,12,5,6
+1969 Kansas City Chiefs,classic,18,kicker,3,3,15,4,0,0,12
+1969 Kansas City Chiefs,classic,19,defensive line,75,7,8,7,8,8,12
+1969 Kansas City Chiefs,classic,20,defensive line,61,8,5,5,6,7,9
+1969 Kansas City Chiefs,classic,21,defensive line,86,9,8,9,10,7,15
+1969 Kansas City Chiefs,classic,22,defensive line,87,8,7,7,6,7,12
+1969 Kansas City Chiefs,classic,23,linebacker,78,6,15,14,14,6,9
+1969 Kansas City Chiefs,classic,24,linebacker,63,7,13,14,14,6,12
+1969 Kansas City Chiefs,classic,25,linebacker,66,6,9,10,8,11,4
+1969 Kansas City Chiefs,classic,26,linebacker,51,6,13,13,15,5,6
+1969 Kansas City Chiefs,classic,27,defensive back,40,3,11,12,13,5,12
+1969 Kansas City Chiefs,classic,28,defensive back,17,1,7,7,8,1,13
+1969 Kansas City Chiefs,classic,29,defensive back,18,3,15,14,15,15,12
+1969 Kansas City Chiefs,classic,30,defensive back,20,4,7,6,6,0,13
+1969 Kansas City Chiefs,classic,31,defensive back,46,4,15,15,15,11,12
+1972 Miami Dolphins,classic,0,QB1,12,3,6,3,8,2,0
+1972 Miami Dolphins,classic,1,QB2 (second string),15,4,7,4,8,5,1
+1972 Miami Dolphins,classic,2,HB1,22,3,15,14,15,5,13
+1972 Miami Dolphins,classic,3,HB2 (second string),21,5,10,10,10,6,9
+1972 Miami Dolphins,classic,4,FB,39,6,15,15,15,6,14
+1972 Miami Dolphins,classic,5,offensive line,79,8,12,7,11,11,0
+1972 Miami Dolphins,classic,6,offensive line,67,7,15,10,14,14,0
+1972 Miami Dolphins,classic,7,offensive line,62,7,12,7,11,11,0
+1972 Miami Dolphins,classic,8,offensive line,66,8,15,10,14,14,0
+1972 Miami Dolphins,classic,9,offensive line,73,7,12,7,11,11,0
+1972 Miami Dolphins,classic,10,receiver / tight end / extra,42,3,5,12,3,5,2
+1972 Miami Dolphins,classic,11,receiver / tight end / extra,81,3,2,10,2,4,1
+1972 Miami Dolphins,classic,12,receiver / tight end / extra,86,2,2,9,3,3,0
+1972 Miami Dolphins,classic,13,receiver / tight end / extra,82,3,1,13,2,3,0
+1972 Miami Dolphins,classic,14,receiver / tight end / extra,80,6,3,4,2,3,0
+1972 Miami Dolphins,classic,15,receiver / tight end / extra,88,5,3,7,1,3,0
+1972 Miami Dolphins,classic,16,receiver / tight end / extra,22,3,13,12,12,5,8
+1972 Miami Dolphins,classic,17,receiver / tight end / extra,23,4,10,11,10,5,5
+1972 Miami Dolphins,classic,18,kicker,1,2,7,4,0,0,3
+1972 Miami Dolphins,classic,19,defensive line,83,7,7,7,8,7,10
+1972 Miami Dolphins,classic,20,defensive line,75,7,5,5,6,6,10
+1972 Miami Dolphins,classic,21,defensive line,72,8,5,5,4,6,9
+1972 Miami Dolphins,classic,22,defensive line,84,7,9,10,9,9,15
+1972 Miami Dolphins,classic,23,linebacker,59,6,15,15,15,7,6
+1972 Miami Dolphins,classic,24,linebacker,85,5,12,12,14,7,12
+1972 Miami Dolphins,classic,25,linebacker,51,5,11,12,11,11,3
+1972 Miami Dolphins,classic,26,linebacker,57,5,15,14,14,7,4
+1972 Miami Dolphins,classic,27,defensive back,26,3,15,14,14,10,15
+1972 Miami Dolphins,classic,28,defensive back,56,5,7,6,6,1,14
+1972 Miami Dolphins,classic,29,defensive back,45,4,14,12,13,5,15
+1972 Miami Dolphins,classic,30,defensive back,25,3,11,10,10,6,15
+1972 Miami Dolphins,classic,31,defensive back,13,3,15,15,15,14,15
+1984 Miami Dolphins,classic,0,QB1,13,5,6,3,14,15,0
+1984 Miami Dolphins,classic,1,QB2 (second string),10,5,6,3,10,0,0
+1984 Miami Dolphins,classic,2,HB1,22,4,8,9,9,12,7
+1984 Miami Dolphins,classic,3,HB2 (second string),23,4,9,8,8,4,6
+1984 Miami Dolphins,classic,4,FB,34,5,10,9,9,4,7
+1984 Miami Dolphins,classic,5,offensive line,79,8,11,6,12,12,0
+1984 Miami Dolphins,classic,6,offensive line,61,8,11,6,12,12,0
+1984 Miami Dolphins,classic,7,offensive line,57,7,15,10,15,15,0
+1984 Miami Dolphins,classic,8,offensive line,64,7,11,6,12,12,0
+1984 Miami Dolphins,classic,9,offensive line,74,8,11,6,12,12,0
+1984 Miami Dolphins,classic,10,receiver / tight end / extra,85,3,12,12,12,12,8
+1984 Miami Dolphins,classic,11,receiver / tight end / extra,83,2,12,14,13,12,8
+1984 Miami Dolphins,classic,12,receiver / tight end / extra,89,3,5,8,5,9,4
+1984 Miami Dolphins,classic,13,receiver / tight end / extra,81,3,6,6,5,6,2
+1984 Miami Dolphins,classic,14,receiver / tight end / extra,84,6,5,4,5,7,3
+1984 Miami Dolphins,classic,15,receiver / tight end / extra,87,6,5,7,6,8,4
+1984 Miami Dolphins,classic,16,receiver / tight end / extra,41,4,10,10,9,5,6
+1984 Miami Dolphins,classic,17,receiver / tight end / extra,41,4,8,7,9,5,3
+1984 Miami Dolphins,classic,18,kicker,5,3,10,4,0,0,2
+1984 Miami Dolphins,classic,19,defensive line,75,8,7,8,8,8,6
+1984 Miami Dolphins,classic,20,defensive line,73,8,7,7,7,8,7
+1984 Miami Dolphins,classic,21,defensive line,51,5,10,10,9,5,4
+1984 Miami Dolphins,classic,22,defensive line,58,7,8,8,7,9,7
+1984 Miami Dolphins,classic,23,linebacker,59,6,10,10,10,5,3
+1984 Miami Dolphins,classic,24,linebacker,53,6,10,8,8,4,4
+1984 Miami Dolphins,classic,25,linebacker,77,6,5,7,7,10,4
+1984 Miami Dolphins,classic,26,linebacker,56,5,11,10,9,5,4
+1984 Miami Dolphins,classic,27,defensive back,28,3,10,12,11,6,9
+1984 Miami Dolphins,classic,28,defensive back,45,2,7,7,6,2,10
+1984 Miami Dolphins,classic,29,defensive back,49,3,11,12,13,8,9
+1984 Miami Dolphins,classic,30,defensive back,41,4,5,5,5,0,10
+1984 Miami Dolphins,classic,31,defensive back,47,3,14,13,14,12,9
+1969 Minnesota Vikings,classic,0,QB1,11,5,7,4,7,6,1
+1969 Minnesota Vikings,classic,1,QB2 (second string),15,3,6,3,6,2,0
+1969 Minnesota Vikings,classic,2,HB1,41,4,11,10,10,8,8
+1969 Minnesota Vikings,classic,3,HB2 (second string),32,5,8,9,8,4,6
+1969 Minnesota Vikings,classic,4,FB,30,6,9,8,8,7,6
+1969 Minnesota Vikings,classic,5,offensive line,67,6,8,3,8,8,0
+1969 Minnesota Vikings,classic,6,offensive line,63,7,8,3,8,8,0
+1969 Minnesota Vikings,classic,7,offensive line,53,6,11,6,11,11,0
+1969 Minnesota Vikings,classic,8,offensive line,64,7,8,3,8,8,0
+1969 Minnesota Vikings,classic,9,offensive line,73,8,12,7,12,12,0
+1969 Minnesota Vikings,classic,10,receiver / tight end / extra,84,5,8,14,9,7,4
+1969 Minnesota Vikings,classic,11,receiver / tight end / extra,80,3,6,9,4,6,3
+1969 Minnesota Vikings,classic,12,receiver / tight end / extra,27,4,3,3,2,4,0
+1969 Minnesota Vikings,classic,13,receiver / tight end / extra,83,3,2,3,4,3,0
+1969 Minnesota Vikings,classic,14,receiver / tight end / extra,87,6,3,3,4,6,2
+1969 Minnesota Vikings,classic,15,receiver / tight end / extra,89,6,4,3,2,3,0
+1969 Minnesota Vikings,classic,16,receiver / tight end / extra,26,4,15,15,14,5,11
+1969 Minnesota Vikings,classic,17,receiver / tight end / extra,40,3,6,6,7,5,2
+1969 Minnesota Vikings,classic,18,kicker,14,4,7,4,0,0,8
+1969 Minnesota Vikings,classic,19,defensive line,81,8,12,11,11,11,12
+1969 Minnesota Vikings,classic,20,defensive line,77,8,6,7,5,7,10
+1969 Minnesota Vikings,classic,21,defensive line,88,8,10,11,10,10,12
+1969 Minnesota Vikings,classic,22,defensive line,70,8,11,10,9,11,11
+1969 Minnesota Vikings,classic,23,linebacker,60,6,14,14,15,5,10
+1969 Minnesota Vikings,classic,24,linebacker,59,6,12,11,11,6,8
+1969 Minnesota Vikings,classic,25,linebacker,57,6,12,10,11,10,4
+1969 Minnesota Vikings,classic,26,linebacker,58,6,14,14,15,5,7
+1969 Minnesota Vikings,classic,27,defensive back,46,3,13,13,15,15,14
+1969 Minnesota Vikings,classic,28,defensive back,40,3,6,5,6,1,13
+1969 Minnesota Vikings,classic,29,defensive back,20,2,14,15,14,15,15
+1969 Minnesota Vikings,classic,30,defensive back,45,4,7,6,7,2,13
+1969 Minnesota Vikings,classic,31,defensive back,29,3,11,12,12,5,14
+1973 Minnesota Vikings,classic,0,QB1,10,3,9,6,11,8,2
+1973 Minnesota Vikings,classic,1,QB2 (second string),17,3,6,3,3,0,0
+1973 Minnesota Vikings,classic,2,HB1,44,5,12,13,13,11,10
+1973 Minnesota Vikings,classic,3,HB2 (second string),49,5,9,8,8,8,7
+1973 Minnesota Vikings,classic,4,FB,32,5,8,8,9,7,8
+1973 Minnesota Vikings,classic,5,offensive line,67,7,10,5,8,8,0
+1973 Minnesota Vikings,classic,6,offensive line,62,8,10,5,8,8,0
+1973 Minnesota Vikings,classic,7,offensive line,53,6,13,8,11,11,0
+1973 Minnesota Vikings,classic,8,offensive line,64,7,10,5,8,8,0
+1973 Minnesota Vikings,classic,9,offensive line,73,7,13,8,11,11,0
+1973 Minnesota Vikings,classic,10,receiver / tight end / extra,84,4,3,3,3,4,1
+1973 Minnesota Vikings,classic,11,receiver / tight end / extra,42,3,8,13,8,7,5
+1973 Minnesota Vikings,classic,12,receiver / tight end / extra,82,4,3,3,3,3,0
+1973 Minnesota Vikings,classic,13,receiver / tight end / extra,86,3,2,3,4,3,0
+1973 Minnesota Vikings,classic,14,receiver / tight end / extra,83,5,4,6,3,5,1
+1973 Minnesota Vikings,classic,15,receiver / tight end / extra,89,5,4,3,2,3,0
+1973 Minnesota Vikings,classic,16,receiver / tight end / extra,33,4,14,15,15,5,11
+1973 Minnesota Vikings,classic,17,receiver / tight end / extra,20,2,6,7,6,5,0
+1973 Minnesota Vikings,classic,18,kicker,14,4,7,4,0,0,4
+1973 Minnesota Vikings,classic,19,defensive line,81,7,7,9,7,7,10
+1973 Minnesota Vikings,classic,20,defensive line,77,8,7,7,8,7,9
+1973 Minnesota Vikings,classic,21,defensive line,88,7,7,7,7,6,11
+1973 Minnesota Vikings,classic,22,defensive line,70,7,8,9,8,9,9
+1973 Minnesota Vikings,classic,23,linebacker,60,5,11,12,11,5,4
+1973 Minnesota Vikings,classic,24,linebacker,50,6,10,9,11,5,3
+1973 Minnesota Vikings,classic,25,linebacker,55,6,8,7,9,11,5
+1973 Minnesota Vikings,classic,26,linebacker,58,6,11,11,11,5,3
+1973 Minnesota Vikings,classic,27,defensive back,43,3,11,11,11,7,15
+1973 Minnesota Vikings,classic,28,defensive back,40,4,6,4,5,0,14
+1973 Minnesota Vikings,classic,29,defensive back,20,2,13,13,14,15,13
+1973 Minnesota Vikings,classic,30,defensive back,34,4,4,4,6,1,14
+1973 Minnesota Vikings,classic,31,defensive back,23,3,11,11,11,8,15
+1976 Minnesota Vikings,classic,0,QB1,10,3,7,4,12,11,1
+1976 Minnesota Vikings,classic,1,QB2 (second string),19,3,6,3,6,0,0
+1976 Minnesota Vikings,classic,2,HB1,44,4,12,12,13,12,13
+1976 Minnesota Vikings,classic,3,HB2 (second string),35,4,8,8,8,8,7
+1976 Minnesota Vikings,classic,4,FB,33,4,9,8,9,12,8
+1976 Minnesota Vikings,classic,5,offensive line,78,7,8,3,8,8,0
+1976 Minnesota Vikings,classic,6,offensive line,68,7,8,3,8,8,0
+1976 Minnesota Vikings,classic,7,offensive line,53,6,11,6,11,11,0
+1976 Minnesota Vikings,classic,8,offensive line,62,8,10,5,10,10,0
+1976 Minnesota Vikings,classic,9,offensive line,73,7,11,6,11,11,0
+1976 Minnesota Vikings,classic,10,receiver / tight end / extra,28,4,8,8,8,10,4
+1976 Minnesota Vikings,classic,11,receiver / tight end / extra,85,3,9,11,9,9,6
+1976 Minnesota Vikings,classic,12,receiver / tight end / extra,26,3,4,5,4,5,1
+1976 Minnesota Vikings,classic,13,receiver / tight end / extra,80,3,4,5,4,4,1
+1976 Minnesota Vikings,classic,14,receiver / tight end / extra,83,5,4,4,4,7,2
+1976 Minnesota Vikings,classic,15,receiver / tight end / extra,84,6,4,3,4,4,1
+1976 Minnesota Vikings,classic,16,receiver / tight end / extra,80,3,13,13,13,5,9
+1976 Minnesota Vikings,classic,17,receiver / tight end / extra,80,3,6,7,8,5,3
+1976 Minnesota Vikings,classic,18,kicker,14,4,10,4,0,0,5
+1976 Minnesota Vikings,classic,19,defensive line,81,7,10,11,10,9,7
+1976 Minnesota Vikings,classic,20,defensive line,69,7,6,5,5,6,6
+1976 Minnesota Vikings,classic,21,defensive line,88,7,7,9,8,7,9
+1976 Minnesota Vikings,classic,22,defensive line,70,6,10,11,10,10,7
+1976 Minnesota Vikings,classic,23,linebacker,59,6,12,13,12,6,4
+1976 Minnesota Vikings,classic,24,linebacker,50,6,12,12,11,5,4
+1976 Minnesota Vikings,classic,25,linebacker,55,6,9,10,10,11,4
+1976 Minnesota Vikings,classic,26,linebacker,58,6,13,13,13,6,5
+1976 Minnesota Vikings,classic,27,defensive back,43,3,14,14,14,15,15
+1976 Minnesota Vikings,classic,28,defensive back,27,3,8,8,6,2,15
+1976 Minnesota Vikings,classic,29,defensive back,20,2,11,11,12,5,15
+1976 Minnesota Vikings,classic,30,defensive back,40,2,6,5,6,1,15
+1976 Minnesota Vikings,classic,31,defensive back,23,3,9,10,9,3,15
+1985 New England Patriots,classic,0,QB1,11,5,7,4,8,7,1
+1985 New England Patriots,classic,1,QB2 (second string),14,4,6,3,9,4,0
+1985 New England Patriots,classic,2,HB1,32,5,11,11,12,8,11
+1985 New England Patriots,classic,3,HB2 (second string),33,4,10,10,10,12,9
+1985 New England Patriots,classic,4,FB,24,5,6,7,8,3,6
+1985 New England Patriots,classic,5,offensive line,76,8,14,9,13,13,0
+1985 New England Patriots,classic,6,offensive line,73,8,15,11,15,15,0
+1985 New England Patriots,classic,7,offensive line,58,8,9,4,8,8,0
+1985 New England Patriots,classic,8,offensive line,61,9,9,4,8,8,0
+1985 New England Patriots,classic,9,offensive line,67,9,9,4,8,8,0
+1985 New England Patriots,classic,10,receiver / tight end / extra,86,3,8,13,6,7,4
+1985 New England Patriots,classic,11,receiver / tight end / extra,80,4,5,11,6,7,4
+1985 New England Patriots,classic,12,receiver / tight end / extra,83,3,5,5,4,6,2
+1985 New England Patriots,classic,13,receiver / tight end / extra,81,2,3,3,5,5,2
+1985 New England Patriots,classic,14,receiver / tight end / extra,87,6,4,3,4,5,1
+1985 New England Patriots,classic,15,receiver / tight end / extra,88,6,4,4,4,6,2
+1985 New England Patriots,classic,16,receiver / tight end / extra,81,2,11,10,10,5,6
+1985 New England Patriots,classic,17,receiver / tight end / extra,80,4,14,15,14,5,8
+1985 New England Patriots,classic,18,kicker,1,3,15,4,0,0,12
+1985 New England Patriots,classic,19,defensive line,60,7,8,8,9,7,10
+1985 New England Patriots,classic,20,defensive line,72,8,6,5,6,6,11
+1985 New England Patriots,classic,21,defensive line,50,6,11,12,12,6,6
+1985 New England Patriots,classic,22,defensive line,85,8,10,9,9,10,9
+1985 New England Patriots,classic,23,linebacker,56,6,13,12,12,5,11
+1985 New England Patriots,classic,24,linebacker,57,6,12,12,13,6,7
+1985 New England Patriots,classic,25,linebacker,52,6,10,9,10,11,5
+1985 New England Patriots,classic,26,linebacker,55,6,11,13,11,5,7
+1985 New England Patriots,classic,27,defensive back,42,3,12,13,12,6,11
+1985 New England Patriots,classic,28,defensive back,23,4,6,7,8,3,10
+1985 New England Patriots,classic,29,defensive back,26,3,14,15,14,12,11
+1985 New England Patriots,classic,30,defensive back,43,3,6,5,5,0,10
+1985 New England Patriots,classic,31,defensive back,38,3,13,13,13,7,10
+1968 New York Jets,classic,0,QB1,12,3,6,3,11,13,0
+1968 New York Jets,classic,1,QB2 (second string),15,3,6,3,8,1,0
+1968 New York Jets,classic,2,HB1,32,4,9,7,8,5,6
+1968 New York Jets,classic,3,HB2 (second string),31,5,6,5,6,4,5
+1968 New York Jets,classic,4,FB,41,5,10,10,12,6,9
+1968 New York Jets,classic,5,offensive line,75,9,13,8,15,15,0
+1968 New York Jets,classic,6,offensive line,61,7,9,4,12,12,0
+1968 New York Jets,classic,7,offensive line,52,7,14,9,15,15,0
+1968 New York Jets,classic,8,offensive line,66,7,12,7,15,15,0
+1968 New York Jets,classic,9,offensive line,67,7,9,4,12,12,0
+1968 New York Jets,classic,10,receiver / tight end / extra,83,3,13,12,11,12,8
+1968 New York Jets,classic,11,receiver / tight end / extra,13,3,14,13,14,11,9
+1968 New York Jets,classic,12,receiver / tight end / extra,29,3,6,8,4,6,3
+1968 New York Jets,classic,13,receiver / tight end / extra,23,3,6,5,6,5,2
+1968 New York Jets,classic,14,receiver / tight end / extra,87,6,4,7,6,8,4
+1968 New York Jets,classic,15,receiver / tight end / extra,30,5,4,3,6,5,2
+1968 New York Jets,classic,16,receiver / tight end / extra,45,3,13,12,14,5,10
+1968 New York Jets,classic,17,receiver / tight end / extra,45,3,9,9,8,5,3
+1968 New York Jets,classic,18,kicker,11,4,7,4,0,0,11
+1968 New York Jets,classic,19,defensive line,81,7,8,9,8,8,9
+1968 New York Jets,classic,20,defensive line,72,7,6,5,4,5,9
+1968 New York Jets,classic,21,defensive line,80,7,8,7,6,6,9
+1968 New York Jets,classic,22,defensive line,86,8,11,10,9,10,11
+1968 New York Jets,classic,23,linebacker,50,6,13,14,14,7,7
+1968 New York Jets,classic,24,linebacker,62,6,12,13,12,7,11
+1968 New York Jets,classic,25,linebacker,63,4,11,12,11,13,5
+1968 New York Jets,classic,26,linebacker,60,4,15,13,14,6,8
+1968 New York Jets,classic,27,defensive back,24,4,15,14,15,15,12
+1968 New York Jets,classic,28,defensive back,43,3,8,7,8,0,13
+1968 New York Jets,classic,29,defensive back,42,3,14,15,14,9,12
+1968 New York Jets,classic,30,defensive back,45,3,7,7,9,2,12
+1968 New York Jets,classic,31,defensive back,22,4,15,15,15,11,12
+1986 New York Giants,classic,0,QB1,11,5,7,4,8,11,1
+1986 New York Giants,classic,1,QB2 (second string),17,3,6,3,3,0,0
+1986 New York Giants,classic,2,HB1,20,3,15,15,15,4,15
+1986 New York Giants,classic,3,HB2 (second string),22,5,7,6,7,6,5
+1986 New York Giants,classic,4,FB,44,5,9,7,8,5,6
+1986 New York Giants,classic,5,offensive line,60,8,9,4,6,6,0
+1986 New York Giants,classic,6,offensive line,67,8,9,4,6,6,0
+1986 New York Giants,classic,7,offensive line,65,8,9,4,6,6,0
+1986 New York Giants,classic,8,offensive line,61,8,9,4,6,6,0
+1986 New York Giants,classic,9,offensive line,63,9,9,4,6,6,0
+1986 New York Giants,classic,10,receiver / tight end / extra,88,2,4,11,5,7,3
+1986 New York Giants,classic,11,receiver / tight end / extra,81,3,6,11,5,6,3
+1986 New York Giants,classic,12,receiver / tight end / extra,80,2,3,11,4,5,2
+1986 New York Giants,classic,13,receiver / tight end / extra,86,3,3,10,3,5,1
+1986 New York Giants,classic,14,receiver / tight end / extra,89,7,9,9,9,10,6
+1986 New York Giants,classic,15,receiver / tight end / extra,84,6,4,5,5,5,1
+1986 New York Giants,classic,16,receiver / tight end / extra,80,2,10,8,9,5,5
+1986 New York Giants,classic,17,receiver / tight end / extra,80,2,9,8,9,5,3
+1986 New York Giants,classic,18,kicker,2,2,8,4,0,0,6
+1986 New York Giants,classic,19,defensive line,75,7,9,8,8,10,8
+1986 New York Giants,classic,20,defensive line,74,8,7,6,6,6,7
+1986 New York Giants,classic,21,defensive line,53,6,9,9,9,4,7
+1986 New York Giants,classic,22,defensive line,70,9,12,12,12,11,11
+1986 New York Giants,classic,23,linebacker,58,6,14,13,13,4,9
+1986 New York Giants,classic,24,linebacker,55,6,9,8,9,4,9
+1986 New York Giants,classic,25,linebacker,52,7,9,8,8,10,3
+1986 New York Giants,classic,26,linebacker,56,6,12,13,14,4,12
+1986 New York Giants,classic,27,defensive back,25,3,10,9,9,2,7
+1986 New York Giants,classic,28,defensive back,46,4,5,7,6,2,6
+1986 New York Giants,classic,29,defensive back,23,4,12,12,12,8,6
+1986 New York Giants,classic,30,defensive back,34,3,7,7,6,5,7
+1986 New York Giants,classic,31,defensive back,48,3,10,10,12,7,8
+1990 New York Giants,classic,0,QB1,11,5,7,4,11,7,1
+1990 New York Giants,classic,1,QB2 (second string),15,5,8,5,9,2,2
+1990 New York Giants,classic,2,HB1,24,5,11,11,10,6,9
+1990 New York Giants,classic,3,HB2 (second string),27,5,10,9,9,9,8
+1990 New York Giants,classic,4,FB,44,5,5,7,5,3,5
+1990 New York Giants,classic,5,offensive line,76,10,13,8,14,14,0
+1990 New York Giants,classic,6,offensive line,66,9,9,4,10,10,0
+1990 New York Giants,classic,7,offensive line,65,8,13,8,14,14,0
+1990 New York Giants,classic,8,offensive line,60,9,9,4,10,10,0
+1990 New York Giants,classic,9,offensive line,72,8,9,4,10,10,0
+1990 New York Giants,classic,10,receiver / tight end / extra,85,1,5,12,6,5,2
+1990 New York Giants,classic,11,receiver / tight end / extra,82,3,6,12,6,5,2
+1990 New York Giants,classic,12,receiver / tight end / extra,81,3,3,3,3,3,0
+1990 New York Giants,classic,13,receiver / tight end / extra,84,3,3,3,4,3,0
+1990 New York Giants,classic,14,receiver / tight end / extra,89,7,3,4,3,6,1
+1990 New York Giants,classic,15,receiver / tight end / extra,87,7,3,3,4,3,0
+1990 New York Giants,classic,16,receiver / tight end / extra,30,3,12,12,12,5,9
+1990 New York Giants,classic,17,receiver / tight end / extra,30,3,10,10,12,5,7
+1990 New York Giants,classic,18,kicker,9,2,4,4,0,0,11
+1990 New York Giants,classic,19,defensive line,77,9,5,7,6,6,6
+1990 New York Giants,classic,20,defensive line,74,8,5,4,6,4,6
+1990 New York Giants,classic,21,defensive line,52,7,12,12,12,4,6
+1990 New York Giants,classic,22,defensive line,70,9,8,8,8,7,10
+1990 New York Giants,classic,23,linebacker,58,6,13,13,13,3,8
+1990 New York Giants,classic,24,linebacker,99,7,7,9,8,5,6
+1990 New York Giants,classic,25,linebacker,55,6,8,9,8,8,5
+1990 New York Giants,classic,26,linebacker,56,6,13,14,15,5,10
+1990 New York Giants,classic,27,defensive back,25,3,10,9,10,3,12
+1990 New York Giants,classic,28,defensive back,23,4,7,7,8,6,11
+1990 New York Giants,classic,29,defensive back,28,3,13,13,12,13,13
+1990 New York Giants,classic,30,defensive back,21,3,5,5,6,0,13
+1990 New York Giants,classic,31,defensive back,47,4,14,14,14,10,12
+1967 Oakland Raiders,classic,0,QB1,3,5,7,4,9,15,1
+1967 Oakland Raiders,classic,1,QB2 (second string),16,5,6,3,4,1,0
+1967 Oakland Raiders,classic,2,HB1,40,4,9,9,10,6,8
+1967 Oakland Raiders,classic,3,HB2 (second string),30,5,7,7,8,3,6
+1967 Oakland Raiders,classic,4,FB,35,5,9,10,12,12,9
+1967 Oakland Raiders,classic,5,offensive line,76,7,9,4,6,6,0
+1967 Oakland Raiders,classic,6,offensive line,63,7,14,9,11,11,0
+1967 Oakland Raiders,classic,7,offensive line,0,6,14,9,11,11,0
+1967 Oakland Raiders,classic,8,offensive line,65,6,9,4,6,6,0
+1967 Oakland Raiders,classic,9,offensive line,79,8,12,7,9,9,0
+1967 Oakland Raiders,classic,10,receiver / tight end / extra,89,3,7,9,7,9,5
+1967 Oakland Raiders,classic,11,receiver / tight end / extra,25,3,10,13,13,15,7
+1967 Oakland Raiders,classic,12,receiver / tight end / extra,81,3,4,7,5,6,3
+1967 Oakland Raiders,classic,13,receiver / tight end / extra,23,3,5,5,4,5,2
+1967 Oakland Raiders,classic,14,receiver / tight end / extra,33,5,6,13,7,8,6
+1967 Oakland Raiders,classic,15,receiver / tight end / extra,86,6,4,3,6,5,2
+1967 Oakland Raiders,classic,16,receiver / tight end / extra,45,3,9,9,10,5,7
+1967 Oakland Raiders,classic,17,receiver / tight end / extra,21,3,13,13,13,5,9
+1967 Oakland Raiders,classic,18,kicker,16,5,11,4,0,0,6
+1967 Oakland Raiders,classic,19,defensive line,77,8,11,10,10,11,12
+1967 Oakland Raiders,classic,20,defensive line,53,7,10,9,9,10,14
+1967 Oakland Raiders,classic,21,defensive line,74,7,10,10,10,11,14
+1967 Oakland Raiders,classic,22,defensive line,83,8,12,11,12,12,14
+1967 Oakland Raiders,classic,23,linebacker,42,6,12,12,13,6,5
+1967 Oakland Raiders,classic,24,linebacker,55,6,13,12,13,7,11
+1967 Oakland Raiders,classic,25,linebacker,52,5,11,10,12,11,4
+1967 Oakland Raiders,classic,26,linebacker,34,5,14,13,13,8,8
+1967 Oakland Raiders,classic,27,defensive back,47,3,12,11,12,4,11
+1967 Oakland Raiders,classic,28,defensive back,45,3,11,12,11,9,11
+1967 Oakland Raiders,classic,29,defensive back,24,3,15,15,15,15,11
+1967 Oakland Raiders,classic,30,defensive back,26,6,7,7,8,0,12
+1967 Oakland Raiders,classic,31,defensive back,20,3,15,15,15,14,10
+1976 Oakland Raiders,classic,0,QB1,12,5,6,3,11,10,0
+1976 Oakland Raiders,classic,1,QB2 (second string),15,3,6,3,6,1,0
+1976 Oakland Raiders,classic,2,HB1,28,3,11,10,11,5,9
+1976 Oakland Raiders,classic,3,HB2 (second string),40,4,9,9,9,6,8
+1976 Oakland Raiders,classic,4,FB,30,5,15,15,15,5,14
+1976 Oakland Raiders,classic,5,offensive line,78,8,15,10,13,13,0
+1976 Oakland Raiders,classic,6,offensive line,63,7,15,10,13,13,0
+1976 Oakland Raiders,classic,7,offensive line,50,7,11,6,9,9,0
+1976 Oakland Raiders,classic,8,offensive line,64,8,11,6,9,9,0
+1976 Oakland Raiders,classic,9,offensive line,75,8,11,6,9,9,0
+1976 Oakland Raiders,classic,10,receiver / tight end / extra,21,2,12,15,12,10,8
+1976 Oakland Raiders,classic,11,receiver / tight end / extra,25,3,7,7,8,15,5
+1976 Oakland Raiders,classic,12,receiver / tight end / extra,49,3,6,10,6,6,2
+1976 Oakland Raiders,classic,13,receiver / tight end / extra,81,4,5,11,5,5,2
+1976 Oakland Raiders,classic,14,receiver / tight end / extra,87,6,9,8,8,11,5
+1976 Oakland Raiders,classic,15,receiver / tight end / extra,46,6,4,9,4,5,2
+1976 Oakland Raiders,classic,16,receiver / tight end / extra,31,4,11,12,11,5,8
+1976 Oakland Raiders,classic,17,receiver / tight end / extra,20,4,10,12,10,5,6
+1976 Oakland Raiders,classic,18,kicker,14,4,0,4,0,0,1
+1976 Oakland Raiders,classic,19,defensive line,72,8,9,9,9,9,8
+1976 Oakland Raiders,classic,20,defensive line,74,8,5,7,6,6,8
+1976 Oakland Raiders,classic,21,defensive line,58,6,11,11,11,10,11
+1976 Oakland Raiders,classic,22,defensive line,60,8,6,5,4,5,9
+1976 Oakland Raiders,classic,23,linebacker,41,5,11,11,10,6,5
+1976 Oakland Raiders,classic,24,linebacker,39,5,8,8,8,7,8
+1976 Oakland Raiders,classic,25,linebacker,42,5,5,5,5,13,4
+1976 Oakland Raiders,classic,26,linebacker,83,5,10,9,10,7,7
+1976 Oakland Raiders,classic,27,defensive back,26,4,12,11,13,4,12
+1976 Oakland Raiders,classic,28,defensive back,20,4,7,7,6,0,13
+1976 Oakland Raiders,classic,29,defensive back,24,4,13,13,13,6,11
+1976 Oakland Raiders,classic,30,defensive back,52,5,7,8,7,0,12
+1976 Oakland Raiders,classic,31,defensive back,43,3,9,11,11,1,13
+1980 Oakland Raiders,classic,0,QB1,16,4,8,4,7,7,1
+1980 Oakland Raiders,classic,1,QB2 (second string),6,4,6,3,6,3,0
+1980 Oakland Raiders,classic,2,HB1,33,4,9,9,12,7,10
+1980 Oakland Raiders,classic,3,HB2 (second string),22,3,6,7,8,5,6
+1980 Oakland Raiders,classic,4,FB,30,5,10,10,11,8,8
+1980 Oakland Raiders,classic,5,offensive line,78,9,13,8,11,11,0
+1980 Oakland Raiders,classic,6,offensive line,63,7,13,8,11,11,0
+1980 Oakland Raiders,classic,7,offensive line,50,7,8,3,6,6,0
+1980 Oakland Raiders,classic,8,offensive line,65,8,8,3,6,6,0
+1980 Oakland Raiders,classic,9,offensive line,70,8,8,3,6,6,0
+1980 Oakland Raiders,classic,10,receiver / tight end / extra,21,2,9,13,10,8,5
+1980 Oakland Raiders,classic,11,receiver / tight end / extra,85,3,7,10,6,8,4
+1980 Oakland Raiders,classic,12,receiver / tight end / extra,81,3,5,5,3,4,1
+1980 Oakland Raiders,classic,13,receiver / tight end / extra,89,3,5,11,4,4,1
+1980 Oakland Raiders,classic,14,receiver / tight end / extra,88,6,3,7,4,6,2
+1980 Oakland Raiders,classic,15,receiver / tight end / extra,84,5,3,6,5,4,1
+1980 Oakland Raiders,classic,16,receiver / tight end / extra,43,2,10,9,8,5,4
+1980 Oakland Raiders,classic,17,receiver / tight end / extra,43,2,8,8,8,5,5
+1980 Oakland Raiders,classic,18,kicker,10,2,8,4,0,0,3
+1980 Oakland Raiders,classic,19,defensive line,72,8,10,10,10,11,12
+1980 Oakland Raiders,classic,20,defensive line,62,6,8,7,8,8,12
+1980 Oakland Raiders,classic,21,defensive line,51,6,8,8,8,4,6
+1980 Oakland Raiders,classic,22,defensive line,73,7,9,7,8,8,9
+1980 Oakland Raiders,classic,23,linebacker,83,5,11,10,12,4,11
+1980 Oakland Raiders,classic,24,linebacker,55,8,11,10,9,4,9
+1980 Oakland Raiders,classic,25,linebacker,57,5,5,6,6,9,5
+1980 Oakland Raiders,classic,26,linebacker,53,4,10,10,12,4,9
+1980 Oakland Raiders,classic,27,defensive back,37,3,14,13,14,15,9
+1980 Oakland Raiders,classic,28,defensive back,42,4,7,6,6,2,9
+1980 Oakland Raiders,classic,29,defensive back,35,3,11,11,12,5,9
+1980 Oakland Raiders,classic,30,defensive back,23,3,8,9,8,6,9
+1980 Oakland Raiders,classic,31,defensive back,36,4,8,7,7,0,10
+1980 Philadelphia Eagles,classic,0,QB1,7,4,7,4,10,11,1
+1980 Philadelphia Eagles,classic,1,QB2 (second string),9,5,6,3,10,0,0
+1980 Philadelphia Eagles,classic,2,HB1,31,3,11,11,11,12,9
+1980 Philadelphia Eagles,classic,3,HB2 (second string),33,3,7,8,8,6,7
+1980 Philadelphia Eagles,classic,4,FB,20,6,6,7,6,6,6
+1980 Philadelphia Eagles,classic,5,offensive line,75,8,12,7,13,13,0
+1980 Philadelphia Eagles,classic,6,offensive line,62,8,9,4,10,10,0
+1980 Philadelphia Eagles,classic,7,offensive line,50,7,12,7,13,13,0
+1980 Philadelphia Eagles,classic,8,offensive line,69,8,9,4,10,10,0
+1980 Philadelphia Eagles,classic,9,offensive line,76,8,14,9,15,15,0
+1980 Philadelphia Eagles,classic,10,receiver / tight end / extra,17,5,8,11,10,10,6
+1980 Philadelphia Eagles,classic,11,receiver / tight end / extra,85,3,9,12,8,9,6
+1980 Philadelphia Eagles,classic,12,receiver / tight end / extra,83,3,6,5,6,5,2
+1980 Philadelphia Eagles,classic,13,receiver / tight end / extra,89,2,4,5,4,5,2
+1980 Philadelphia Eagles,classic,14,receiver / tight end / extra,84,6,5,9,5,8,4
+1980 Philadelphia Eagles,classic,15,receiver / tight end / extra,88,6,5,3,4,6,2
+1980 Philadelphia Eagles,classic,16,receiver / tight end / extra,37,4,11,11,10,5,5
+1980 Philadelphia Eagles,classic,17,receiver / tight end / extra,21,3,9,10,10,5,5
+1980 Philadelphia Eagles,classic,18,kicker,1,3,12,4,0,0,3
+1980 Philadelphia Eagles,classic,19,defensive line,68,9,7,6,6,7,8
+1980 Philadelphia Eagles,classic,20,defensive line,65,8,7,8,6,7,12
+1980 Philadelphia Eagles,classic,21,defensive line,55,6,10,8,10,6,6
+1980 Philadelphia Eagles,classic,22,defensive line,78,8,8,7,9,9,8
+1980 Philadelphia Eagles,classic,23,linebacker,95,5,12,12,11,6,6
+1980 Philadelphia Eagles,classic,24,linebacker,66,7,11,11,12,5,12
+1980 Philadelphia Eagles,classic,25,linebacker,51,6,11,10,11,11,3
+1980 Philadelphia Eagles,classic,26,linebacker,56,5,11,12,13,5,6
+1980 Philadelphia Eagles,classic,27,defensive back,43,3,14,14,13,7,11
+1980 Philadelphia Eagles,classic,28,defensive back,27,3,7,9,8,4,10
+1980 Philadelphia Eagles,classic,29,defensive back,46,3,12,11,12,6,11
+1980 Philadelphia Eagles,classic,30,defensive back,24,3,6,7,6,0,10
+1980 Philadelphia Eagles,classic,31,defensive back,41,3,10,9,10,1,11
+1975 Pittsburgh Steelers,classic,0,QB1,12,4,9,5,12,11,2
+1975 Pittsburgh Steelers,classic,1,QB2 (second string),17,3,6,3,6,1,0
+1975 Pittsburgh Steelers,classic,2,HB1,20,4,11,10,11,6,9
+1975 Pittsburgh Steelers,classic,3,HB2 (second string),33,4,8,8,8,7,8
+1975 Pittsburgh Steelers,classic,4,FB,32,6,14,12,15,9,14
+1975 Pittsburgh Steelers,classic,5,offensive line,55,8,14,9,12,12,0
+1975 Pittsburgh Steelers,classic,6,offensive line,50,7,10,5,8,8,0
+1975 Pittsburgh Steelers,classic,7,offensive line,56,8,14,9,12,12,0
+1975 Pittsburgh Steelers,classic,8,offensive line,72,6,10,5,8,8,0
+1975 Pittsburgh Steelers,classic,9,offensive line,71,7,10,5,8,8,0
+1975 Pittsburgh Steelers,classic,10,receiver / tight end / extra,82,3,7,14,8,5,2
+1975 Pittsburgh Steelers,classic,11,receiver / tight end / extra,88,3,7,8,6,8,4
+1975 Pittsburgh Steelers,classic,12,receiver / tight end / extra,43,4,2,3,3,4,1
+1975 Pittsburgh Steelers,classic,13,receiver / tight end / extra,86,2,4,5,3,4,1
+1975 Pittsburgh Steelers,classic,14,receiver / tight end / extra,87,6,4,3,3,4,1
+1975 Pittsburgh Steelers,classic,15,receiver / tight end / extra,84,5,2,3,3,4,0
+1975 Pittsburgh Steelers,classic,16,receiver / tight end / extra,44,4,13,13,14,5,9
+1975 Pittsburgh Steelers,classic,17,receiver / tight end / extra,27,3,12,11,11,5,7
+1975 Pittsburgh Steelers,classic,18,kicker,10,3,9,4,0,0,13
+1975 Pittsburgh Steelers,classic,19,defensive line,68,7,8,9,11,8,10
+1975 Pittsburgh Steelers,classic,20,defensive line,75,8,7,10,11,7,12
+1975 Pittsburgh Steelers,classic,21,defensive line,63,8,6,7,5,7,8
+1975 Pittsburgh Steelers,classic,22,defensive line,78,7,6,8,6,6,7
+1975 Pittsburgh Steelers,classic,23,linebacker,59,5,14,15,13,8,8
+1975 Pittsburgh Steelers,classic,24,linebacker,58,5,13,12,15,6,7
+1975 Pittsburgh Steelers,classic,25,linebacker,51,5,9,9,9,12,4
+1975 Pittsburgh Steelers,classic,26,linebacker,34,5,10,10,10,7,4
+1975 Pittsburgh Steelers,classic,27,defensive back,24,4,13,14,14,8,13
+1975 Pittsburgh Steelers,classic,28,defensive back,45,3,9,10,9,4,13
+1975 Pittsburgh Steelers,classic,29,defensive back,47,4,15,15,15,15,12
+1975 Pittsburgh Steelers,classic,30,defensive back,31,3,8,8,9,2,13
+1975 Pittsburgh Steelers,classic,31,defensive back,23,4,14,15,15,9,13
+1978 Pittsburgh Steelers,classic,0,QB1,12,5,7,4,8,9,1
+1978 Pittsburgh Steelers,classic,1,QB2 (second string),15,4,6,3,1,0,0
+1978 Pittsburgh Steelers,classic,2,HB1,20,4,10,12,11,1,9
+1978 Pittsburgh Steelers,classic,3,HB2 (second string),38,6,8,8,7,4,5
+1978 Pittsburgh Steelers,classic,4,FB,32,5,14,14,15,6,13
+1978 Pittsburgh Steelers,classic,5,offensive line,55,8,13,8,13,13,0
+1978 Pittsburgh Steelers,classic,6,offensive line,57,7,11,6,11,11,0
+1978 Pittsburgh Steelers,classic,7,offensive line,52,7,15,10,15,15,0
+1978 Pittsburgh Steelers,classic,8,offensive line,72,7,11,6,11,11,0
+1978 Pittsburgh Steelers,classic,9,offensive line,74,6,11,6,11,11,0
+1978 Pittsburgh Steelers,classic,10,receiver / tight end / extra,82,3,7,12,7,7,3
+1978 Pittsburgh Steelers,classic,11,receiver / tight end / extra,88,3,7,7,8,15,4
+1978 Pittsburgh Steelers,classic,12,receiver / tight end / extra,86,4,2,6,4,3,0
+1978 Pittsburgh Steelers,classic,13,receiver / tight end / extra,83,3,3,3,2,3,0
+1978 Pittsburgh Steelers,classic,14,receiver / tight end / extra,84,5,3,5,4,6,2
+1978 Pittsburgh Steelers,classic,15,receiver / tight end / extra,89,7,2,7,3,4,1
+1978 Pittsburgh Steelers,classic,16,receiver / tight end / extra,30,2,14,14,13,5,11
+1978 Pittsburgh Steelers,classic,17,receiver / tight end / extra,83,3,7,7,7,5,3
+1978 Pittsburgh Steelers,classic,18,kicker,10,3,5,4,0,0,1
+1978 Pittsburgh Steelers,classic,19,defensive line,68,7,8,8,9,8,10
+1978 Pittsburgh Steelers,classic,20,defensive line,75,8,12,11,12,10,9
+1978 Pittsburgh Steelers,classic,21,defensive line,64,7,5,5,6,6,7
+1978 Pittsburgh Steelers,classic,22,defensive line,76,7,8,8,8,8,7
+1978 Pittsburgh Steelers,classic,23,linebacker,59,5,14,15,15,8,12
+1978 Pittsburgh Steelers,classic,24,linebacker,58,5,15,15,15,6,12
+1978 Pittsburgh Steelers,classic,25,linebacker,56,5,11,10,10,11,4
+1978 Pittsburgh Steelers,classic,26,linebacker,51,5,12,11,11,8,5
+1978 Pittsburgh Steelers,classic,27,defensive back,29,4,14,13,14,7,15
+1978 Pittsburgh Steelers,classic,28,defensive back,21,3,11,12,12,12,15
+1978 Pittsburgh Steelers,classic,29,defensive back,47,4,14,13,15,9,15
+1978 Pittsburgh Steelers,classic,30,defensive back,30,2,8,7,8,0,15
+1978 Pittsburgh Steelers,classic,31,defensive back,31,3,13,12,14,5,15
+1981 San Francisco 49ers,classic,0,QB1,16,4,7,4,13,12,1
+1981 San Francisco 49ers,classic,1,QB2 (second string),7,4,6,3,10,0,0
+1981 San Francisco 49ers,classic,2,HB1,32,3,9,7,10,8,7
+1981 San Francisco 49ers,classic,3,HB2 (second string),36,3,7,5,5,6,5
+1981 San Francisco 49ers,classic,4,FB,49,5,8,7,8,12,5
+1981 San Francisco 49ers,classic,5,offensive line,61,7,11,6,12,12,0
+1981 San Francisco 49ers,classic,6,offensive line,68,8,11,6,12,12,0
+1981 San Francisco 49ers,classic,7,offensive line,56,8,12,7,13,13,0
+1981 San Francisco 49ers,classic,8,offensive line,51,7,14,9,15,15,0
+1981 San Francisco 49ers,classic,9,offensive line,71,8,13,8,14,14,0
+1981 San Francisco 49ers,classic,10,receiver / tight end / extra,87,4,10,8,10,13,7
+1981 San Francisco 49ers,classic,11,receiver / tight end / extra,88,3,9,11,9,9,6
+1981 San Francisco 49ers,classic,12,receiver / tight end / extra,85,4,4,5,5,5,2
+1981 San Francisco 49ers,classic,13,receiver / tight end / extra,84,2,5,5,6,5,2
+1981 San Francisco 49ers,classic,14,receiver / tight end / extra,86,6,4,5,5,8,4
+1981 San Francisco 49ers,classic,15,receiver / tight end / extra,80,6,6,3,5,5,2
+1981 San Francisco 49ers,classic,16,receiver / tight end / extra,20,2,15,15,15,5,10
+1981 San Francisco 49ers,classic,17,receiver / tight end / extra,22,3,10,9,9,5,5
+1981 San Francisco 49ers,classic,18,kicker,14,4,7,4,0,0,6
+1981 San Francisco 49ers,classic,19,defensive line,79,7,6,8,6,8,5
+1981 San Francisco 49ers,classic,20,defensive line,78,8,5,7,5,5,7
+1981 San Francisco 49ers,classic,21,defensive line,54,6,7,6,7,5,4
+1981 San Francisco 49ers,classic,22,defensive line,76,7,6,7,8,7,5
+1981 San Francisco 49ers,classic,23,linebacker,59,5,12,13,12,4,4
+1981 San Francisco 49ers,classic,24,linebacker,64,6,11,12,12,6,9
+1981 San Francisco 49ers,classic,25,linebacker,53,5,8,8,8,10,4
+1981 San Francisco 49ers,classic,26,linebacker,58,5,11,13,13,5,7
+1981 San Francisco 49ers,classic,27,defensive back,42,4,14,12,13,15,12
+1981 San Francisco 49ers,classic,28,defensive back,29,3,6,6,6,3,10
+1981 San Francisco 49ers,classic,29,defensive back,21,3,11,10,11,6,11
+1981 San Francisco 49ers,classic,30,defensive back,28,3,4,6,5,0,10
+1981 San Francisco 49ers,classic,31,defensive back,27,4,11,12,12,9,10
+1984 San Francisco 49ers,classic,0,QB1,16,3,7,4,15,12,1
+1984 San Francisco 49ers,classic,1,QB2 (second string),6,5,6,3,10,1,0
+1984 San Francisco 49ers,classic,2,HB1,26,4,15,15,15,6,14
+1984 San Francisco 49ers,classic,3,HB2 (second string),24,4,8,7,7,5,5
+1984 San Francisco 49ers,classic,4,FB,33,5,11,12,11,12,8
+1984 San Francisco 49ers,classic,5,offensive line,77,10,14,9,12,12,0
+1984 San Francisco 49ers,classic,6,offensive line,68,8,12,7,10,10,0
+1984 San Francisco 49ers,classic,7,offensive line,56,8,12,7,10,10,0
+1984 San Francisco 49ers,classic,8,offensive line,51,8,12,7,10,10,0
+1984 San Francisco 49ers,classic,9,offensive line,71,6,12,7,10,10,0
+1984 San Francisco 49ers,classic,10,receiver / tight end / extra,87,3,9,11,9,10,6
+1984 San Francisco 49ers,classic,11,receiver / tight end / extra,88,3,8,13,9,9,5
+1984 San Francisco 49ers,classic,12,receiver / tight end / extra,83,3,5,14,5,6,3
+1984 San Francisco 49ers,classic,13,receiver / tight end / extra,85,4,5,9,6,6,3
+1984 San Francisco 49ers,classic,14,receiver / tight end / extra,89,5,5,6,4,9,4
+1984 San Francisco 49ers,classic,15,receiver / tight end / extra,81,6,5,7,5,7,3
+1984 San Francisco 49ers,classic,16,receiver / tight end / extra,32,2,11,9,10,5,7
+1984 San Francisco 49ers,classic,17,receiver / tight end / extra,43,3,12,11,12,5,7
+1984 San Francisco 49ers,classic,18,kicker,14,4,6,4,0,0,7
+1984 San Francisco 49ers,classic,19,defensive line,65,7,7,7,8,8,8
+1984 San Francisco 49ers,classic,20,defensive line,78,7,6,6,7,6,11
+1984 San Francisco 49ers,classic,21,defensive line,64,6,6,6,5,6,6
+1984 San Francisco 49ers,classic,22,defensive line,76,7,7,8,9,8,9
+1984 San Francisco 49ers,classic,23,linebacker,57,5,9,10,8,6,6
+1984 San Francisco 49ers,classic,24,linebacker,60,5,9,9,9,6,9
+1984 San Francisco 49ers,classic,25,linebacker,90,5,3,5,4,10,5
+1984 San Francisco 49ers,classic,26,linebacker,58,5,8,9,9,6,4
+1984 San Francisco 49ers,classic,27,defensive back,42,4,12,13,14,8,7
+1984 San Francisco 49ers,classic,28,defensive back,43,3,8,8,8,4,6
+1984 San Francisco 49ers,classic,29,defensive back,21,3,11,11,11,3,6
+1984 San Francisco 49ers,classic,30,defensive back,29,3,7,8,7,1,7
+1984 San Francisco 49ers,classic,31,defensive back,27,4,12,11,12,4,7
+1989 San Francisco 49ers,classic,0,QB1,16,3,9,5,15,13,2
+1989 San Francisco 49ers,classic,1,QB2 (second string),8,4,7,4,14,3,1
+1989 San Francisco 49ers,classic,2,HB1,33,5,11,12,12,12,9
+1989 San Francisco 49ers,classic,3,HB2 (second string),32,4,6,7,5,3,4
+1989 San Francisco 49ers,classic,4,FB,44,6,6,6,7,12,6
+1989 San Francisco 49ers,classic,5,offensive line,77,10,8,3,6,6,0
+1989 San Francisco 49ers,classic,6,offensive line,62,8,8,3,6,6,0
+1989 San Francisco 49ers,classic,7,offensive line,61,8,8,3,6,6,0
+1989 San Francisco 49ers,classic,8,offensive line,69,8,8,3,6,6,0
+1989 San Francisco 49ers,classic,9,offensive line,79,9,8,3,6,6,0
+1989 San Francisco 49ers,classic,10,receiver / tight end / extra,80,4,14,15,13,15,9
+1989 San Francisco 49ers,classic,11,receiver / tight end / extra,82,3,9,13,10,11,7
+1989 San Francisco 49ers,classic,12,receiver / tight end / extra,85,5,6,5,4,5,2
+1989 San Francisco 49ers,classic,13,receiver / tight end / extra,81,7,5,5,4,5,2
+1989 San Francisco 49ers,classic,14,receiver / tight end / extra,84,6,6,7,7,9,4
+1989 San Francisco 49ers,classic,15,receiver / tight end / extra,89,7,4,3,6,5,2
+1989 San Francisco 49ers,classic,16,receiver / tight end / extra,32,4,10,9,10,5,4
+1989 San Francisco 49ers,classic,17,receiver / tight end / extra,82,3,13,12,13,5,7
+1989 San Francisco 49ers,classic,18,kicker,6,3,5,4,0,0,9
+1989 San Francisco 49ers,classic,19,defensive line,78,9,7,6,7,7,10
+1989 San Francisco 49ers,classic,20,defensive line,95,9,7,8,9,9,12
+1989 San Francisco 49ers,classic,21,defensive line,99,6,9,9,7,4,5
+1989 San Francisco 49ers,classic,22,defensive line,75,8,8,7,7,8,7
+1989 San Francisco 49ers,classic,23,linebacker,94,6,11,12,13,4,9
+1989 San Francisco 49ers,classic,24,linebacker,54,7,13,11,13,4,6
+1989 San Francisco 49ers,classic,25,linebacker,53,6,9,10,8,9,3
+1989 San Francisco 49ers,classic,26,linebacker,58,5,11,10,12,4,7
+1989 San Francisco 49ers,classic,27,defensive back,26,3,9,8,9,2,9
+1989 San Francisco 49ers,classic,28,defensive back,22,2,7,6,7,3,9
+1989 San Francisco 49ers,classic,29,defensive back,29,2,10,10,9,5,9
+1989 San Francisco 49ers,classic,30,defensive back,21,3,6,7,7,3,9
+1989 San Francisco 49ers,classic,31,defensive back,31,3,11,11,10,7,9
+1972 Washington Redskins,classic,0,QB1,17,4,6,3,8,6,0
+1972 Washington Redskins,classic,1,QB2 (second string),12,4,6,3,11,2,0
+1972 Washington Redskins,classic,2,HB1,43,3,13,13,15,10,14
+1972 Washington Redskins,classic,3,HB2 (second string),28,3,7,7,6,3,6
+1972 Washington Redskins,classic,4,FB,31,5,11,11,10,6,9
+1972 Washington Redskins,classic,5,offensive line,75,7,11,6,12,12,0
+1972 Washington Redskins,classic,6,offensive line,73,7,11,6,12,12,0
+1972 Washington Redskins,classic,7,offensive line,56,6,14,9,15,15,0
+1972 Washington Redskins,classic,8,offensive line,60,7,14,9,15,15,0
+1972 Washington Redskins,classic,9,offensive line,76,7,14,9,15,15,0
+1972 Washington Redskins,classic,10,receiver / tight end / extra,42,4,7,6,6,8,3
+1972 Washington Redskins,classic,11,receiver / tight end / extra,80,3,5,10,8,7,3
+1972 Washington Redskins,classic,12,receiver / tight end / extra,84,4,2,3,3,3,0
+1972 Washington Redskins,classic,13,receiver / tight end / extra,85,3,3,3,3,3,0
+1972 Washington Redskins,classic,14,receiver / tight end / extra,87,4,2,9,3,5,2
+1972 Washington Redskins,classic,15,receiver / tight end / extra,81,6,3,6,4,3,0
+1972 Washington Redskins,classic,16,receiver / tight end / extra,45,3,13,14,13,5,10
+1972 Washington Redskins,classic,17,receiver / tight end / extra,29,3,5,4,5,5,0
+1972 Washington Redskins,classic,18,kicker,5,3,1,4,0,0,2
+1972 Washington Redskins,classic,19,defensive line,79,8,6,5,6,7,8
+1972 Washington Redskins,classic,20,defensive line,77,8,6,6,6,7,10
+1972 Washington Redskins,classic,21,defensive line,72,7,5,7,7,6,10
+1972 Washington Redskins,classic,22,defensive line,89,8,8,7,7,8,10
+1972 Washington Redskins,classic,23,linebacker,32,5,13,13,14,5,5
+1972 Washington Redskins,classic,24,linebacker,66,6,12,12,12,5,5
+1972 Washington Redskins,classic,25,linebacker,53,6,11,9,10,11,4
+1972 Washington Redskins,classic,26,linebacker,55,5,14,14,13,6,6
+1972 Washington Redskins,classic,27,defensive back,37,2,14,14,15,9,14
+1972 Washington Redskins,classic,28,defensive back,29,3,8,7,6,1,13
+1972 Washington Redskins,classic,29,defensive back,41,3,13,12,12,6,14
+1972 Washington Redskins,classic,30,defensive back,44,3,6,6,6,1,14
+1972 Washington Redskins,classic,31,defensive back,23,3,9,11,10,1,15
+1982 Washington Redskins,classic,0,QB1,7,3,9,6,12,12,3
+1982 Washington Redskins,classic,1,QB2 (second string),8,4,6,3,2,0,0
+1982 Washington Redskins,classic,2,HB1,25,2,8,9,8,7,7
+1982 Washington Redskins,classic,3,HB2 (second string),28,4,9,8,8,6,7
+1982 Washington Redskins,classic,4,FB,44,6,15,14,13,4,12
+1982 Washington Redskins,classic,5,offensive line,62,9,10,5,6,6,0
+1982 Washington Redskins,classic,6,offensive line,68,8,10,5,6,6,0
+1982 Washington Redskins,classic,7,offensive line,53,7,10,5,6,6,0
+1982 Washington Redskins,classic,8,offensive line,63,7,10,5,6,6,0
+1982 Washington Redskins,classic,9,offensive line,74,8,10,5,6,6,0
+1982 Washington Redskins,classic,10,receiver / tight end / extra,81,4,8,7,8,11,5
+1982 Washington Redskins,classic,11,receiver / tight end / extra,87,2,11,15,12,10,8
+1982 Washington Redskins,classic,12,receiver / tight end / extra,80,2,5,15,5,6,3
+1982 Washington Redskins,classic,13,receiver / tight end / extra,89,2,5,3,5,5,2
+1982 Washington Redskins,classic,14,receiver / tight end / extra,85,6,5,6,5,9,4
+1982 Washington Redskins,classic,15,receiver / tight end / extra,88,6,5,3,4,7,2
+1982 Washington Redskins,classic,16,receiver / tight end / extra,21,3,13,14,12,5,8
+1982 Washington Redskins,classic,17,receiver / tight end / extra,21,3,8,8,9,5,4
+1982 Washington Redskins,classic,18,kicker,3,4,11,4,0,0,15
+1982 Washington Redskins,classic,19,defensive line,76,7,11,9,11,9,8
+1982 Washington Redskins,classic,20,defensive line,65,10,7,7,7,7,11
+1982 Washington Redskins,classic,21,defensive line,77,8,6,7,8,7,5
+1982 Washington Redskins,classic,22,defensive line,72,7,12,12,12,12,9
+1982 Washington Redskins,classic,23,linebacker,55,5,14,13,14,5,5
+1982 Washington Redskins,classic,24,linebacker,52,5,12,10,11,7,5
+1982 Washington Redskins,classic,25,linebacker,51,6,9,10,10,12,4
+1982 Washington Redskins,classic,26,linebacker,57,6,12,13,14,6,4
+1982 Washington Redskins,classic,27,defensive back,45,3,14,15,15,11,12
+1982 Washington Redskins,classic,28,defensive back,20,2,8,7,9,3,12
+1982 Washington Redskins,classic,29,defensive back,32,2,15,15,15,10,12
+1982 Washington Redskins,classic,30,defensive back,47,3,7,7,7,1,11
+1982 Washington Redskins,classic,31,defensive back,23,3,12,10,11,4,12
+1987 Washington Redskins,classic,0,QB1,17,5,6,3,9,4,0
+1987 Washington Redskins,classic,1,QB2 (second string),10,5,8,4,6,6,1
+1987 Washington Redskins,classic,2,HB1,24,3,9,9,9,11,7
+1987 Washington Redskins,classic,3,HB2 (second string),35,3,7,8,8,3,5
+1987 Washington Redskins,classic,4,FB,38,6,10,11,11,3,10
+1987 Washington Redskins,classic,5,offensive line,66,10,15,11,15,15,0
+1987 Washington Redskins,classic,6,offensive line,63,8,11,6,10,10,0
+1987 Washington Redskins,classic,7,offensive line,53,9,14,9,13,13,0
+1987 Washington Redskins,classic,8,offensive line,69,8,11,6,10,10,0
+1987 Washington Redskins,classic,9,offensive line,73,10,11,6,10,10,0
+1987 Washington Redskins,classic,10,receiver / tight end / extra,83,3,8,12,10,8,5
+1987 Washington Redskins,classic,11,receiver / tight end / extra,84,2,10,13,11,10,7
+1987 Washington Redskins,classic,12,receiver / tight end / extra,81,4,5,7,5,9,4
+1987 Washington Redskins,classic,13,receiver / tight end / extra,89,3,4,9,5,6,3
+1987 Washington Redskins,classic,14,receiver / tight end / extra,85,6,6,3,4,5,2
+1987 Washington Redskins,classic,15,receiver / tight end / extra,86,6,4,3,5,6,2
+1987 Washington Redskins,classic,16,receiver / tight end / extra,35,3,7,8,8,5,3
+1987 Washington Redskins,classic,17,receiver / tight end / extra,80,1,7,7,6,5,2
+1987 Washington Redskins,classic,18,kicker,6,2,5,4,0,0,5
+1987 Washington Redskins,classic,19,defensive line,71,8,11,11,11,11,12
+1987 Washington Redskins,classic,20,defensive line,65,10,6,6,5,5,14
+1987 Washington Redskins,classic,21,defensive line,77,8,8,8,8,8,10
+1987 Washington Redskins,classic,22,defensive line,72,7,12,13,14,12,13
+1987 Washington Redskins,classic,23,linebacker,55,6,8,10,10,4,4
+1987 Washington Redskins,classic,24,linebacker,52,6,7,7,7,5,4
+1987 Washington Redskins,classic,25,linebacker,57,6,8,8,7,10,4
+1987 Washington Redskins,classic,26,linebacker,51,6,8,8,7,4,4
+1987 Washington Redskins,classic,27,defensive back,28,2,12,11,12,6,8
+1987 Washington Redskins,classic,28,defensive back,48,3,7,6,7,0,7
+1987 Washington Redskins,classic,29,defensive back,45,3,14,14,15,15,8
+1987 Washington Redskins,classic,30,defensive back,32,2,6,7,6,1,7
+1987 Washington Redskins,classic,31,defensive back,40,3,12,12,11,5,7
+1991 Washington Redskins,classic,0,QB1,11,6,6,3,11,11,0
+1991 Washington Redskins,classic,1,QB2 (second string),10,3,6,3,8,0,0
+1991 Washington Redskins,classic,2,HB1,21,5,12,10,12,9,11
+1991 Washington Redskins,classic,3,HB2 (second string),32,4,10,10,11,6,8
+1991 Washington Redskins,classic,4,FB,37,6,7,7,8,3,6
+1991 Washington Redskins,classic,5,offensive line,79,9,14,9,15,15,0
+1991 Washington Redskins,classic,6,offensive line,63,9,10,5,12,12,0
+1991 Washington Redskins,classic,7,offensive line,53,8,10,5,12,12,0
+1991 Washington Redskins,classic,8,offensive line,69,9,12,7,14,14,0
+1991 Washington Redskins,classic,9,offensive line,66,11,14,9,15,15,0
+1991 Washington Redskins,classic,10,receiver / tight end / extra,84,2,11,13,12,12,8
+1991 Washington Redskins,classic,11,receiver / tight end / extra,81,4,9,10,9,12,7
+1991 Washington Redskins,classic,12,receiver / tight end / extra,83,3,8,10,6,9,4
+1991 Washington Redskins,classic,13,receiver / tight end / extra,86,4,6,5,5,5,2
+1991 Washington Redskins,classic,14,receiver / tight end / extra,89,2,5,6,5,6,3
+1991 Washington Redskins,classic,15,receiver / tight end / extra,85,6,5,3,5,5,2
+1991 Washington Redskins,classic,16,receiver / tight end / extra,30,3,10,9,9,5,5
+1991 Washington Redskins,classic,17,receiver / tight end / extra,30,3,14,12,13,5,8
+1991 Washington Redskins,classic,18,kicker,8,5,13,4,0,0,9
+1991 Washington Redskins,classic,19,defensive line,71,8,9,9,10,8,10
+1991 Washington Redskins,classic,20,defensive line,75,9,7,5,7,7,5
+1991 Washington Redskins,classic,21,defensive line,78,8,6,6,6,7,6
+1991 Washington Redskins,classic,22,defensive line,60,8,8,9,9,10,8
+1991 Washington Redskins,classic,23,linebacker,58,6,13,13,12,4,10
+1991 Washington Redskins,classic,24,linebacker,54,5,9,9,9,4,6
+1991 Washington Redskins,classic,25,linebacker,51,6,8,7,8,10,3
+1991 Washington Redskins,classic,26,linebacker,55,6,13,13,12,5,8
+1991 Washington Redskins,classic,27,defensive back,35,2,11,11,11,7,9
+1991 Washington Redskins,classic,28,defensive back,20,3,7,6,6,2,11
+1991 Washington Redskins,classic,29,defensive back,28,2,13,12,13,11,11
+1991 Washington Redskins,classic,30,defensive back,45,2,8,6,6,5,10
+1991 Washington Redskins,classic,31,defensive back,26,4,10,9,9,1,11

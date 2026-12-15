@@ -1,0 +1,7 @@
+defender_move,closest_point_vs_ball_yards,result
+Down 15 frames,0.6 behind,no flag
+Down 20+ frames (into a lineman),1.6 over,"flag at once, before the snap (contact)"
+Down+Right 25-50 frames (into a lineman),0.4-0.5 over,flag at once (contact)
+Down+Left 25-50 frames (through a gap),1.1-5.3 over,flag at the snap
+"Down+Left 35, then back for 20 frames",2.6 over; 2.1 over at the snap,flag at the snap
+"Down+Left 35, then back for 40 frames",2.6 over; 1.0 behind at the snap,no flag

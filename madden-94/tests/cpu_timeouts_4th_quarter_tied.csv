@@ -1,0 +1,4 @@
+team,clock_when_called,timeouts_left_after
+team A,0:55,2
+team A,0:47,1
+team B,0:03,2
