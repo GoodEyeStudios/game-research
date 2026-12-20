@@ -2,6 +2,8 @@
 
 Findings from the GoodEye video **Treasure of Tarmin: 40 Years Later**: https://www.youtube.com/watch?v=Rn9gqRbAVXE
 
+**Zoom into every maze:** https://goodeyestudios.github.io/tarmin-mazes/ (all 65,536 in one picture, from all of them at once down to a single wall)
+
 We read the game's code to find out how it works, then tested it in the running game in an emulator, and
 played it on a real Intellivision with our own cartridge.
 
@@ -46,7 +48,7 @@ Each test below says what was set up, and none of those set-ups touch the thing 
 
 | File | What it is |
 |---|---|
-| [`maps/all_65536_mazes_zoomable.png`](maps/all_65536_mazes_zoomable.png) | Every possible maze, all 65,536, in one picture (13,340 x 7,490 pixels, about 4 MB). Open it and zoom in: every wall, door and hidden door is there. Easiest's first maze is in the middle. |
+| [`maps/all_65536_mazes_zoomable.png`](maps/all_65536_mazes_zoomable.png) | Every possible maze, all 65,536, in one picture (13,340 x 7,490 pixels, about 4 MB). Open it and zoom in: every wall, door and hidden door is there. Easiest's first maze is in the middle. For a sharper, smoother zoom in your browser, use the [zoom page](https://goodeyestudios.github.io/tarmin-mazes/). |
 | [`maps/the_16_maze_patterns.png`](maps/the_16_maze_patterns.png) | The 16 quarter patterns every maze is built from |
 | [`maps/easiest_first_maze_four_quarters.png`](maps/easiest_first_maze_four_quarters.png) | Easiest's first maze, split into its four quarters (patterns 16, 15, 14 and 9) |
 | [`maps/easiest_first_maze_hidden_doors.png`](maps/easiest_first_maze_hidden_doors.png) | Easiest's first maze from above: blue = doors, pink = hidden doors |
