@@ -1,6 +1,6 @@
 # Advanced Dungeons & Dragons: Treasure of Tarmin (Intellivision, 1983)
 
-Findings from the GoodEye video on Treasure of Tarmin: VIDEO_LINK_TBD
+Findings from the GoodEye video **Treasure of Tarmin: 40 Years Later**: https://www.youtube.com/watch?v=Rn9gqRbAVXE
 
 We read the game's code to find out how it works, then tested it in the running game in an emulator, and
 played it on a real Intellivision with our own cartridge.
