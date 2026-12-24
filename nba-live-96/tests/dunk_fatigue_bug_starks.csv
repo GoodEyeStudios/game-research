@@ -1,0 +1,6 @@
+fatigue,energy,need,chance_pct,"result (same roll, 167, every time)"
+off,,259 of 256,100,good
+on,127 (fresh),228 of 256,89.1,good
+on,96,235 of 256,91.8,good
+on,64,243 of 256,94.9,good
+on,40 (tired),249 of 256,97.3,good

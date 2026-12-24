@@ -1,0 +1,14 @@
+kind,player,game_distance_ft,worth,rating_used,shooter_value,distance_number,chance_pct,dice_said
+dunk,Olajuwon,,,,,,103.9,good
+jump shot,Olajuwon,9.8,2,94,110,89,59.8,good
+jump shot,Olajuwon,9.1,2,94,80,89,43.5,good
+jump shot,Ewing,19.0,2,89,37,64,14.5,miss
+dunk,Drexler,,,,,,100.0,good
+jump shot,Olajuwon,10.8,2,94,81,89,44.0,miss
+jump shot,Ewing,20.1,2,89,75,57,26.1,good
+jump shot,Olajuwon,13.0,2,94,50,76,23.2,good
+dunk,Starks,,,,,,101.2,good
+jump shot,Ewing,12.4,2,89,60,76,27.8,miss
+jump shot,Olajuwon,10.9,2,94,50,89,27.2,miss
+jump shot,Olajuwon,10.2,2,94,80,89,43.5,miss
+jump shot,Ewing,1.9,2,89,90,102,56.0,good

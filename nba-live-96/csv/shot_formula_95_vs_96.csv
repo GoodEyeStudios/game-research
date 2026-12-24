@@ -1,0 +1,20 @@
+part,nba_live_95,nba_live_96,status
+chance,"distance number x shooter value (one roll out of 16,384)",same,Tested both
+distance,octagon: longer side + a quarter of the shorter; a new step every 4 game feet,same octagon,From code (identical in both); tested in 95
+distance numbers 0-4 ft ... 48-52 ft,140 140 128 115 102 96 89 83 64 51 38 25 12,102 102 89 76 64 57 51 44 38 32 25 15 10,Tested both
+rating for a two,"Field Goals inside the shooting range, 3 Points past it",same,Tested both
+rating for a three,same as a two (so a long-range player's three can use Field Goals),always 3 Points,Tested both
+base bonus,+16 (Fatigue off),+16 (Fatigue off),Tested both
+squared up (Starter),+10,+15,Tested both
+off balance / moving (Starter),"-10, -5, -10, -20","-15, -5, -15, -25",Tested (96: -15 and -25 seen)
+good shooter close in,no,Field Goals 80+ within 10 ft always counts as squared up,Tested (96)
+one defender jumped / two or more (Starter),-10 / -15,-15 / -30,Tested both
+Rookie,"you +40, computer -10","you +40, computer -30",95 tested; 96 from code
+Starter,nothing,computer -15,Tested both
+All-Star,"computer +40, you -10","computer 0, you -35",95 tested; 96 from code
+bad release,value halved,same,Tested both
+hot hand (team's last 3 baskets),x1.25,same,Tested both
+catch-up switch,"Sega Assistance: +32 for the team down 3+ in the last 2:00 of a quarter, off by default","same rule, renamed Computer Assist","95 tested; 96 menu tested, rule from code"
+dunk / layup,good if a 0-255 roll is under Dunking + 150,Dunking + 170 (Dunking 86+ never misses),Tested both
+dunk with the hot hand,x1.25,no roll at all: always good,Tested (96)
+dunk with Fatigue on,minus energy / 4 (tired players dunk better),same bug,Tested both

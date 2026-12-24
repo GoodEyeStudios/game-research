@@ -1,0 +1,11 @@
+shot,game_clock,spot,game_distance_ft,rating_used,shooter_value,chance_pct,result,points
+1,4:45,inside,22.0,71,57,19.8,made,2
+2,4:29,inside,22.0,71,57,19.8,missed,0
+3,4:10,inside,22.0,71,57,19.8,missed,0
+4,3:37,inside,22.0,71,57,19.8,missed,0
+5,3:24,inside,22.0,71,57,19.8,missed,0
+6,2:40,step back,23.4,89,75,26.1,made,2
+7,2:19,step back,23.4,89,75,26.1,made,2
+8,2:05,step back,23.4,89,75,26.1,missed,0
+9,1:53,step back,23.4,89,75,26.1,made,2
+10,1:31,step back,23.4,89,75,26.1,missed,0
