@@ -1,6 +1,6 @@
 # SimTower (PC, 1994)
 
-Video: coming soon on the channel (https://www.youtube.com/@GoodEye-Studios)
+Findings from the GoodEye video **SimTower: $1 Million Hidden in the Dirt**: https://www.youtube.com/watch?v=iw-dmZJ8dY8
 
 What we found by reading the program and testing it in the running game. **Confirmed** means seen in the running game. **From code** means read in the program, not seen happen.
 
